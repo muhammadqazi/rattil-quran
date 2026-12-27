@@ -1,0 +1,6 @@
+# Classical books that seerah reports may quote. Each report's Arabic excerpt is checked by the build
+# against the book's text (Arabic Wikisource), the same way hadith excerpts are checked.
+# These are reports with weak or missing chains: the app always shows them in a labelled box.
+bidaya-3-habasha:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/باب هجرة أصحاب رسول الله من مكة إلى أرض الحبشة"

@@ -1,0 +1,107 @@
+- id: appearance-height
+  title: Neither very tall nor short
+  hadith:
+    - ref: "bukhari:3547"
+      excerpt: "كان ربعة من القوم، ليس بالطويل ولا بالقصير"
+      meaning: "Anas, describing the Prophet ﷺ, said: he was of medium height among the people, neither tall nor short."
+    - ref: "bukhari:3549"
+      excerpt: "كان رسول الله صلى الله عليه وسلم أحسن الناس وجها وأحسنه خلقا، ليس بالطويل البائن ولا بالقصير"
+      meaning: "Al-Bara said: the Messenger of Allah ﷺ had the most beautiful face of all people and the finest form; he was neither strikingly tall nor short."
+  tryToday: "Read Anas's and al-Bara's words once more, and send salawat on the Prophet ﷺ."
+  review: draft
+
+- id: appearance-face-moon
+  title: His face like the moon
+  hadith:
+    - ref: "bukhari:3552"
+      excerpt: "أكان وجه النبي صلى الله عليه وسلم مثل السيف قال لا بل مثل القمر"
+      meaning: "Al-Bara was asked: Was the face of the Prophet ﷺ like a sword? He said: No, it was like the moon."
+    - ref: "bukhari:3556"
+      excerpt: "وكان رسول الله صلى الله عليه وسلم إذا سر استنار وجهه، حتى كأنه قطعة قمر، وكنا نعرف ذلك منه"
+      meaning: "Ka'b ibn Malik said: when the Messenger of Allah ﷺ was happy, his face would light up until it was as if it were a piece of the moon, and we would recognise that in him."
+    - ref: "muslim:2344"
+      excerpt: "فقال رجل وجهه مثل السيف قال لا بل كان مثل الشمس والقمر وكان مستديرا"
+      meaning: "A man said to Jabir ibn Samurah: Was his face like a sword? He said: No, it was like the sun and the moon, and it was round."
+  tryToday: "Send salawat on the Prophet ﷺ, whose Companions likened his face to the moon."
+  review: draft
+
+- id: appearance-complexion
+  title: His bright complexion
+  hadith:
+    - ref: "bukhari:3547"
+      excerpt: "أزهر اللون ليس بأبيض أمهق ولا آدم"
+      meaning: "Anas said: his ﷺ colouring was bright and radiant, neither a pallid white nor dark."
+    - ref: "muslim:2340"
+      excerpt: "كان أبيض مليح الوجه"
+      meaning: "Abu at-Tufayl, the last of the Companions to die, said: he ﷺ was fair, with a handsome face."
+  tryToday: "Read the descriptions again slowly, and send salawat on the Prophet ﷺ."
+  review: draft
+
+- id: appearance-hair
+  title: His hair and beard
+  hadith:
+    - ref: "bukhari:5905"
+      excerpt: "كان شعر رسول الله صلى الله عليه وسلم رجلا، ليس بالسبط، ولا الجعد، بين أذنيه وعاتقه"
+      meaning: "Anas said: the hair of the Messenger of Allah ﷺ was gently wavy, neither straight nor tightly curled, and it reached between his ears and his shoulders."
+    - ref: "bukhari:3551"
+      excerpt: "له شعر يبلغ شحمة أذنه"
+      meaning: "Al-Bara said: he ﷺ had hair that reached his earlobes."
+    - ref: "muslim:2344"
+      excerpt: "وكان كثير شعر اللحية"
+      meaning: "Jabir ibn Samurah said: he ﷺ had a thick beard."
+  tryToday: "Send salawat on the Prophet ﷺ as you read how the Companions remembered him."
+  review: draft
+
+- id: appearance-hand-and-fragrance
+  title: A hand softer than silk, a scent sweeter than musk
+  hadith:
+    - ref: "bukhari:3561"
+      excerpt: "ما مسست حريرا ولا ديباجا ألين من كف النبي صلى الله عليه وسلم، ولا شممت ريحا قط أو عرفا قط أطيب من ريح أو عرف النبي صلى الله عليه وسلم"
+      meaning: "Anas said: I never touched silk or brocade softer than the palm of the Prophet ﷺ, and I never smelled a scent more fragrant than the scent of the Prophet ﷺ."
+    - ref: "muslim:2330"
+      excerpt: "ولا شممت مسكة ولا عنبرة أطيب من رائحة رسول الله صلى الله عليه وسلم"
+      meaning: "In another report Anas said: I never smelled musk or ambergris more fragrant than the scent of the Messenger of Allah ﷺ."
+    - ref: "muslim:2329"
+      excerpt: "وأما أنا فمسح خدي قال فوجدت ليده بردا أو ريحا كأنما أخرجها من جؤنة عطار"
+      meaning: "Jabir ibn Samurah said: children came out to meet him ﷺ and he stroked their cheeks one by one; as for me, he stroked my cheek, and I felt a coolness or a fragrance in his hand, as if he had taken it out of a perfumer's case."
+  tryToday: "Read Anas's words again and send salawat on the Prophet ﷺ."
+  review: draft
+
+- id: appearance-walk
+  title: How he walked
+  hadith:
+    - ref: "muslim:2330"
+      excerpt: "كان رسول الله صلى الله عليه وسلم أزهر اللون كأن عرقه اللؤلؤ إذا مشى تكفأ"
+      meaning: "Anas said: the Messenger of Allah ﷺ had a bright complexion, his sweat was like pearls, and when he walked he leaned forward as he went."
+  tryToday: "Read Anas's description again and send salawat on the Prophet ﷺ."
+  review: draft
+
+- id: appearance-seal-of-prophethood
+  title: The seal of prophethood
+  hadith:
+    - ref: "bukhari:190"
+      excerpt: "ثم قمت خلف ظهره، فنظرت إلى خاتم النبوة بين كتفيه مثل زر الحجلة"
+      meaning: "As-Sa'ib ibn Yazid, taken to the Prophet ﷺ as a sick child, said: I stood behind his back and saw the seal of prophethood between his shoulders, like a zirr al-hajalah (explained as the button of a curtained canopy, or as a partridge's egg)."
+    - ref: "muslim:2344"
+      excerpt: "ورأيت الخاتم عند كتفه مثل بيضة الحمامة يشبه جسده"
+      meaning: "Jabir ibn Samurah said: I saw the seal at his ﷺ shoulder, like a pigeon's egg, the same colour as his body."
+    - ref: "muslim:2346"
+      excerpt: "فنظرت إلى خاتم النبوة بين كتفيه عند ناغض كتفه اليسرى جمعا عليه خيلان كأمثال الثآليل"
+      meaning: "Abdullah ibn Sarjis said: I went round behind him ﷺ and saw the seal of prophethood between his shoulders, by the top of his left shoulder blade, like a closed fist, with moles on it like warts."
+  tryToday: "Read how these Companions described the seal, and send salawat on the Prophet ﷺ."
+  review: draft
+
+- id: appearance-grey-hairs
+  title: His few grey hairs
+  hadith:
+    - ref: "bukhari:3548"
+      excerpt: "فتوفاه الله، وليس في رأسه ولحيته عشرون شعرة بيضاء"
+      meaning: "Anas said: when Allah took him ﷺ, there were not twenty white hairs in his head and beard."
+    - ref: "bukhari:3545"
+      excerpt: "رأيت النبي صلى الله عليه وسلم ورأيت بياضا من تحت شفته السفلى العنفقة"
+      meaning: "Abu Juhayfah said: I saw the Prophet ﷺ, and I saw some white below his lower lip, in the tuft of hair there."
+    - ref: "muslim:2341"
+      excerpt: "ولم يختضب رسول الله صلى الله عليه وسلم إنما كان البياض في عنفقته وفي الصدغين وفي الرأس نبذ"
+      meaning: "Anas said: the Messenger of Allah ﷺ did not dye his hair; the white was only in the tuft below his lower lip, at his temples, and a few hairs on his head."
+  tryToday: "Read Anas's words once more, and send salawat on the Prophet ﷺ."
+  review: draft

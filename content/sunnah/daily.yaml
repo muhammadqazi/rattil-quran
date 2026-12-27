@@ -1,0 +1,250 @@
+# His way ﷺ: daily life. See README.md for the format and rules.
+
+- id: waking-up-dua
+  title: Waking up with praise
+  hadith:
+    - ref: "bukhari:6312"
+      excerpt: 'وإذا قام قال الحمد لله الذي أحيانا بعد ما أماتنا وإليه النشور'
+      meaning: "When he ﷺ got up from sleep, he said: Praise be to Allah, who gave us life after He had caused us to die, and to Him is the rising."
+  tryToday: "Tomorrow, let your first words on waking be: al-hamdu lillahil-ladhi ahyana ba'da ma amatana wa ilayhin-nushur."
+  review: draft
+
+- id: siwak-night-and-home
+  title: The siwak
+  hadith:
+    - ref: "bukhari:245"
+      excerpt: 'كان النبي صلى الله عليه وسلم إذا قام من الليل يشوص فاه بالسواك'
+      meaning: "When the Prophet ﷺ got up at night, he would clean his mouth thoroughly with the siwak."
+    - ref: "muslim:253"
+      excerpt: 'أن النبي صلى الله عليه وسلم كان إذا دخل بيته بدأ بالسواك'
+      meaning: "Whenever the Prophet ﷺ came into his house, the first thing he did was use the siwak."
+  tryToday: "Clean your teeth when you get up at night and when you come home, as he ﷺ did with the siwak."
+  review: draft
+
+- id: wudu-like-his
+  title: Wudu as he made it ﷺ
+  hadith:
+    - ref: "bukhari:164"
+      excerpt: 'ثم تمضمض، واستنشق، واستنثر، ثم غسل وجهه ثلاثا ويديه إلى المرفقين ثلاثا، ثم مسح برأسه، ثم غسل كل رجل ثلاثا، ثم قال رأيت النبي صلى الله عليه وسلم يتوضأ نحو وضوئي هذا'
+      meaning: "Uthman rinsed his mouth, drew water into his nose and blew it out, washed his face three times and his arms up to the elbows three times, wiped over his head, then washed each foot three times. Then he said: I saw the Prophet ﷺ make wudu just like this wudu of mine."
+    - ref: "bukhari:159"
+      excerpt: 'من توضأ نحو وضوئي هذا، ثم صلى ركعتين، لا يحدث فيهما نفسه، غفر له ما تقدم من ذنبه'
+      meaning: "He ﷺ said: Whoever makes wudu like this wudu of mine, then prays two rak'ahs without letting his mind wander in them, his past sins are forgiven."
+  tryToday: "Make your next wudu step by step as Uthman showed it, then pray two rak'ahs with your mind on your prayer."
+  review: draft
+
+- id: starting-with-the-right
+  title: Starting with the right
+  hadith:
+    - ref: "bukhari:168"
+      excerpt: 'كان النبي صلى الله عليه وسلم يعجبه التيمن في تنعله وترجله وطهوره وفي شأنه كله'
+      meaning: "The Prophet ﷺ liked to start with the right: in putting on his sandals, in combing his hair, in purifying himself, and in all his affairs."
+  tryToday: "Today, start with the right whenever you put something on, comb your hair or wash."
+  review: draft
+
+- id: putting-on-shoes
+  title: Putting on and taking off shoes
+  hadith:
+    - ref: "bukhari:5855"
+      excerpt: 'إذا انتعل أحدكم فليبدأ باليمين وإذا نزع فليبدأ بالشمال، لتكن اليمنى أولهما تنعل وآخرهما تنزع'
+      meaning: "He ﷺ said: When one of you puts on his sandals, let him start with the right, and when he takes them off, let him start with the left, so that the right is the first on and the last off."
+    - ref: "muslim:2097"
+      excerpt: 'لا يمش أحدكم في نعل واحدة لينعلهما جميعا أو ليخلعهما جميعا'
+      meaning: "He ﷺ said: Let none of you walk in one sandal; let him wear both or take both off."
+  tryToday: "Put your right shoe on first and take your left shoe off first, and don't walk about in just one."
+  review: draft
+
+- id: entering-the-toilet
+  title: Entering and leaving the toilet
+  hadith:
+    - ref: "bukhari:142"
+      excerpt: 'كان النبي صلى الله عليه وسلم إذا دخل الخلاء قال اللهم إني أعوذ بك من الخبث والخبائث'
+      meaning: "When the Prophet ﷺ went into the toilet, he said: O Allah, I seek refuge in You from the evil ones, male and female."
+    - ref: "bukhari:153"
+      excerpt: 'وإذا أتى الخلاء فلا يمس ذكره بيمينه، ولا يتمسح بيمينه'
+      meaning: "He ﷺ said: When one of you goes to relieve himself, let him not touch his private part with his right hand, nor clean himself with his right hand."
+    - ref: tirmidhi:7
+      excerpt: كان النبي صلى الله عليه وسلم إذا خرج من الخلاء قال غفرانك
+      meaning: "Aishah said: When the Prophet ﷺ came out of the toilet, he would say: Ghufranak (I ask Your forgiveness)."
+  tryToday: "As you go into the bathroom, say: Allahumma inni a'udhu bika minal-khubuthi wal-khaba'ith, and clean yourself with your left hand. On coming out, say: Ghufranak."
+  review: draft
+
+- id: bismillah-and-right-hand
+  title: Bismillah and the right hand
+  hadith:
+    - ref: "bukhari:5376"
+      excerpt: 'يا غلام سم الله، وكل بيمينك وكل مما يليك'
+      meaning: "Seeing the boy Umar ibn Abi Salamah's hand wander around the dish, he ﷺ said: Young man, say Bismillah, eat with your right hand, and eat from what is in front of you."
+    - ref: "muslim:2020"
+      excerpt: 'إذا أكل أحدكم فليأكل بيمينه وإذا شرب فليشرب بيمينه'
+      meaning: "He ﷺ said: When one of you eats, let him eat with his right hand, and when he drinks, let him drink with his right hand."
+  tryToday: "At your next meal, say Bismillah, eat and drink with your right hand, and take from the side of the dish nearest you."
+  review: draft
+
+- id: eating-with-three-fingers
+  title: Eating with three fingers
+  hadith:
+    - ref: "muslim:2032"
+      excerpt: 'كان رسول الله صلى الله عليه وسلم يأكل بثلاث أصابع ويلعق يده قبل أن يمسحها'
+      meaning: "The Messenger of Allah ﷺ used to eat with three fingers, and he would lick his hand before wiping it."
+  tryToday: "When you eat with your hand, use three fingers and lick them clean before you wipe them."
+  review: draft
+
+- id: not-eating-reclining
+  title: Not eating while reclining
+  hadith:
+    - ref: "bukhari:5398"
+      excerpt: 'لا آكل متكئا'
+      meaning: "The Messenger of Allah ﷺ said: I do not eat while reclining."
+  tryToday: "Sit up for your next meal rather than eating while reclining."
+  review: draft
+
+- id: praise-after-eating
+  title: Praising Allah after eating
+  hadith:
+    - ref: "bukhari:5458"
+      excerpt: 'كان إذا رفع مائدته قال الحمد لله كثيرا طيبا مباركا فيه، غير مكفي، ولا مودع ولا مستغنى عنه، ربنا'
+      meaning: "When his food was cleared away, the Prophet ﷺ would say: Praise be to Allah, abundant, good and blessed praise; praise that is never enough, never abandoned and never done without, our Lord."
+  tryToday: "When your plate is cleared, say: al-hamdu lillahi kathiran tayyiban mubarakan fih, ghayra makfiyyin wa la muwadda'in wa la mustaghnan 'anhu, rabbana."
+  review: draft
+
+- id: drinking-in-three-breaths
+  title: Drinking in three breaths
+  hadith:
+    - ref: "muslim:2028"
+      excerpt: 'كان رسول الله صلى الله عليه وسلم يتنفس في الشراب ثلاثا ويقول إنه أروى وأبرأ وأمرأ'
+      meaning: "The Messenger of Allah ﷺ would take three breaths while drinking, and he said: It quenches thirst better, is healthier, and goes down more easily."
+    - ref: "bukhari:153"
+      excerpt: 'إذا شرب أحدكم فلا يتنفس في الإناء'
+      meaning: "He ﷺ said: When one of you drinks, let him not breathe into the vessel."
+  tryToday: "Drink your next glass in three sips, moving it away from your mouth to breathe between them."
+  review: draft
+
+- id: coming-home
+  title: Remembering Allah on coming home
+  hadith:
+    - ref: "muslim:2018"
+      excerpt: 'إذا دخل الرجل بيته فذكر الله عند دخوله وعند طعامه قال الشيطان لا مبيت لكم ولا عشاء'
+      meaning: "He ﷺ said: When a man comes into his house and remembers Allah as he enters and at his meal, Satan says: There is no place for you to spend the night here, and no supper."
+  tryToday: "When you walk in the door today, remember Allah, and say Bismillah again when you sit down to eat."
+  review: draft
+
+- id: closing-up-at-night
+  title: Closing up the house at night
+  hadith:
+    - ref: "bukhari:3280"
+      excerpt: 'وأغلق بابك، واذكر اسم الله، وأطفئ مصباحك، واذكر اسم الله، وأوك سقاءك، واذكر اسم الله، وخمر إناءك، واذكر اسم الله'
+      meaning: "He ﷺ said: Close your door and mention Allah's name, put out your lamp and mention Allah's name, tie up your waterskin and mention Allah's name, and cover your vessel and mention Allah's name."
+  tryToday: "Tonight, say Bismillah as you lock the door, put out the lights, and cover your food and drink."
+  review: draft
+
+- id: spreading-salam
+  title: Greeting with salam
+  hadith:
+    - ref: "bukhari:12"
+      excerpt: 'أى الإسلام خير قال تطعم الطعام، وتقرأ السلام على من عرفت ومن لم تعرف'
+      meaning: "A man asked the Prophet ﷺ which deeds of Islam are best. He said: That you feed people, and greet with salam those you know and those you do not know."
+    - ref: "bukhari:6247"
+      excerpt: 'أنه مر على صبيان فسلم عليهم وقال كان النبي صلى الله عليه وسلم يفعله'
+      meaning: "Anas passed by some children and greeted them with salam, and said: The Prophet ﷺ used to do this."
+  tryToday: "Say as-salamu 'alaykum today to someone you don't know, and to a child."
+  review: draft
+
+- id: sneezing-and-replying
+  title: Sneezing and replying
+  hadith:
+    - ref: "bukhari:6224"
+      excerpt: 'إذا عطس أحدكم فليقل الحمد لله. وليقل له أخوه أو صاحبه يرحمك الله. فإذا قال له يرحمك الله. فليقل يهديكم الله ويصلح بالكم'
+      meaning: "He ﷺ said: When one of you sneezes, let him say al-hamdu lillah, and let his brother or companion say to him yarhamuk-Allah (may Allah have mercy on you). When he says yarhamuk-Allah to him, let him reply yahdikumullahu wa yuslihu balakum (may Allah guide you and set your affairs right)."
+  tryToday: "When you sneeze, say al-hamdu lillah; when you hear someone else do so, answer yarhamuk-Allah, and when they say it to you, reply yahdikumullahu wa yuslihu balakum."
+  review: draft
+
+- id: yawning
+  title: When a yawn comes
+  hadith:
+    - ref: "bukhari:3289"
+      excerpt: 'فإذا تثاءب أحدكم فليرده ما استطاع'
+      meaning: "He ﷺ said: When one of you yawns, let him hold it back as much as he can."
+    - ref: "muslim:2995"
+      excerpt: 'إذا تثاوب أحدكم فليمسك بيده على فيه فإن الشيطان يدخل'
+      meaning: "He ﷺ said: When one of you yawns, let him put his hand over his mouth, for Satan enters."
+  tryToday: "When you feel a yawn coming, hold it back as far as you can and cover your mouth with your hand."
+  review: draft
+
+- id: before-sleep-right-side
+  title: Lying down to sleep
+  hadith:
+    - ref: "bukhari:247"
+      excerpt: 'إذا أتيت مضجعك فتوضأ وضوءك للصلاة، ثم اضطجع على شقك الأيمن، ثم قل اللهم أسلمت وجهي إليك، وفوضت أمري إليك، وألجأت ظهري إليك، رغبة ورهبة إليك، لا ملجأ ولا منجا منك إلا إليك، اللهم آمنت بكتابك الذي أنزلت، وبنبيك الذي أرسلت'
+      meaning: "He ﷺ said: When you go to bed, make wudu as you do for prayer, then lie down on your right side and say: O Allah, I have submitted myself to You, entrusted my affairs to You and leaned my back on You, in hope of You and in awe of You. There is no refuge and no escape from You except to You. O Allah, I believe in Your Book which You revealed and Your Prophet ﷺ whom You sent."
+    - ref: "bukhari:6314"
+      excerpt: 'كان النبي صلى الله عليه وسلم إذا أخذ مضجعه من الليل وضع يده تحت خده ثم يقول اللهم باسمك أموت وأحيا'
+      meaning: "When the Prophet ﷺ lay down at night, he would put his hand under his cheek and say: O Allah, in Your name I die and I live."
+  tryToday: "Tonight, make wudu before bed, lie on your right side with your hand under your cheek, and say: Allahumma bismika amutu wa ahya."
+  review: draft
+
+- id: three-surahs-before-sleep
+  title: The last three surahs before sleep
+  hadith:
+    - ref: "bukhari:5017"
+      excerpt: 'كان إذا أوى إلى فراشه كل ليلة جمع كفيه ثم نفث فيهما فقرأ فيهما {قل هو الله أحد} و{قل أعوذ برب الفلق} و{قل أعوذ برب الناس} ثم يمسح بهما ما استطاع من جسده يبدأ بهما على رأسه ووجهه وما أقبل من جسده يفعل ذلك ثلاث مرات'
+      meaning: "Every night when he ﷺ went to bed, he would put his palms together, blow lightly into them and recite Qul huwa Allahu ahad, Qul a'udhu bi-rabbil-falaq and Qul a'udhu bi-rabbin-nas. Then he wiped them over as much of his body as he could, starting with his head, his face and the front of his body. He did this three times."
+  tryToday: "Tonight in bed, recite the last three surahs into your cupped hands and wipe them over yourself, three times."
+  review: draft
+
+- id: setting-out-on-a-journey
+  title: Setting out on a journey
+  hadith:
+    - ref: "muslim:1342"
+      excerpt: 'كان إذا استوى على بعيره خارجا إلى سفر كبر ثلاثا ثم قال سبحان الذي سخر لنا هذا وما كنا له مقرنين وإنا إلى ربنا لمنقلبون اللهم إنا نسألك في سفرنا هذا البر والتقوى ومن العمل ما ترضى اللهم هون علينا سفرنا هذا واطو عنا بعده اللهم أنت الصاحب في السفر والخليفة في الأهل اللهم إني أعوذ بك من وعثاء السفر وكآبة المنظر وسوء المنقلب في المال والأهل'
+      meaning: "When he ﷺ was seated on his camel to set out on a journey, he said Allahu akbar three times, then: Glory be to Him who has made this subservient to us, for we could never have done it ourselves, and to our Lord we will surely return. O Allah, we ask You on this journey of ours for goodness and mindfulness of You, and for deeds that please You. O Allah, make this journey easy for us and fold up its distance for us. O Allah, You are the Companion on the journey and the One who looks after the family. O Allah, I seek refuge in You from the hardship of travel, from distressing sights, and from an ill return to wealth and family."
+  tryToday: "Next time you set off on a journey, say Allahu akbar three times once you are seated, then: Subhanalladhi sakh-khara lana hadha wa ma kunna lahu muqrinin, wa inna ila rabbina la-munqalibun."
+  review: draft
+
+- id: returning-from-a-journey
+  title: Coming back from a journey
+  hadith:
+    - ref: "bukhari:3085"
+      excerpt: 'فلما أشرفنا على المدينة قال آيبون تائبون عابدون لربنا حامدون. فلم يزل يقول ذلك حتى دخل المدينة'
+      meaning: "When we came within sight of Madinah, he ﷺ said: We return, repenting, worshipping, and praising our Lord. He kept saying it until he entered Madinah."
+    - ref: "bukhari:4418"
+      excerpt: 'وكان إذا قدم من سفر بدأ بالمسجد فيركع فيه ركعتين ثم جلس للناس'
+      meaning: "Whenever he ﷺ arrived back from a journey, he went first to the mosque and prayed two rak'ahs there, then sat with the people."
+    - ref: "bukhari:1800"
+      excerpt: 'كان النبي صلى الله عليه وسلم لا يطرق أهله، كان لا يدخل إلا غدوة أو عشية'
+      meaning: "The Prophet ﷺ did not come home to his family unexpectedly at night; he would only arrive in the morning or the afternoon."
+  tryToday: "When you return from a trip, say ayibuna ta'ibuna 'abiduna li-rabbina hamidun as you near home, and pray two rak'ahs at the mosque first."
+  review: draft
+
+- id: entering-the-mosque
+  title: Entering and leaving the mosque
+  hadith:
+    - ref: "muslim:713"
+      excerpt: 'إذا دخل أحدكم المسجد فليقل اللهم افتح لي أبواب رحمتك . وإذا خرج فليقل اللهم إني أسألك من فضلك'
+      meaning: "He ﷺ said: When one of you enters the mosque, let him say: O Allah, open for me the doors of Your mercy. And when he leaves, let him say: O Allah, I ask You of Your bounty."
+    - ref: "bukhari:444"
+      excerpt: 'إذا دخل أحدكم المسجد فليركع ركعتين قبل أن يجلس'
+      meaning: "He ﷺ said: When one of you enters the mosque, let him pray two rak'ahs before he sits down."
+  tryToday: "At the mosque, go in saying Allahummaftah li abwaba rahmatik, pray two rak'ahs before you sit, and leave saying Allahumma inni as'aluka min fadlik."
+  review: draft
+
+- id: when-it-rains
+  title: When it rains
+  hadith:
+    - ref: "bukhari:1032"
+      excerpt: 'كان إذا رأى المطر قال صيبا نافعا'
+      meaning: "When the Messenger of Allah ﷺ saw rain, he would say: A beneficial downpour!"
+    - ref: "muslim:898"
+      excerpt: 'فحسر رسول الله صلى الله عليه وسلم ثوبه حتى أصابه من المطر فقلنا يا رسول الله لم صنعت هذا قال لأنه حديث عهد بربه تعالى'
+      meaning: "The Messenger of Allah ﷺ pulled back his garment until some of the rain fell on him. We asked: Messenger of Allah ﷺ, why did you do that? He said: Because it has just come from its Lord, the Exalted."
+  tryToday: "Next time it rains, say sayyiban nafi'a and let a little of the rain fall on you."
+  review: draft
+
+- id: when-the-wind-blows
+  title: When the wind blows hard
+  hadith:
+    - ref: "muslim:899"
+      excerpt: 'كان النبي صلى الله عليه وسلم إذا عصفت الريح قال اللهم إني أسألك خيرها وخير ما فيها وخير ما أرسلت به وأعوذ بك من شرها وشر ما فيها وشر ما أرسلت به'
+      meaning: "When the wind blew strongly, the Prophet ﷺ would say: O Allah, I ask You for its good, the good of what it carries and the good of what it is sent with, and I seek refuge in You from its harm, the harm of what it carries and the harm of what it is sent with."
+  tryToday: "When a strong wind blows, say: Allahumma inni as'aluka khayraha wa khayra ma fiha wa khayra ma ursilat bih, wa a'udhu bika min sharriha wa sharri ma fiha wa sharri ma ursilat bih."
+  review: draft

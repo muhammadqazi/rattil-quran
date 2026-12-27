@@ -1,0 +1,187 @@
+import type en from '../en/ramadan';
+
+export default {
+  'ramadan.title': 'رمضان',
+  'ramadan.year': 'رمضان {year}',
+  'ramadan.yearPreview': 'رمضان کی جھلک',
+  'ramadan.withPlace': '{ramadan} · {place}',
+  'ramadan.cancel': 'منسوخ کریں',
+
+  // The page's subtitle
+  'ramadan.subtitle.during': '{year}ھ · دن {day} از {total}',
+  'ramadan.subtitle.before.one': '{year}ھ · ان شاء اللہ {n} دن میں شروع ہوگا',
+  'ramadan.subtitle.before.other': '{year}ھ · ان شاء اللہ {n} دن میں شروع ہوگا',
+  'ramadan.subtitle.eid': 'عید مبارک · {dua}',
+  'ramadan.subtitle.after': '{year}ھ',
+  'ramadan.subtitle.preview': 'جھلک · {subtitle}',
+
+  // Group labels
+  'ramadan.group.today': 'آج',
+  'ramadan.group.month': 'مہینہ · {total} میں سے {fasted} روزے',
+  'ramadan.group.quran': 'قرآن',
+  'ramadan.group.tonight': 'آج رات',
+  'ramadan.group.dayHadith': 'دن {day} · {title}',
+  'ramadan.group.more': 'مزید',
+  'ramadan.group.reminders': 'یاد دہانیاں',
+  'ramadan.group.prepare': 'تیاری',
+  'ramadan.group.shawwal': 'شوال کے چھ روزے · 6 میں سے {n}',
+
+  // During the month
+  'ramadan.location.title': 'اپنا مقام منتخب کریں',
+  'ramadan.location.subtitle': 'آپ کے مقام پر سحری اور افطار کے اوقات کے لیے',
+  'ramadan.taraweeh.title': 'آج رات تراویح',
+  'ramadan.taraweeh.night': 'رات {n}',
+  'ramadan.taraweeh.nightOdd': 'رات {n} · آخری عشرے کی طاق رات',
+  'ramadan.month.toMakeUp': '{n} کی قضا باقی',
+  'ramadan.month.hint': 'کسی دن پر ٹیپ کر کے اسے روزہ رکھا، چھوٹ گیا یا عذر کے طور پر نشان زد کریں۔ نقطہ آخری عشرے کی طاق راتوں کو ظاہر کرتا ہے۔',
+  'ramadan.juz.title': 'آج کا پارہ {juz}',
+  'ramadan.juz.subtitle': 'روزانہ ایک پارہ پڑھنے سے رمضان میں قرآن ختم ہو جاتا ہے · صفحہ {page}',
+  'ramadan.seerah.night': '30 راتوں میں سیرت · رات {n}',
+  'ramadan.seerah.sunnahTitle': 'آپ ﷺ کا طریقہ',
+  'ramadan.seerah.sunnahSubtitle': '30 راتوں میں سیرت · آخری رات: آپ ﷺ کے طریقے پر زندگی',
+  'ramadan.lastTen.title': 'آخری عشرے کی راتیں',
+  'ramadan.lastTen.tonightOdd': 'آج رات {n} ہے، ایک طاق رات: لیلۃ القدر کو تلاش کریں',
+  'ramadan.lastTen.seek': 'طاق راتوں میں لیلۃ القدر کو تلاش کریں',
+
+  // Links to the other pages
+  'ramadan.link.timetable': 'سحری و افطار کا نظام الاوقات',
+  'ramadan.link.timetableMonth': 'آپ کے مقام پر مہینے کا ہر دن',
+  'ramadan.link.timetableComing': 'آنے والا مہینہ، آپ کے مقام پر',
+  'ramadan.link.guide': 'دعائیں اور روزے کی سنتیں',
+  'ramadan.link.guideSubtitle': 'روزہ افطار کرنا، روزے کی آیات، ہر دن کے لیے ایک حدیث',
+  'ramadan.link.eid': 'صدقۂ فطر اور عید',
+  'ramadan.link.eidDuring': 'کون ادا کرے، کتنا اور کب؛ عید کی سنتیں',
+  'ramadan.link.eidBefore': 'کون ادا کرے، کتنا اور کب',
+  'ramadan.link.eidAfter': 'عید کے دن کی سنتیں',
+  'ramadan.link.fasts': 'قضا روزے',
+  'ramadan.link.owed': '{n} باقی',
+  'ramadan.link.noneRecorded': 'کوئی درج نہیں',
+  'ramadan.link.owedBefore': 'پہلے کے {n} ابھی باقی',
+  'ramadan.link.makeUpBefore': 'جو روزے آپ کے ذمے ہیں، رمضان سے پہلے ان کی قضا کر لیں، جیسے حضرت عائشہؓ شعبان میں کرتی تھیں',
+
+  // The Ramadan khatmah
+  'ramadan.khatmah.confirmTitle': 'رمضان کا ختم قرآن شروع کریں؟',
+  'ramadan.khatmah.confirmBody': 'یہ آپ کے موجودہ تلاوت کے منصوبے کی جگہ لے لے گا۔',
+  'ramadan.khatmah.start': 'شروع کریں',
+  'ramadan.khatmah.pages': 'ختم قرآن: صفحات {from}–{to}',
+  'ramadan.khatmah.progress': '{days} میں سے {done} حصے پڑھے · 29 تاریخ کو مکمل',
+  'ramadan.khatmah.finishTitle': 'اس رمضان قرآن ختم کریں',
+  'ramadan.khatmah.finishSubtitle': 'یکم سے 29 تک کا منصوبہ: روزانہ تقریباً 21 صفحات، اور چاہیں تو یاد دہانی بھی',
+
+  // Reminders
+  'ramadan.reminders.suhoor': 'سحری ختم ہونے سے پہلے',
+  'ramadan.reminders.suhoorOn': 'فجر سے {n} منٹ پہلے · بدلنے کے لیے وقت پر ٹیپ کریں',
+  'ramadan.reminders.suhoorOff': 'پورے رمضان، فجر سے پہلے ایک یاد دہانی',
+  'ramadan.reminders.minutes': '{n} منٹ',
+  'ramadan.reminders.iftar': 'افطار کے وقت',
+  'ramadan.reminders.iftarSubtitle': 'پورے رمضان، غروبِ آفتاب کے وقت',
+
+  // Before the month
+  'ramadan.before.toGo.one': 'دن باقی',
+  'ramadan.before.toGo.other': 'دن باقی',
+  'ramadan.before.firstFast': 'پہلا روزہ متوقع طور پر {date} کو ہوگا۔',
+  'ramadan.before.firstFastEve': 'پہلا روزہ متوقع طور پر {date} کو ہوگا، اور پہلی تراویح اس سے پچھلی رات ({weekday})۔',
+
+  // Eid and after
+  'ramadan.after.eid': 'عید مبارک',
+  'ramadan.after.title': 'رمضان کے بعد',
+  'ramadan.after.recorded.one': 'آپ نے اس رمضان {n} روزہ درج کیا۔ اللہ قبول فرمائے۔',
+  'ramadan.after.recorded.other': 'آپ نے اس رمضان {n} روزے درج کیے۔ اللہ قبول فرمائے۔',
+  'ramadan.after.accept': 'اللہ آپ کے روزے اور نمازیں قبول فرمائے۔',
+  'ramadan.after.fastedToday': 'آج روزہ رکھا',
+  'ramadan.after.fastingToday': 'آج میرا روزہ ہے',
+
+  // The fast as it runs
+  'ramadan.hero.day': 'رمضان · دن {day} از {total}',
+  'ramadan.hero.iftarIn': 'افطار میں',
+  'ramadan.hero.suhoorIn': 'سحری ختم ہونے میں',
+  'ramadan.hero.iftarA11y': 'افطار میں {countdown}، {time} پر',
+  'ramadan.hero.suhoorA11y': 'سحری ختم ہونے میں {countdown}، {time} پر',
+  'ramadan.hero.at': '{time} پر',
+
+  // Marking fasts
+  'ramadan.status.fasted': 'روزہ رکھا',
+  'ramadan.status.missed': 'چھوٹ گیا',
+  'ramadan.status.excused': 'عذر',
+  'ramadan.grid.day': 'دن {day}',
+  'ramadan.grid.dayStatus': 'دن {day}، {status}',
+  'ramadan.grid.dayOdd': 'دن {day}، آخری عشرے کی طاق رات',
+  'ramadan.grid.dayStatusOdd': 'دن {day}، {status}، آخری عشرے کی طاق رات',
+  'ramadan.grid.hint': 'اس دن کا نشان بدلتا ہے',
+  'ramadan.today.a11y': 'رمضان {year}، دن {day}',
+
+  // Du'a cards, moon sighting, notes
+  'ramadan.dua.readFullA11y': '{reference} مکمل پڑھیں',
+  'ramadan.dua.readFull': 'مکمل پڑھیں ‹',
+  'ramadan.moon.ummAlQura': 'ام القریٰ',
+  'ramadan.moon.later': 'ایک دن بعد',
+  'ramadan.moon.earlier': 'ایک دن پہلے',
+  'ramadan.moon.title': 'آپ کے علاقے میں مہینے کا آغاز',
+  'ramadan.moon.body': 'اپنی مقامی مسجد کی رؤیتِ ہلال کے مطابق رکھیں۔ اس سے ایپ کی ہر ہجری تاریخ بدل جاتی ہے۔',
+  'ramadan.ask.label': 'کسی عالم سے پوچھیں',
+
+  // The timetable
+  'ramadan.timetable.title': 'نظام الاوقات',
+  'ramadan.timetable.day': 'دن',
+  'ramadan.timetable.date': 'تاریخ',
+  'ramadan.timetable.suhoor': 'سحری ختم',
+  'ramadan.timetable.iftar': 'افطار',
+  'ramadan.timetable.row': 'دن {day}، {date}: سحری ختم {suhoor}، افطار {iftar}',
+  'ramadan.timetable.rowToday': 'دن {day}، {date}: سحری ختم {suhoor}، افطار {iftar}، آج',
+  'ramadan.timetable.note': 'سحری فجر پر ختم ہوتی ہے اور افطار مغرب پر، آپ کی نماز کی ترتیبات ({method}) کے مطابق۔ تاریخیں رمضان کے صفحے پر رؤیتِ ہلال کی ترتیب کے مطابق ہیں۔',
+
+  // The last ten nights
+  'ramadan.nights.byNight': 'رات بہ رات',
+  'ramadan.nights.a11y': 'رات {n}، {total} میں سے {done} مکمل',
+  'ramadan.nights.a11yOdd': 'رات {n}، طاق رات، {total} میں سے {done} مکمل',
+  'ramadan.nights.a11yTonight': 'رات {n}، آج رات، {total} میں سے {done} مکمل',
+  'ramadan.nights.a11yOddTonight': 'رات {n}، طاق رات، آج رات، {total} میں سے {done} مکمل',
+  'ramadan.nights.night': 'رات {n}',
+  'ramadan.nights.oddNight': 'طاق رات {n}',
+  'ramadan.nights.nightTonight': 'رات {n} · آج رات',
+  'ramadan.nights.oddNightTonight': 'طاق رات {n} · آج رات',
+  'ramadan.nights.evening': '{date}، مغرب کے بعد',
+  'ramadan.nights.progress': '{total} میں سے {done}',
+  'ramadan.nights.dua': 'اس رات کی دعا',
+  'ramadan.nights.itikaf': 'اعتکاف',
+  'ramadan.nights.itikafAsk': 'اعتکاف کی شرائط (کہاں، کتنی مدت کے لیے، اور کن چیزوں سے ٹوٹتا ہے) مختلف مسالک میں مختلف ہیں۔ شروع کرنے سے پہلے اپنے مقامی عالم سے پوچھ لیں۔',
+  'ramadan.deed.qiyam': 'رات کو نماز پڑھی',
+  'ramadan.deed.quran': 'قرآن پڑھا',
+  'ramadan.deed.dua': 'اس رات کی دعا مانگی',
+  'ramadan.deed.sadaqah': 'صدقہ دیا',
+
+  // The Sunnah of fasting
+  'ramadan.guide.title': 'روزے کی سنتیں',
+  'ramadan.guide.subtitle': 'دعائیں، آیات اور ہر دن کے لیے ایک حدیث',
+  'ramadan.guide.breaking': 'روزہ افطار کرنا',
+  'ramadan.guide.verses': 'روزے کی آیات',
+  'ramadan.guide.eachDay': 'ہر دن کے لیے ایک حدیث',
+  'ramadan.guide.day': 'دن {n}',
+  'ramadan.guide.ask': 'کون روزہ چھوڑ سکتا ہے (مسافر، بیمار، حاملہ یا دودھ پلانے والی)، روزہ کن چیزوں سے ٹوٹتا ہے، اور اس کی قضا یا فدیہ کیسے ادا ہو، ان کی تفصیلات مختلف مسالک میں مختلف ہیں۔ اپنی صورتِ حال کے بارے میں کسی عالم سے پوچھیں۔',
+
+  // Zakat al-Fitr and Eid
+  'ramadan.eid.subtitle': 'نمازِ عید سے پہلے',
+  'ramadan.eid.household': 'آپ کے گھرانے کا صدقۂ فطر',
+  'ramadan.eid.fewer': 'ایک فرد کم',
+  'ramadan.eid.more': 'ایک فرد زیادہ',
+  'ramadan.eid.people.one': 'فرد',
+  'ramadan.eid.people.other': 'افراد',
+  'ramadan.eid.amount': '{n} × ایک صاع بنیادی غذا',
+  'ramadan.eid.measure': 'صاع حجم کا ایک پیمانہ ہے (دونوں ہاتھ ملا کر چار لپ)، تقریباً 2.5 کلو چاول یا گندم: گھر کے ہر فرد کی طرف سے ایک، چھوٹا ہو یا بڑا، نمازِ عید سے پہلے ادا کیا جائے۔',
+  'ramadan.eid.ask': 'آپ کی مقامی غذا میں اس کا ٹھیک وزن، اس کی جگہ رقم دی جا سکتی ہے یا نہیں، اور اس کی مقدار، مختلف مسالک میں مختلف ہیں۔ آپ کی مقامی مسجد ہر سال یہ مقدار بتاتی ہے۔',
+  'ramadan.eid.day': 'عید کا دن',
+  'ramadan.eid.dates': 'نکلنے سے پہلے چند کھجوریں کھائیں، طاق تعداد میں۔',
+  'ramadan.eid.prayer': 'مسلمانوں کے ساتھ نمازِ عید ادا کریں، اور اللہ اکبر کہیں: روزے کی آیت اللہ کی ہدایت پر اس کی بڑائی بیان کرنے پر ختم ہوتی ہے (2:185)۔',
+  'ramadan.eid.greet': 'ایک دوسرے کو مبارکباد دیں، رشتہ داروں سے ملیں، اور ضرورت مندوں کو یاد رکھیں۔',
+  'ramadan.eid.after': 'عید کے بعد',
+
+  // Fasts to make up
+  'ramadan.fasts.stillOwed': '{n} ابھی باقی',
+  'ramadan.fasts.nothingOwed': 'کچھ باقی نہیں',
+  'ramadan.fasts.counts': '{missed} چھوٹے یا عذر · {madeUp} کی قضا ادا',
+  'ramadan.fasts.fewer': '{year} کا ایک قضا روزہ کم کریں',
+  'ramadan.fasts.madeOne': 'میں نے {year} کا ایک قضا روزہ رکھ لیا',
+  'ramadan.fasts.owed': 'باقی',
+  'ramadan.fasts.empty': 'رمضان میں جن دنوں کو آپ چھوٹا ہوا یا عذر نشان زد کرتے ہیں، وہ یہاں گنے جاتے ہیں، تاکہ آپ اگلے رمضان سے پہلے ان کی قضا کر سکیں۔',
+  'ramadan.fasts.ask': 'کسی دن کی قضا لازم ہے یا اس کی جگہ فدیہ (طویل بیماری یا بڑھاپے میں)، اور اگر قضا سے پہلے اگلا رمضان آ جائے تو کیا کریں، یہ سوالات کسی عالم سے پوچھنے کے ہیں۔',
+} satisfies Record<keyof typeof en, string>;

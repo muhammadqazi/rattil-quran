@@ -1,0 +1,187 @@
+import type en from '../en/ramadan';
+
+export default {
+  'ramadan.title': 'رمضان',
+  'ramadan.year': 'رمضان {year}',
+  'ramadan.yearPreview': 'معاينة رمضان',
+  'ramadan.withPlace': '{ramadan} · {place}',
+  'ramadan.cancel': 'إلغاء',
+
+  // The page's subtitle
+  'ramadan.subtitle.during': '{year}هـ · اليوم {day} من {total}',
+  'ramadan.subtitle.before.one': '{year}هـ · يبدأ بعد {n} يوم إن شاء الله',
+  'ramadan.subtitle.before.other': '{year}هـ · يبدأ بعد {n} يوم إن شاء الله',
+  'ramadan.subtitle.eid': 'عيد مبارك · {dua}',
+  'ramadan.subtitle.after': '{year}هـ',
+  'ramadan.subtitle.preview': 'معاينة · {subtitle}',
+
+  // Group labels
+  'ramadan.group.today': 'اليوم',
+  'ramadan.group.month': 'الشهر · صمت {fasted} من {total}',
+  'ramadan.group.quran': 'القرآن',
+  'ramadan.group.tonight': 'الليلة',
+  'ramadan.group.dayHadith': 'اليوم {day} · {title}',
+  'ramadan.group.more': 'المزيد',
+  'ramadan.group.reminders': 'التذكيرات',
+  'ramadan.group.prepare': 'الاستعداد',
+  'ramadan.group.shawwal': 'ست من شوّال · {n} من 6',
+
+  // During the month
+  'ramadan.location.title': 'حدّد موقعك',
+  'ramadan.location.subtitle': 'لمعرفة موعدَي السحور والإفطار حيث أنت',
+  'ramadan.taraweeh.title': 'التراويح الليلة',
+  'ramadan.taraweeh.night': 'الليلة {n}',
+  'ramadan.taraweeh.nightOdd': 'الليلة {n} · من ليالي الوتر في العشر الأواخر',
+  'ramadan.month.toMakeUp': '{n} للقضاء',
+  'ramadan.month.hint': 'اضغط على يوم لتعليمه صائمًا أو فائتًا أو معذورًا. والنقطة تميّز ليالي الوتر في العشر الأواخر.',
+  'ramadan.juz.title': 'الجزء {juz} لليوم',
+  'ramadan.juz.subtitle': 'جزء كل يوم تختم به القرآن في رمضان · الصفحة {page}',
+  'ramadan.seerah.night': 'السيرة في 30 ليلة · الليلة {n}',
+  'ramadan.seerah.sunnahTitle': 'هديه ﷺ',
+  'ramadan.seerah.sunnahSubtitle': 'السيرة في 30 ليلة · الليلة الأخيرة: أن تعيش كما عاش',
+  'ramadan.lastTen.title': 'العشر الأواخر',
+  'ramadan.lastTen.tonightOdd': 'الليلة هي الليلة {n}، من ليالي الوتر: تحرَّ ليلة القدر',
+  'ramadan.lastTen.seek': 'تحرَّ ليلة القدر في الليالي الوتر',
+
+  // Links to the other pages
+  'ramadan.link.timetable': 'مواعيد السحور والإفطار',
+  'ramadan.link.timetableMonth': 'كل أيام الشهر حيث أنت',
+  'ramadan.link.timetableComing': 'الشهر القادم حيث أنت',
+  'ramadan.link.guide': 'أدعية الصيام وسننه',
+  'ramadan.link.guideSubtitle': 'الإفطار، وآيات الصيام، وحديث لكل يوم',
+  'ramadan.link.eid': 'زكاة الفطر والعيد',
+  'ramadan.link.eidDuring': 'على من تجب، وكم مقدارها، ومتى تُخرج؛ وسنن العيد',
+  'ramadan.link.eidBefore': 'على من تجب، وكم مقدارها، ومتى تُخرج',
+  'ramadan.link.eidAfter': 'سنن يوم العيد',
+  'ramadan.link.fasts': 'الأيام التي عليك قضاؤها',
+  'ramadan.link.owed': 'عليك {n}',
+  'ramadan.link.noneRecorded': 'لا شيء مسجّل',
+  'ramadan.link.owedBefore': 'ما زال عليك {n} من قبل',
+  'ramadan.link.makeUpBefore': 'اقضِ ما عليك قبل رمضان، كما كانت عائشة تقضي في شعبان',
+
+  // The Ramadan khatmah
+  'ramadan.khatmah.confirmTitle': 'بدء ختمة رمضان؟',
+  'ramadan.khatmah.confirmBody': 'ستحلّ محل خطة القراءة الحالية.',
+  'ramadan.khatmah.start': 'ابدأ',
+  'ramadan.khatmah.pages': 'الختمة: الصفحات {from}–{to}',
+  'ramadan.khatmah.progress': 'قرأت {done} من {days} وِردًا · تختم في التاسع والعشرين',
+  'ramadan.khatmah.finishTitle': 'اختم القرآن في رمضان هذا',
+  'ramadan.khatmah.finishSubtitle': 'خطة من اليوم الأول إلى التاسع والعشرين: نحو 21 صفحة يوميًا، مع تذكير إن أردت',
+
+  // Reminders
+  'ramadan.reminders.suhoor': 'قبل انتهاء السحور',
+  'ramadan.reminders.suhoorOn': 'قبل الفجر بـ{n} دقيقة · اضغط على الوقت لتغييره',
+  'ramadan.reminders.suhoorOff': 'تذكير قبل الفجر طوال رمضان',
+  'ramadan.reminders.minutes': '{n} د',
+  'ramadan.reminders.iftar': 'عند الإفطار',
+  'ramadan.reminders.iftarSubtitle': 'عند غروب الشمس طوال رمضان',
+
+  // Before the month
+  'ramadan.before.toGo.one': 'يوم متبقٍّ',
+  'ramadan.before.toGo.other': 'أيام متبقية',
+  'ramadan.before.firstFast': 'يُتوقع أول يوم صيام في {date}.',
+  'ramadan.before.firstFastEve': 'يُتوقع أول يوم صيام في {date}، وأول تراويح في الليلة التي قبله ({weekday}).',
+
+  // Eid and after
+  'ramadan.after.eid': 'عيد مبارك',
+  'ramadan.after.title': 'بعد رمضان',
+  'ramadan.after.recorded.one': 'سجّلت {n} يوم صيام في رمضان هذا. تقبّل الله منك.',
+  'ramadan.after.recorded.other': 'سجّلت {n} يوم صيام في رمضان هذا. تقبّل الله منك.',
+  'ramadan.after.accept': 'تقبّل الله صيامك وصلاتك.',
+  'ramadan.after.fastedToday': 'صمت اليوم',
+  'ramadan.after.fastingToday': 'أنا صائم اليوم',
+
+  // The fast as it runs
+  'ramadan.hero.day': 'رمضان {day} من {total}',
+  'ramadan.hero.iftarIn': 'الإفطار بعد',
+  'ramadan.hero.suhoorIn': 'ينتهي السحور بعد',
+  'ramadan.hero.iftarA11y': 'الإفطار بعد {countdown}، الساعة {time}',
+  'ramadan.hero.suhoorA11y': 'ينتهي السحور بعد {countdown}، الساعة {time}',
+  'ramadan.hero.at': 'الساعة {time}',
+
+  // Marking fasts
+  'ramadan.status.fasted': 'صائم',
+  'ramadan.status.missed': 'فائت',
+  'ramadan.status.excused': 'معذور',
+  'ramadan.grid.day': 'اليوم {day}',
+  'ramadan.grid.dayStatus': 'اليوم {day}، {status}',
+  'ramadan.grid.dayOdd': 'اليوم {day}، ليلة وتر من العشر الأواخر',
+  'ramadan.grid.dayStatusOdd': 'اليوم {day}، {status}، ليلة وتر من العشر الأواخر',
+  'ramadan.grid.hint': 'يغيّر حالة هذا اليوم',
+  'ramadan.today.a11y': 'رمضان {year}، اليوم {day}',
+
+  // Du'a cards, moon sighting, notes
+  'ramadan.dua.readFullA11y': 'اقرأ {reference} كاملًا',
+  'ramadan.dua.readFull': 'اقرأه كاملًا ›',
+  'ramadan.moon.ummAlQura': 'أم القرى',
+  'ramadan.moon.later': 'بعده بيوم',
+  'ramadan.moon.earlier': 'قبله بيوم',
+  'ramadan.moon.title': 'حيث تعيش، تبدأ الشهور',
+  'ramadan.moon.body': 'اتبع رؤية الهلال في مسجدك المحلي. يغيّر هذا كل تاريخ هجري في التطبيق.',
+  'ramadan.ask.label': 'اسأل أهل العلم',
+
+  // The timetable
+  'ramadan.timetable.title': 'المواعيد',
+  'ramadan.timetable.day': 'اليوم',
+  'ramadan.timetable.date': 'التاريخ',
+  'ramadan.timetable.suhoor': 'نهاية السحور',
+  'ramadan.timetable.iftar': 'الإفطار',
+  'ramadan.timetable.row': 'اليوم {day}، {date}: ينتهي السحور {suhoor}، والإفطار {iftar}',
+  'ramadan.timetable.rowToday': 'اليوم {day}، {date}: ينتهي السحور {suhoor}، والإفطار {iftar}، اليوم',
+  'ramadan.timetable.note': 'ينتهي السحور عند الفجر، والإفطار عند المغرب، وفق إعدادات الصلاة لديك ({method}). وتتبع التواريخ إعداد رؤية الهلال في صفحة رمضان.',
+
+  // The last ten nights
+  'ramadan.nights.byNight': 'ليلةً ليلة',
+  'ramadan.nights.a11y': 'الليلة {n}، أتممت {done} من {total}',
+  'ramadan.nights.a11yOdd': 'الليلة {n}، ليلة وتر، أتممت {done} من {total}',
+  'ramadan.nights.a11yTonight': 'الليلة {n}، الليلة، أتممت {done} من {total}',
+  'ramadan.nights.a11yOddTonight': 'الليلة {n}، ليلة وتر، الليلة، أتممت {done} من {total}',
+  'ramadan.nights.night': 'الليلة {n}',
+  'ramadan.nights.oddNight': 'ليلة وتر {n}',
+  'ramadan.nights.nightTonight': 'الليلة {n} · الليلة',
+  'ramadan.nights.oddNightTonight': 'ليلة وتر {n} · الليلة',
+  'ramadan.nights.evening': '{date}، بعد المغرب',
+  'ramadan.nights.progress': '{done} من {total}',
+  'ramadan.nights.dua': 'دعاء الليلة',
+  'ramadan.nights.itikaf': 'الاعتكاف',
+  'ramadan.nights.itikafAsk': 'تختلف المذاهب في شروط الاعتكاف (مكانه، ومدته، وما يبطله). اسأل أهل العلم في بلدك قبل أن تبدأ.',
+  'ramadan.deed.qiyam': 'قمت الليل',
+  'ramadan.deed.quran': 'قرأت القرآن',
+  'ramadan.deed.dua': 'دعوت بدعاء الليلة',
+  'ramadan.deed.sadaqah': 'تصدّقت',
+
+  // The Sunnah of fasting
+  'ramadan.guide.title': 'سنن الصيام',
+  'ramadan.guide.subtitle': 'أدعية وآيات وحديث لكل يوم',
+  'ramadan.guide.breaking': 'الإفطار',
+  'ramadan.guide.verses': 'آيات الصيام',
+  'ramadan.guide.eachDay': 'حديث لكل يوم',
+  'ramadan.guide.day': 'اليوم {n}',
+  'ramadan.guide.ask': 'من يجوز له الفطر (المسافر والمريض والحامل والمرضع)، وما يُفطِّر، وكيفية القضاء أو إخراج الفدية، تختلف تفاصيلها بين المذاهب. اسأل أهل العلم عن حالتك.',
+
+  // Zakat al-Fitr and Eid
+  'ramadan.eid.subtitle': 'قبل صلاة العيد',
+  'ramadan.eid.household': 'زكاة الفطر عن أهل بيتك',
+  'ramadan.eid.fewer': 'شخص أقل',
+  'ramadan.eid.more': 'شخص إضافي',
+  'ramadan.eid.people.one': 'شخص',
+  'ramadan.eid.people.other': 'أشخاص',
+  'ramadan.eid.amount': '{n} × صاع من قوت البلد',
+  'ramadan.eid.measure': 'الصاع مكيال (أربع حفنات بملء الكفّين)، يعادل نحو 2.5 كغ من الأرز أو القمح: صاع عن كل فرد في البيت، صغيرًا كان أو كبيرًا، يُخرج قبل صلاة العيد.',
+  'ramadan.eid.ask': 'يختلف العلماء في الوزن الدقيق من قوت بلدك، وفي جواز إخراجها نقدًا ومقداره. ويُعلن مسجدك المحلي المقدار كل عام.',
+  'ramadan.eid.day': 'يوم العيد',
+  'ramadan.eid.dates': 'كُل تمرات قبل الخروج، وترًا.',
+  'ramadan.eid.prayer': 'صلِّ العيد مع المسلمين، وكبّر الله: فآية الصيام تُختم بتكبير الله على ما هدانا (2:185).',
+  'ramadan.eid.greet': 'تبادلوا التهاني، وزوروا الأهل، وتذكّروا المحتاجين.',
+  'ramadan.eid.after': 'بعد العيد',
+
+  // Fasts to make up
+  'ramadan.fasts.stillOwed': 'ما زال عليك {n}',
+  'ramadan.fasts.nothingOwed': 'لا شيء عليك',
+  'ramadan.fasts.counts': '{missed} فائت أو بعذر · {madeUp} مقضيّ',
+  'ramadan.fasts.fewer': 'إنقاص يوم مقضيّ من {year}',
+  'ramadan.fasts.madeOne': 'قضيت يومًا من {year}',
+  'ramadan.fasts.owed': 'عليك',
+  'ramadan.fasts.empty': 'تُحسب هنا الأيام التي تعلّمها فائتة أو بعذر في رمضان، لتقضيها قبل رمضان القادم.',
+  'ramadan.fasts.ask': 'هل يجب قضاء اليوم أم تُخرج الفدية بدلًا منه (للمرض المزمن أو الكِبَر)، وما الحكم إن مرّ رمضان قبل القضاء: هذه مسائل يُسأل عنها أهل العلم.',
+} satisfies Record<keyof typeof en, string>;

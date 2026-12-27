@@ -1,0 +1,217 @@
+# The Ramadan module's content. Built into assets/data/ramadan.json by `npm run build:seerah`,
+# which checks every hadith excerpt and du'a against the Arabic text and every verse against
+# the Quran database, as for the Seerah. Format and rules: README.md.
+
+# One hadith for each day of Ramadan, in order.
+days:
+  - title: Fast when you see the moon
+    ref: "bukhari:1909"
+    excerpt: "صوموا لرؤيته، وأفطروا لرؤيته، فإن غبي عليكم فأكملوا عدة شعبان ثلاثين"
+    meaning: "The Prophet ﷺ said: fast when you see it (the new moon), and end the fast when you see it. If it is hidden from you, complete thirty days of Sha'ban."
+    review: draft
+  - title: The gates of the heavens open
+    ref: "bukhari:1899"
+    excerpt: "إذا دخل شهر رمضان فتحت أبواب السماء، وغلقت أبواب جهنم، وسلسلت الشياطين"
+    meaning: "The Messenger of Allah ﷺ said: when the month of Ramadan begins, the gates of the heavens are opened, the gates of Hell are closed, and the devils are chained."
+    review: draft
+  - title: O seeker of good, come forward
+    ref: "tirmidhi:682"
+    excerpt: "وينادي مناد يا باغي الخير أقبل ويا باغي الشر أقصر ولله عتقاء من النار وذلك كل ليلة"
+    meaning: "From the first night of Ramadan, a caller calls out: O seeker of good, come forward; O seeker of evil, hold back. And Allah frees people from the Fire, and that is every night."
+    review: draft
+  - title: Forgiveness for the whole past
+    ref: "bukhari:1901"
+    excerpt: "ومن صام رمضان إيمانا واحتسابا غفر له ما تقدم من ذنبه"
+    meaning: "The Prophet ﷺ said: whoever fasts Ramadan out of faith and hoping for its reward, his past sins are forgiven."
+    review: draft
+  - title: Fasting is a shield
+    ref: "bukhari:1894"
+    excerpt: "الصيام جنة، فلا يرفث ولا يجهل، وإن امرؤ قاتله أو شاتمه فليقل إني صائم. مرتين"
+    meaning: "The Messenger of Allah ﷺ said: fasting is a shield. So let the one fasting not speak obscenely or act foolishly. If someone fights or insults him, let him say twice: I am fasting."
+    review: draft
+  - title: Fasting is for Me
+    ref: "bukhari:1904"
+    excerpt: "قال الله كل عمل ابن آدم له إلا الصيام، فإنه لي، وأنا أجزي به"
+    meaning: "The Messenger of Allah ﷺ said: Allah says, every deed of the son of Adam is for himself except fasting; it is for Me, and I will reward it."
+    review: draft
+  - title: Two joys for the one who fasts
+    ref: "bukhari:1904"
+    excerpt: "للصائم فرحتان يفرحهما إذا أفطر فرح، وإذا لقي ربه فرح بصومه"
+    meaning: "The one who fasts has two joys: a joy when he breaks his fast, and a joy when he meets his Lord because of his fasting."
+    review: draft
+  - title: The gate of al-Rayyan
+    ref: "bukhari:1896"
+    excerpt: "إن في الجنة بابا يقال له الريان، يدخل منه الصائمون يوم القيامة، لا يدخل منه أحد غيرهم"
+    meaning: "The Prophet ﷺ said: in Paradise there is a gate called al-Rayyan. Those who fast will enter by it on the Day of Resurrection, and no one else will enter by it."
+    review: draft
+  - title: More than leaving food
+    ref: "bukhari:1903"
+    excerpt: "من لم يدع قول الزور والعمل به فليس لله حاجة في أن يدع طعامه وشرابه"
+    meaning: "The Messenger of Allah ﷺ said: whoever does not give up false speech and acting on it, Allah has no need of his giving up his food and drink."
+    review: draft
+  - title: There is blessing in suhoor
+    ref: "bukhari:1923"
+    excerpt: "تسحروا فإن في السحور بركة"
+    meaning: "The Prophet ﷺ said: eat suhoor, for in suhoor there is blessing."
+    review: draft
+  - title: Suhoor close to dawn
+    ref: "bukhari:1921"
+    excerpt: "تسحرنا مع النبي صلى الله عليه وسلم ثم قام إلى الصلاة. قلت كم كان بين الأذان والسحور قال قدر خمسين آية"
+    meaning: "Zayd ibn Thabit said: we ate suhoor with the Prophet ﷺ, then he stood for the prayer. Asked how long was between the adhan and the suhoor, he said: as long as it takes to recite fifty verses."
+    review: draft
+  - title: Eat until the second adhan
+    ref: "bukhari:1918"
+    excerpt: "كلوا واشربوا حتى يؤذن ابن أم مكتوم، فإنه لا يؤذن حتى يطلع الفجر"
+    meaning: "Bilal used to call the adhan while it was still night, and the Messenger of Allah ﷺ said: eat and drink until Ibn Umm Maktum calls the adhan, for he does not call it until dawn breaks."
+    review: draft
+  - title: Hasten to break the fast
+    ref: "bukhari:1957"
+    excerpt: "لا يزال الناس بخير ما عجلوا الفطر"
+    meaning: "The Messenger of Allah ﷺ said: people will remain in good as long as they hasten to break the fast."
+    review: draft
+  - title: When night comes, the fast is over
+    ref: "bukhari:1954"
+    excerpt: "إذا أقبل الليل من ها هنا، وأدبر النهار من ها هنا، وغربت الشمس، فقد أفطر الصائم"
+    meaning: "The Messenger of Allah ﷺ said: when night comes from this side, and the day leaves from that side, and the sun has set, the one fasting has broken his fast."
+    review: draft
+  - title: If you eat out of forgetfulness
+    ref: "bukhari:1933"
+    excerpt: "إذا نسي فأكل وشرب فليتم صومه، فإنما أطعمه الله وسقاه"
+    meaning: "The Prophet ﷺ said: if someone forgets and eats or drinks, let him complete his fast, for it was Allah who fed him and gave him drink."
+    review: draft
+  - title: The most generous in Ramadan
+    ref: "bukhari:1902"
+    excerpt: "كان النبي صلى الله عليه وسلم أجود الناس بالخير، وكان أجود ما يكون في رمضان، حين يلقاه جبريل"
+    meaning: "Ibn Abbas said: the Prophet ﷺ was the most generous of people in doing good, and he was most generous in Ramadan, when Jibril met him every night to go over the Quran with him."
+    review: draft
+  - title: Feed someone who is fasting
+    ref: "tirmidhi:807"
+    excerpt: "من فطر صائما كان له مثل أجره غير أنه لا ينقص من أجر الصائم شيئا"
+    meaning: "The Messenger of Allah ﷺ said: whoever gives a fasting person something to break his fast with has a reward like his, without anything being taken from the fasting person's reward."
+    review: draft
+  - title: Standing in prayer at night
+    ref: "bukhari:2008"
+    excerpt: "من قامه إيمانا واحتسابا غفر له ما تقدم من ذنبه"
+    meaning: "The Messenger of Allah ﷺ said of Ramadan: whoever stands in prayer during it out of faith and hoping for its reward, his past sins are forgiven."
+    review: draft
+  - title: Night prayer in the mosque
+    ref: "bukhari:2012"
+    excerpt: "ولكني خشيت أن تفترض عليكم فتعجزوا عنها"
+    meaning: "The Prophet ﷺ led the people in night prayer in the mosque for several nights, then stayed home, saying: your place was not hidden from me, but I feared it would be made obligatory on you and you would be unable to keep it."
+    review: draft
+  - title: Fasting while travelling
+    ref: "bukhari:1947"
+    excerpt: "كنا نسافر مع النبي صلى الله عليه وسلم فلم يعب الصائم على المفطر، ولا المفطر على الصائم"
+    meaning: "Anas said: we travelled with the Prophet ﷺ, and the one fasting did not find fault with the one not fasting, nor the one not fasting with the one fasting."
+    review: draft
+  - title: Seek Laylat al-Qadr in the last ten
+    ref: "bukhari:2020"
+    excerpt: "تحروا ليلة القدر في العشر الأواخر من رمضان"
+    meaning: "The Messenger of Allah ﷺ would stay in the mosque in the last ten nights of Ramadan, and say: seek Laylat al-Qadr in the last ten nights of Ramadan."
+    review: draft
+  - title: He gave the nights his all
+    ref: "bukhari:2024"
+    excerpt: "كان النبي صلى الله عليه وسلم إذا دخل العشر شد مئزره، وأحيا ليله، وأيقظ أهله"
+    meaning: "Aishah said: when the last ten nights began, the Prophet ﷺ would tighten his waist wrapper, spend the night in worship, and wake his family."
+    review: draft
+  - title: Seek it in the odd nights
+    ref: "bukhari:2017"
+    excerpt: "تحروا ليلة القدر في الوتر من العشر الأواخر من رمضان"
+    meaning: "The Messenger of Allah ﷺ said: seek Laylat al-Qadr in the odd nights of the last ten of Ramadan."
+    review: draft
+  - title: I'tikaf in the last ten nights
+    ref: "bukhari:2026"
+    excerpt: "كان يعتكف العشر الأواخر من رمضان حتى توفاه الله، ثم اعتكف أزواجه من بعده"
+    meaning: "Aishah said: the Prophet ﷺ would stay in the mosque for i'tikaf in the last ten nights of Ramadan until Allah took him, and his wives did i'tikaf after him."
+    review: draft
+  - title: The Night of Decree
+    ref: "bukhari:2014"
+    excerpt: "ومن قام ليلة القدر إيمانا واحتسابا غفر له ما تقدم من ذنبه"
+    meaning: "The Prophet ﷺ said: whoever stands in prayer on Laylat al-Qadr out of faith and hoping for its reward, his past sins are forgiven."
+    review: draft
+  - title: Making up missed fasts
+    ref: "bukhari:1950"
+    excerpt: "كان يكون على الصوم من رمضان، فما أستطيع أن أقضي إلا في شعبان"
+    meaning: "Aishah said: I would owe fasts from Ramadan, and I could not make them up until Sha'ban."
+    review: draft
+  - title: Zakat al-Fitr
+    ref: "bukhari:1503"
+    excerpt: "فرض رسول الله صلى الله عليه وسلم زكاة الفطر صاعا من تمر، أو صاعا من شعير على العبد والحر، والذكر والأنثى، والصغير والكبير من المسلمين"
+    meaning: "Ibn Umar said: the Messenger of Allah ﷺ made Zakat al-Fitr obligatory, a sa' of dates or a sa' of barley, on every Muslim, slave and free, male and female, young and old."
+    review: draft
+  - title: A purification for the one who fasted
+    ref: "abudawud:1609"
+    excerpt: "فرض رسول الله صلى الله عليه وسلم زكاة الفطر طهرة للصائم من اللغو والرفث وطعمة للمساكين"
+    meaning: "Ibn Abbas said: the Messenger of Allah ﷺ made Zakat al-Fitr obligatory as a purification for the one who fasted from idle and indecent talk, and as food for the poor."
+    review: draft
+  - title: Dates before the Eid prayer
+    ref: "bukhari:953"
+    excerpt: "كان رسول الله صلى الله عليه وسلم لا يغدو يوم الفطر حتى يأكل تمرات"
+    meaning: "Anas said: on the day of Eid al-Fitr, the Messenger of Allah ﷺ would not go out until he had eaten some dates, an odd number of them."
+    review: draft
+  - title: Six days of Shawwal
+    ref: "muslim:1164"
+    excerpt: "من صام رمضان ثم أتبعه ستا من شوال كان كصيام الدهر"
+    meaning: "The Messenger of Allah ﷺ said: whoever fasts Ramadan and follows it with six days of Shawwal, it is as if he fasted for a lifetime."
+    review: draft
+
+duas:
+  - id: iftar
+    title: On breaking the fast
+    when: When you break your fast
+    ref: "abudawud:2357"
+    excerpt: "ذهب الظمأ وابتلت العروق وثبت الأجر إن شاء الله"
+    translit: "Dhahaba ẓ-ẓama'u wabtallati l-ʿurūqu wa thabata l-ajru in shā' Allāh."
+    meaning: "The thirst has gone, the veins are moistened, and the reward is certain, if Allah wills."
+  - id: qadr
+    title: On Laylat al-Qadr
+    when: Through the last ten nights
+    ref: "tirmidhi:3513"
+    excerpt: "اللهم إنك عفو كريم تحب العفو فاعف عني"
+    translit: "Allāhumma innaka ʿafuwwun karīmun tuḥibbu l-ʿafwa faʿfu ʿannī."
+    meaning: "O Allah, You are Pardoning and Generous, You love to pardon, so pardon me. (Aishah asked what to say if she knew which night was Laylat al-Qadr, and he ﷺ taught her this.)"
+
+# The Sunnah of breaking the fast, shown with the du'a.
+iftar:
+  ref: "abudawud:2356"
+  excerpt: "كان رسول الله صلى الله عليه وسلم يفطر على رطبات قبل أن يصلي فإن لم تكن رطبات فعلى تمرات فإن لم تكن حسا حسوات من ماء"
+  meaning: "Anas said: the Messenger of Allah ﷺ would break his fast with fresh dates before praying. If there were none, then with dried dates, and if there were none, he would take a few sips of water."
+
+# Verses shown on the Ramadan page.
+verses:
+  fasting: "2:183-185"
+  near: "2:186"
+  qadr: "97:1-5"
+
+# Seerah in 30 nights: one episode each night, in order (ids from content/seerah/timeline.yaml).
+# Night 30 points to His way ﷺ.
+seerahNights:
+  - birth
+  - chest-opening
+  - khadijah
+  - kabah
+  - first-revelation
+  - first-believers
+  - safa
+  - abyssinia-1
+  - umar
+  - boycott
+  - grief
+  - taif
+  - isra
+  - aqabah
+  - hijrah
+  - qiblah
+  - badr
+  - uhud
+  - trench
+  - hudaybiyah
+  - letters
+  - khaybar
+  - mutah
+  - conquest
+  - hunayn
+  - tabuk
+  - delegations
+  - farewell-hajj
+  - passing

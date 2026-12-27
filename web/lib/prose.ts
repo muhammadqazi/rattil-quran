@@ -1,0 +1,3 @@
+/** Styles for rendered Markdown articles (Markdown has no classes of its own). */
+export const ARTICLE_PROSE =
+  '[font-family:var(--font-serif),var(--font-amiri-quran),sans-serif] text-[18px] leading-[1.8] [&_p]:[unicode-bidi:plaintext] [&_p]:text-start text-ink-2 [&>*+*]:mt-[1.2em] [&_h2]:mt-[2em] [&_h2]:text-[28px] [&_h2]:font-light [&_h2]:tracking-[-0.02em] [&_h2]:leading-tight [&_h2]:text-ink [&_h3]:mt-[1.6em] [&_h3]:text-[22px] [&_h3]:text-ink [&_a]:text-accent [&_a]:underline [&_a]:underline-offset-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:list-decimal [&_ol]:pl-6 [&_li+li]:mt-2 [&_strong]:font-semibold [&_strong]:text-ink [&_blockquote]:border-l-2 [&_blockquote]:border-accent [&_blockquote]:pl-5 [&_blockquote>*+*]:mt-3 [&_hr]:my-10 [&_hr]:border-hairline';

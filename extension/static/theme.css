@@ -1,0 +1,79 @@
+/* Shared by the popup and the Quran reader: the app's black-and-white look (src/constants/theme.ts) and its
+   faces, so the extension looks like Rattil Quran on the phone. Dark by default; light follows the computer. */
+@font-face {
+  font-family: 'Manrope';
+  src: url('fonts/manrope-400.ttf') format('truetype');
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('fonts/manrope-500.ttf') format('truetype');
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Manrope';
+  src: url('fonts/manrope-600.ttf') format('truetype');
+  font-weight: 600 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Amiri Quran';
+  src: url('fonts/amiri-quran.woff2') format('woff2');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Cairo';
+  src: url('fonts/cairo.ttf') format('truetype');
+  font-display: swap;
+}
+
+:root {
+  --bg: #000000;
+  --ink: #ffffff;
+  --ink-2: #9a9a9a;
+  --ink-soft: #dadada;
+  --line: #2a2a2a;
+  --rule: #1c1c1c;
+  --surface: #141414;
+  --strong: #3a3a3a;
+  /* The one filled control per screen: white on dark, black on light. */
+  --fill: #ffffff;
+  --on-fill: #000000;
+  --page: #000000;
+  --page-text: #ffffff;
+  --verse-marker: #9a9a9a;
+  --verse-highlight: rgba(255, 255, 255, 0.14);
+  --hover: rgba(255, 255, 255, 0.06);
+  --sans: 'Manrope', 'Cairo', system-ui, sans-serif;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #ffffff;
+    --ink: #000000;
+    --ink-2: #6b6b6b;
+    --ink-soft: #2a2a2a;
+    --line: #e5e5e5;
+    --rule: #eeeeee;
+    --surface: #f5f5f5;
+    --strong: #cfcfcf;
+    --fill: #000000;
+    --on-fill: #ffffff;
+    --page: #ffffff;
+    --page-text: #000000;
+    --verse-marker: #6b6b6b;
+    --verse-highlight: rgba(0, 0, 0, 0.08);
+    --hover: rgba(0, 0, 0, 0.04);
+    color-scheme: light;
+  }
+}
+
+/* No scroll bars, as on the phone: everything still scrolls with the wheel, trackpad and keys. */
+* {
+  scrollbar-width: none;
+}
+*::-webkit-scrollbar {
+  display: none;
+}

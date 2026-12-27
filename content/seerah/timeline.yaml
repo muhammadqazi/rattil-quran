@@ -1,0 +1,1017 @@
+# The Seerah timeline, in order: every node the animated timeline shows.
+# Nodes with an episode have a matching file in episodes/<id>.md.
+#
+# Sources, strictest first:
+#   quran:  a verse that itself names or describes the event
+#   hadith: collection:number (the standard citation number, as on sunnah.com) plus an
+#           Arabic excerpt; the build checks the excerpt against that hadith's text
+#   book:   a classical work (e.g. Sirat Ibn Hisham) we can't check automatically; the
+#           build flags it and the reviewer must confirm it
+# Never add a source from memory. Everything is a draft until a reviewer approves it.
+# Built into assets/data/seerah.json by `npm run build:seerah`.
+
+periods:
+  before: Before prophethood
+  makkah: Makkah
+  hijrah: Hijrah
+  madinah: Madinah
+
+# Places on the timeline's schematic map (x, y in a 92 x 76 box; north is up).
+places:
+  makkah: { name: Makkah, x: 58, y: 52 }
+  hira: { name: Hira, x: 60, y: 49 }
+  madinah: { name: Madinah, x: 50, y: 24 }
+  taif: { name: "Ta'if", x: 68, y: 56 }
+  abyssinia: { name: Abyssinia, x: 16, y: 68 }
+  badr: { name: Badr, x: 42, y: 36 }
+  uhud: { name: Uhud, x: 51, y: 20 }
+  khaybar: { name: Khaybar, x: 52, y: 10 }
+  tabuk: { name: Tabuk, x: 37, y: 7 }
+  mutah: { name: "Mu'tah", x: 27, y: 1 }
+  mina: { name: Mina, x: 62, y: 53 }
+  najd: { name: Najd, x: 74, y: 22 }
+  coast: { name: The coast, x: 37, y: 29 }
+  muraysi: { name: "Al-Muraysi'", x: 44, y: 41 }
+  hunayn: { name: Hunayn, x: 64, y: 50 }
+
+# Threads branch off the main line: Abyssinia runs alongside the Makkah years and rejoins
+# at Khaybar (Bukhari 3876); Ta'if is a loop out and back at one node.
+threads:
+  - { id: abyssinia, label: Muslims living in Abyssinia, from: abyssinia-1, to: khaybar }
+  - { id: taif, loop: taif }
+
+nodes:
+  - id: birth
+    title: The Year of the Elephant and his birth ﷺ
+    when: c. 570 CE
+    note: Year of the Elephant
+    period: before
+    place: makkah
+    major: true
+    verses: [ "105:1-5" ]
+    sources:
+      - { book: Sirat Ibn Hisham, note: Birth in the Year of the Elephant }
+    review: draft
+  - id: chest-opening
+    title: The opening of his chest
+    when: Childhood
+    note: While a boy, with his nursing mother
+    period: before
+    place: makkah
+    sources:
+      - hadith: muslim:162
+        excerpt: أتاه جبريل صلى الله عليه وسلم وهو يلعب مع الغلمان فأخذه فصرعه فشق عن قلبه
+      - tafsir: ibn-kathir
+        ayah: 94:1
+        excerpt: "فقال أحدهما لصاحبه : افلق صدره . فهوى أحدهما إلى صدري ففلقه فيما أرى بلا دم ولا وجع"
+    review: draft
+    verses:
+      - 94:1
+  - id: aminah
+    title: His mother Aminah passes away
+    when: c. 576 CE
+    note: Age 6
+    period: before
+    place: makkah
+    sources:
+      - { book: Sirat Ibn Hisham, note: Death of Aminah when he was six }
+      - tafsir: ibn-kathir
+        ayah: 93:6
+        excerpt: ثم توفيت أمه آمنة بنت وهب وله من العمر ست سنين
+    review: draft
+    verses:
+      - 93:6
+  - id: shepherd
+    title: A shepherd for the people of Makkah
+    when: Before prophethood
+    note: Grazing sheep for a wage
+    period: before
+    place: makkah
+    sources:
+      - hadith: bukhari:2262
+        excerpt: نعم كنت أرعاها على قراريط لأهل مكة
+    review: draft
+  - id: khadijah
+    title: Marriage to Khadijah
+    when: c. 595 CE
+    note: Age 25
+    period: before
+    place: makkah
+    sources:
+      - { book: Sirat Ibn Hisham, note: Marriage to Khadijah at twenty-five }
+    review: draft
+  - id: kabah
+    title: Rebuilding the Ka'bah
+    when: c. 605 CE
+    note: Before prophethood
+    period: before
+    place: makkah
+    sources:
+      - { hadith: "bukhari:3829", excerpt: "لما بنيت الكعبة ذهب النبي صلى الله عليه وسلم وعباس ينقلان الحجارة" }
+    review: draft
+  - id: first-revelation
+    title: The first revelation in Hira
+    when: c. 610 CE
+    note: Year 1 of prophethood
+    period: makkah
+    place: hira
+    major: true
+    verses: [ "96:1-3" ]
+    sources:
+      - { hadith: "bukhari:3", excerpt: "حتى جاءه الحق وهو في غار حراء" }
+    review: draft
+  - id: muddaththir
+    title: 'The revelation resumes: "O you wrapped in your cloak"'
+    when: Early Makkah years
+    note: After the pause in revelation
+    period: makkah
+    place: makkah
+    verses:
+      - 74:1-5
+    sources:
+      - hadith: bukhari:4
+        excerpt: فإذا الملك الذي جاءني بحراء جالس على كرسي بين السماء والأرض
+    review: draft
+  - id: first-believers
+    title: The first believers
+    when: Early Makkah years
+    note: Makkah years
+    period: makkah
+    place: makkah
+    sources:
+      - hadith: bukhari:3857
+        excerpt: رأيت رسول الله صلى الله عليه وسلم وما معه إلا خمسة أعبد وامرأتان، وأبو بكر
+      - hadith: bukhari:3858
+        excerpt: ولقد مكثت سبعة أيام وإني لثلث الإسلام
+    review: draft
+  - id: abu-dharr
+    title: Abu Dharr accepts Islam
+    when: Makkah years
+    note: Makkah years
+    period: makkah
+    place: makkah
+    sources:
+      - hadith: bukhari:3522
+        excerpt: يا معشر قريش، إني أشهد أن لا إله إلا الله، وأشهد أن محمدا عبده ورسوله
+    review: draft
+  - id: safa
+    title: Warning his kin
+    when: c. 613 CE
+    note: Early Makkah years
+    period: makkah
+    place: makkah
+    verses: [ "26:214" ]
+    sources:
+      - { hadith: "bukhari:2753", excerpt: "حين أنزل الله عز وجل {وأنذر عشيرتك الأقربين}" }
+    review: draft
+  - id: najm
+    title: The prostration of Surat al-Najm
+    when: Makkah years
+    note: Makkah years
+    period: makkah
+    place: makkah
+    sources:
+      - hadith: bukhari:1067
+        excerpt: قرأ النبي صلى الله عليه وسلم النجم بمكة فسجد فيها
+      - tafsir: ibn-kathir
+        ayah: 53:62
+        excerpt: سجد النبي - صلى الله عليه وسلم - بالنجم ، وسجد معه المسلمون والمشركون والجن والإنس
+    review: draft
+    verses:
+      - 53:62
+  - id: kabah-harm
+    title: Harmed at the Ka'bah
+    when: Makkah years
+    note: Makkah years
+    period: makkah
+    place: makkah
+    sources:
+      - hadith: bukhari:240
+        excerpt: كان يصلي عند البيت، وأبو جهل وأصحاب له جلوس
+      - hadith: bukhari:4815
+        excerpt: أخبرني بأشد، ما صنع المشركون برسول الله صلى الله عليه وسلم
+      - tafsir: ibn-kathir
+        ayah: 40:28
+        excerpt: بينا رسول الله - صلى الله عليه وسلم - يصلي بفناء الكعبة إذ أقبل عقبة بن أبي معيط ، فأخذ بمنكب رسول الله - صلى الله عليه وسلم - ولوى ثوبه في عنقه
+    review: draft
+    verses:
+      - 40:28
+  - id: abu-jahl
+    title: Abu Jahl's threat
+    when: Makkah years
+    note: Makkah years
+    period: makkah
+    place: makkah
+    verses:
+      - 96:9-14
+    sources:
+      - hadith: muslim:2797
+        excerpt: لئن رأيته يفعل ذلك لأطأن على رقبته
+      - hadith: bukhari:4958
+        excerpt: لئن رأيت محمدا يصلي عند الكعبة لأطأن على عنقه
+    review: draft
+  - id: khabbab
+    title: '"But you are in a hurry"'
+    when: Makkah years
+    note: Makkah years
+    period: makkah
+    place: makkah
+    sources:
+      - hadith: bukhari:3612
+        excerpt: شكونا إلى رسول الله صلى الله عليه وسلم وهو متوسد بردة له في ظل الكعبة
+    review: draft
+  - id: abyssinia-1
+    title: "Hijrah to Abyssinia"
+    when: c. 615 CE
+    note: Year 5 of prophethood
+    period: makkah
+    place: abyssinia
+    major: true
+    route: [ makkah, abyssinia ]
+    sources:
+      - { hadith: "bukhari:3905", excerpt: "فلما ابتلي المسلمون خرج أبو بكر مهاجرا نحو أرض الحبشة" }
+      - { book: Sirat Ibn Hisham, note: Year 5 of prophethood }
+    review: draft
+  - id: abyssinia-2
+    title: "Ja'far and the Muslims with the Negus"
+    when: c. 616 CE
+    note: Makkah years
+    period: makkah
+    place: abyssinia
+    route: [ makkah, abyssinia ]
+    sources:
+      - { hadith: "bukhari:3876", excerpt: "إلى النجاشي بالحبشة، فوافقنا جعفر بن أبي طالب" }
+      - tafsir: ibn-kathir
+        ayah: 3:199
+        excerpt: "فقال المنافقون : يصلي على علج مات بأرض الحبشة : فأنزل الله"
+    review: draft
+    verses:
+      - 3:199
+  - id: umar
+    title: Umar accepts Islam
+    when: c. 616 CE
+    note: Makkah years
+    period: makkah
+    place: makkah
+    sources:
+      - { hadith: "bukhari:3863", excerpt: "ما زلنا أعزة منذ أسلم عمر" }
+      - tafsir: qurtubi
+        ayah: 20:1
+        excerpt: فرجع عمر عامدا إلى أخته وختنه وعندهما خباب بن الأرت معه صحيفة فيها ( طه ) يقرئهما إياها
+    review: draft
+    verses:
+      - 20:1
+  - id: moon
+    title: The splitting of the moon
+    when: Makkah years
+    note: Makkah years
+    period: makkah
+    place: makkah
+    verses:
+      - 54:1
+    sources:
+      - quran: 54:1
+      - hadith: bukhari:3637
+        excerpt: أن أهل مكة سألوا رسول الله صلى الله عليه وسلم أن يريهم آية، فأراهم انشقاق القمر
+    review: draft
+  - id: boycott
+    title: The boycott of Banu Hashim
+    when: c. 617 CE
+    note: Makkah years
+    period: makkah
+    place: makkah
+    sources:
+      - { hadith: "bukhari:1590", excerpt: "وذلك أن قريشا وكنانة تحالفت على بني هاشم" }
+    review: draft
+  - id: grief
+    title: The death of Abu Talib
+    when: c. 619 CE
+    note: Year 10 of prophethood
+    period: makkah
+    place: makkah
+    verses: [ "28:56" ]
+    sources:
+      - { hadith: "bukhari:3884", excerpt: "ونزلت {إنك لا تهدي من أحببت}" }
+    review: draft
+  - id: taif
+    title: "The journey to Ta'if"
+    when: c. 619 CE
+    note: Year 10 of prophethood
+    period: makkah
+    place: taif
+    major: true
+    route: [ makkah, taif ]
+    sources:
+      - { hadith: "bukhari:3231", excerpt: "إذ عرضت نفسي على ابن عبد ياليل بن عبد كلال" }
+      - tafsir: qurtubi
+        ayah: 46:29
+        excerpt: ثم انصرف النبي - صلى الله عليه وسلم - حين يئس من خير ثقيف ، حتى إذا كان ببطن نخلة قام من الليل يصلي فمر به نفر من جن أهل نصيبين
+    review: draft
+    verses:
+      - 46:29
+  - id: aishah
+    title: Marriage to Aishah
+    when: Before the Hijrah
+    note: About two years after Khadijah's death
+    period: makkah
+    place: makkah
+    sources:
+      - hadith: bukhari:3896
+        excerpt: توفيت خديجة قبل مخرج النبي صلى الله عليه وسلم إلى المدينة بثلاث سنين، فلبث سنتين أو قريبا من ذلك، ونكح عائشة
+      - hadith: bukhari:3895
+        excerpt: أريتك في المنام مرتين
+    review: draft
+  - id: jinn
+    title: The jinn listen to the Quran
+    when: Makkah years
+    note: At Nakhlah, on the way to Ukaz
+    period: makkah
+    place: makkah
+    verses:
+      - 72:1-2
+    sources:
+      - hadith: bukhari:773
+        excerpt: فأنزل الله على نبيه صلى الله عليه وسلم {قل أوحي إلى}
+    review: draft
+  - id: isra
+    title: The Night Journey and Ascension
+    when: Before the Hijrah
+    note: Date differs among historians
+    period: makkah
+    place: makkah
+    major: true
+    verses: [ "17:1" ]
+    sources:
+      - { quran: "17:1" }
+      - { hadith: "bukhari:349", excerpt: "فرج عن سقف بيتي وأنا بمكة" }
+    review: draft
+  - id: aqabah
+    title: The pledge of Aqabah
+    when: c. 621–622 CE
+    note: Before the Hijrah
+    period: makkah
+    place: mina
+    sources:
+      - { hadith: "bukhari:3892", excerpt: "ومن أصحابه ليلة العقبة" }
+      - tafsir: ibn-kathir
+        ayah: 9:111
+        excerpt: "قال عبد الله بن رواحة ، رضي الله عنه ، لرسول الله صلى الله عليه وسلم - يعني ليلة العقبة - : اشترط لربك ولنفسك ما شئت"
+      - tafsir: ibn-kathir
+        ayah: 60:12
+        excerpt: كنت فيمن حضر العقبة الأولى ، وكنا اثني عشر رجلا فبايعنا رسول الله - صلى الله عليه وسلم - على بيعة النساء
+    review: draft
+    verses:
+      - 9:111
+      - 60:12
+  - id: tufayl-daws
+    title: Al-Tufayl and the tribe of Daws
+    when: Before the Hijrah
+    note: The offer of the fortress of Daws
+    period: makkah
+    place: makkah
+    sources:
+      - hadith: muslim:116
+        excerpt: هل لك في حصن حصين ومنعة
+      - hadith: bukhari:2937
+        excerpt: اللهم اهد دوسا وائت بهم
+    review: draft
+  - id: first-emigrants
+    title: The first emigrants reach Madinah
+    when: Before the Hijrah
+    note: Mus'ab ibn Umayr and Ibn Umm Maktum teach the Quran
+    period: hijrah
+    place: madinah
+    route:
+      - makkah
+      - madinah
+    sources:
+      - hadith: bukhari:3925
+        excerpt: أول من قدم علينا مصعب بن عمير وابن أم مكتوم، وكانا يقرئان الناس
+    review: draft
+  - id: hijrah
+    title: "The Hijrah: from the cave of Thawr to Madinah"
+    when: 622 CE
+    note: 1 AH
+    period: hijrah
+    place: madinah
+    major: true
+    route: [ makkah, madinah ]
+    verses: [ "9:40" ]
+    sources:
+      - { quran: "9:40" }
+      - { hadith: "bukhari:3905", excerpt: "فإني قد أذن لي في الخروج" }
+    review: draft
+  - id: suraqa
+    title: Suraqa's pursuit
+    when: 622 CE
+    note: On the road to Madinah
+    period: hijrah
+    place: madinah
+    route:
+      - makkah
+      - madinah
+    sources:
+      - hadith: bukhari:3906
+        excerpt: ساخت يدا فرسي في الأرض حتى بلغتا الركبتين
+      - hadith: bukhari:3615
+        excerpt: واتبعنا سراقة بن مالك، فقلت أتينا يا رسول الله. فقال لا تحزن، إن الله معنا
+    review: draft
+  - kind: marker
+    id: hijri-year
+    title: The Hijri calendar counts its years from here
+    sources:
+      - { book: Classical histories (e.g. al-Tabari), note: Umar dated the calendar from the year of the Hijrah }
+    review: draft
+  - id: madinah-mosque
+    title: "Quba and the Prophet's Mosque"
+    when: 622 CE
+    note: 1 AH · Rabi' al-Awwal
+    period: madinah
+    place: madinah
+    verses: [ "9:108" ]
+    sources:
+      - { hadith: "bukhari:3906", excerpt: "فلبث رسول الله صلى الله عليه وسلم في بني عمرو بن عوف بضع عشرة ليلة وأسس المسجد الذي أسس على التقوى" }
+    review: draft
+  - id: anas-service
+    title: "Anas: ten years in his service ﷺ"
+    when: Madinah years
+    note: From his arrival in Madinah
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:2768
+        excerpt: قدم رسول الله صلى الله عليه وسلم المدينة ليس له خادم، فأخذ أبو طلحة بيدي
+      - hadith: bukhari:6038
+        excerpt: خدمت النبي صلى الله عليه وسلم عشر سنين، فما قال لي أف
+    review: draft
+  - id: palm-trunk
+    title: The palm trunk that wept
+    when: Madinah years
+    note: When the minbar was made
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:3584
+        excerpt: كانت تبكي على ما كانت تسمع من الذكر عندها
+      - hadith: bukhari:3585
+        excerpt: كان المسجد مسقوفا على جذوع من نخل
+    review: draft
+  - id: bedouin-mosque
+    title: The Bedouin in the mosque
+    when: Madinah years
+    note: The date is not given
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:220
+        excerpt: فإنما بعثتم ميسرين، ولم تبعثوا معسرين
+      - hadith: muslim:285
+        excerpt: لا تزرموه دعوه
+    review: draft
+  - id: abu-talhah-bread
+    title: Barley loaves in the house of Abu Talhah
+    when: Madinah years
+    note: The date is not given
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:3578
+        excerpt: فأكل القوم كلهم وشبعوا، والقوم سبعون أو ثمانون رجلا
+    review: draft
+  - id: brotherhood
+    title: Brothers in Madinah
+    when: c. 622–623 CE
+    note: Early Madinah years
+    period: madinah
+    place: madinah
+    verses:
+      - 4:33
+    sources:
+      - hadith: bukhari:2048
+        excerpt: لما قدمنا المدينة آخى رسول الله صلى الله عليه وسلم بيني وبين سعد بن الربيع
+      - hadith: bukhari:4580
+        excerpt: للأخوة التي آخى النبي صلى الله عليه وسلم بينهم فلما نزلت {ولكل جعلنا موالي} نسخت
+    review: draft
+  - id: ibn-salam
+    title: Abdullah ibn Salam accepts Islam
+    when: 622 CE
+    note: On his arrival in Madinah
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:3911
+        excerpt: قالوا ذاك سيدنا وابن سيدنا، وأعلمنا وابن أعلمنا
+    review: draft
+  - id: adhan
+    title: The call to prayer
+    when: c. 622–623 CE
+    note: Early Madinah years
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:604
+        excerpt: كان المسلمون حين قدموا المدينة يجتمعون فيتحينون الصلاة، ليس ينادى لها
+    review: draft
+  - id: qiblah
+    title: The change of the qiblah
+    when: c. 624 CE
+    note: 16 or 17 months after the Hijrah
+    period: madinah
+    place: madinah
+    major: true
+    verses:
+      - 2:142-144
+    sources:
+      - hadith: bukhari:399
+        excerpt: فأنزل الله {قد نرى تقلب وجهك في السماء} فتوجه نحو الكعبة
+      - hadith: bukhari:40
+        excerpt: وأنه صلى قبل بيت المقدس ستة عشر شهرا، أو سبعة عشر شهرا
+    review: draft
+  - id: badr
+    title: Badr
+    when: 624 CE
+    note: 2 AH · Ramadan
+    period: madinah
+    place: badr
+    major: true
+    verses: [ "8:9" ]
+    sources:
+      - { hadith: "muslim:1763", excerpt: "لما كان يوم بدر نظر رسول الله صلى الله عليه وسلم إلى المشركين" }
+    review: draft
+  - id: hafsah
+    title: Marriage to Hafsah
+    when: Madinah years
+    note: After Badr
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:4005
+        excerpt: ثم خطبها رسول الله صلى الله عليه وسلم فأنكحتها إياه
+    review: draft
+  - id: fatimah
+    title: "Fatimah: a part of him"
+    when: Madinah years
+    note: Her wedding to Ali, after Badr
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:4003
+        excerpt: فلما أردت أن أبتني بفاطمة عليها السلام بنت النبي صلى الله عليه وسلم
+      - hadith: bukhari:3714
+        excerpt: فاطمة بضعة مني، فمن أغضبها أغضبني
+    review: draft
+  - id: daughters
+    title: His daughters
+    when: Madinah years
+    note: Umamah in his arms; Zaynab's passing
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:516
+        excerpt: كان يصلي وهو حامل أمامة بنت زينب بنت رسول الله صلى الله عليه وسلم
+      - hadith: muslim:939
+        excerpt: لما ماتت زينب بنت رسول الله صلى الله عليه وسلم
+    review: draft
+  - id: hasan-husayn
+    title: His grandsons al-Hasan and al-Husayn
+    when: Madinah years
+    note: Undated
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:3371
+        excerpt: كان النبي صلى الله عليه وسلم يعوذ الحسن والحسين
+      - hadith: bukhari:3746
+        excerpt: ابني هذا سيد
+    review: draft
+  - id: zaynab-bint-jahsh
+    title: Marriage to Zaynab bint Jahsh
+    when: Madinah years
+    note: The verse of the screen
+    period: madinah
+    place: madinah
+    verses:
+      - 33:37
+      - 33:53
+    sources:
+      - hadith: bukhari:4787
+        excerpt: نزلت في شأن زينب ابنة جحش وزيد بن حارثة
+      - hadith: bukhari:4791
+        excerpt: لما تزوج رسول الله صلى الله عليه وسلم زينب ابنة جحش دعا القوم
+      - hadith: muslim:1428
+        excerpt: وكان تزوجها بالمدينة
+    review: draft
+  - id: month-apart
+    title: The month apart and the choice
+    when: Madinah years
+    note: Twenty-nine days
+    period: madinah
+    place: madinah
+    verses:
+      - 33:28-29
+    sources:
+      - hadith: bukhari:2468
+        excerpt: فلما مضت تسع وعشرون دخل على عائشة فبدأ بها
+      - hadith: bukhari:4786
+        excerpt: لما أمر رسول الله صلى الله عليه وسلم بتخيير أزواجه بدأ بي
+    review: draft
+  - id: sawdah
+    title: Sawdah gives her day to Aishah
+    when: Madinah years
+    note: When Sawdah had grown old
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: muslim:1463
+        excerpt: فلما كبرت جعلت يومها من رسول الله صلى الله عليه وسلم لعائشة
+      - hadith: bukhari:2593
+        excerpt: غير أن سودة بنت زمعة وهبت يومها وليلتها
+      - tafsir: ibn-kathir
+        ayah: 4:128
+        excerpt: "خشيت سودة أن يطلقها رسول الله صلى الله عليه وسلم ، فقالت : يا رسول الله ، لا تطلقني واجعل يومي لعائشة . ففعل ، ونزلت هذه الآية"
+    review: draft
+    verses:
+      - 4:128
+  - id: uhud
+    title: Uhud
+    when: 625 CE
+    note: 3 AH
+    period: madinah
+    place: uhud
+    major: true
+    verses: [ "3:122" ]
+    sources:
+      - { hadith: "bukhari:4051", excerpt: "نزلت هذه الآية فينا {إذ همت طائفتان منكم أن تفشلا}" }
+    review: draft
+  - id: uhud-pursuit
+    title: The pursuit after Uhud
+    when: 625 CE
+    note: 3 AH · after the battle
+    period: madinah
+    place: uhud
+    verses:
+      - 3:172
+    sources:
+      - hadith: bukhari:4077
+        excerpt: من يذهب في إثرهم
+      - hadith: bukhari:4077
+        excerpt: فانتدب منهم سبعون رجلا، قال كان فيهم أبو بكر والزبير
+    review: draft
+  - id: khubayb
+    title: Asim's scouts, and Khubayb
+    when: After Badr
+    note: Date differs among historians
+    period: madinah
+    place: makkah
+    sources:
+      - hadith: bukhari:3045
+        excerpt: بعث رسول الله صلى الله عليه وسلم عشرة رهط سرية عينا، وأمر عليهم عاصم بن ثابت الأنصاري
+      - hadith: bukhari:3045
+        excerpt: فانطلقوا بخبيب وابن دثنة حتى باعوهما بمكة بعد وقعة بدر
+    review: draft
+  - id: jabir-debt
+    title: Jabir's debt and the heaps of dates
+    when: After Uhud
+    note: At the date harvest after his father fell at Uhud
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:4053
+        excerpt: أن أباه، استشهد يوم أحد وترك عليه دينا، وترك ست بنات، فلما حضر جذاذ النخل
+    review: draft
+  - id: bir-maunah
+    title: "Bi'r Ma'unah: the seventy reciters"
+    when: c. 625 CE
+    note: 4 AH by the usual reckoning
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:4090
+        excerpt: فأمدهم بسبعين من الأنصار، كنا نسميهم القراء في زمانهم
+      - hadith: bukhari:4088
+        excerpt: عند بئر يقال لها بئر معونة
+    review: draft
+  - id: banu-nadir
+    title: Banu al-Nadir
+    when: Before the Trench
+    note: The year differs among historians
+    period: madinah
+    place: madinah
+    verses:
+      - 59:2
+      - 59:5
+      - 59:6
+    sources:
+      - hadith: bukhari:4028
+        excerpt: حاربت النضير وقريظة، فأجلى بني النضير، وأقر قريظة ومن عليهم
+      - hadith: bukhari:4882
+        excerpt: قلت سورة الحشر. قال نزلت في بني النضير
+      - hadith: bukhari:4031
+        excerpt: حرق رسول الله صلى الله عليه وسلم نخل بني النضير وقطع وهى البويرة فنزلت {ما قطعتم من لينة أو تركتموها قائمة على أصولها فبإذن الله}
+    review: draft
+  - id: trench
+    title: The Trench
+    when: c. 627 CE
+    note: 5 AH
+    period: madinah
+    place: madinah
+    major: true
+    verses: [ "33:10" ]
+    sources:
+      - { hadith: "bukhari:4103", excerpt: "قالت كان ذاك يوم الخندق" }
+    review: draft
+  - id: banu-qurayzah
+    title: Banu Qurayzah
+    when: c. 627 CE
+    note: 5 AH · Straight after the Trench
+    period: madinah
+    place: madinah
+    verses: [ "33:26-27" ]
+    sources:
+      - { tafsir: ibn-kathir, ayah: "33:26", excerpt: "إن الله يأمرك أن تنهض إلى بني قريظة" }
+      - hadith: bukhari:4117
+        excerpt: لما رجع النبي صلى الله عليه وسلم من الخندق ووضع السلاح واغتسل، أتاه جبريل
+      - hadith: bukhari:4121
+        excerpt: نزل أهل قريظة على حكم سعد بن معاذ
+    review: draft
+  - id: banu-mustaliq
+    title: Banu al-Mustaliq
+    when: Madinah years
+    note: Date differs among historians
+    period: madinah
+    place: muraysi
+    route: [ madinah, muraysi ]
+    sources:
+      - hadith: bukhari:2541
+        excerpt: أغار على بني المصطلق وهم غارون وأنعامهم تسقى على الماء
+      - hadith: muslim:540
+        excerpt: أرسلني رسول الله صلى الله عليه وسلم وهو منطلق إلى بني المصطلق
+      - tafsir: ibn-kathir
+        ayah: 63:6
+        excerpt: وإنما المشهور عند أصحاب المغازي والسير أن ذلك كان في غزوة المريسيع وهي غزوة بني المصطلق
+    review: draft
+    verses:
+      - 63:5-8
+  - id: ifk
+    title: The slander against Aishah
+    when: Madinah years
+    note: The year differs among historians
+    period: madinah
+    place: madinah
+    verses:
+      - 24:11
+      - 24:22
+    sources:
+      - hadith: bukhari:4141
+        excerpt: وأنزل الله تعالى {إن الذين جاءوا بالإفك} العشر الآيات، ثم أنزل الله هذا في براءتي
+      - hadith: bukhari:4141
+        excerpt: فأنزل الله { ولا يأتل أولو الفضل منكم} إلى قوله {غفور رحيم}
+    review: draft
+  - id: hudaybiyah
+    title: Hudaybiyah
+    when: 628 CE
+    note: 6 AH
+    period: madinah
+    place: makkah
+    major: true
+    verses: [ "48:1" ]
+    sources:
+      - { hadith: "bukhari:4172", excerpt: "{إنا فتحنا لك فتحا مبينا} قال الحديبية" }
+    review: draft
+  - id: dhu-qarad
+    title: "Dhu Qarad: Salamah ibn al-Akwa' and the raiders"
+    when: 628 CE
+    note: Between Hudaybiyah and Khaybar
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: muslim:1807
+        excerpt: إذا عبد الرحمن الفزاري قد أغار على ظهر رسول الله صلى الله عليه وسلم فاستاقه أجمع وقتل راعيه
+      - hadith: muslim:1807
+        excerpt: فوالله ما لبثنا إلا ثلاث ليال حتى خرجنا إلى خيبر مع رسول الله صلى الله عليه وسلم
+      - hadith: bukhari:4194
+        excerpt: وكانت لقاح رسول الله صلى الله عليه وسلم ترعى بذي قرد
+    review: draft
+  - id: water-fingers
+    title: Water from between his fingers ﷺ
+    when: 628 CE
+    note: 6 AH · At al-Hudaybiyah, and on other days
+    period: madinah
+    place: makkah
+    sources:
+      - hadith: bukhari:3576
+        excerpt: عطش الناس يوم الحديبية
+      - hadith: bukhari:3576
+        excerpt: فجعل الماء يثور بين أصابعه كأمثال العيون
+    review: draft
+  - id: letters
+    title: Letters to Heraclius and Chosroes
+    when: c. 628–630 CE
+    note: During the truce with Quraysh
+    period: madinah
+    place: madinah
+    verses:
+      - 3:64
+    sources:
+      - hadith: bukhari:7
+        excerpt: في المدة التي كان رسول الله صلى الله عليه وسلم ماد فيها أبا سفيان وكفار قريش
+      - hadith: muslim:1774
+        excerpt: كتب إلى كسرى وإلى قيصر وإلى النجاشي وإلى كل جبار يدعوهم إلى الله
+    review: draft
+  - id: khaybar
+    title: "Khaybar: the migrants return from Abyssinia"
+    when: 628 CE
+    note: 7 AH
+    period: madinah
+    place: khaybar
+    route: [ abyssinia, khaybar ]
+    sources:
+      - { hadith: "bukhari:3876", excerpt: "فوافقنا النبي صلى الله عليه وسلم حين افتتح خيبر" }
+      - tafsir: ibn-kathir
+        ayah: 48:15
+        excerpt: فإن الله تعالى قد وعد أهل الحديبية بمغانم خيبر وحدهم لا يشركهم فيها غيرهم من الأعراب
+    review: draft
+    verses:
+      - 48:15
+  - id: dhat-al-riqa
+    title: Dhat al-Riqa'
+    when: After Khaybar
+    note: Date differs among historians
+    period: madinah
+    place: najd
+    route: [ madinah, najd ]
+    sources:
+      - hadith: bukhari:4128
+        excerpt: فسميت غزوة ذات الرقاع
+      - hadith: muslim:843
+        excerpt: أقبلنا مع رسول الله صلى الله عليه وسلم حتى إذا كنا بذات الرقاع
+    review: draft
+  - id: khabat
+    title: The army of al-Khabat and the great fish
+    when: Before the conquest
+    note: Date differs among historians
+    period: madinah
+    place: coast
+    route: [ madinah, coast ]
+    sources:
+      - hadith: bukhari:4361
+        excerpt: بعثنا رسول الله صلى الله عليه وسلم ثلاثمائة راكب أميرنا أبو عبيدة بن الجراح نرصد عير قريش
+      - hadith: muslim:1935
+        excerpt: هو رزق أخرجه الله لكم فهل معكم من لحمه شىء فتطعمونا
+    review: draft
+  - id: suffah-milk
+    title: Abu Hurayrah and the bowl of milk
+    when: Madinah years
+    note: After Abu Hurayrah came to him at Khaybar
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:6452
+        excerpt: وأهل الصفة أضياف الإسلام
+      - hadith: bukhari:2827
+        excerpt: أتيت رسول الله صلى الله عليه وسلم وهو بخيبر بعد ما افتتحوها
+    review: draft
+  - id: umrah-qada
+    title: The umrah of the following year
+    when: 629 CE
+    note: 7 AH · Dhu al-Qa'dah
+    period: madinah
+    place: makkah
+    route:
+      - madinah
+      - makkah
+    sources:
+      - hadith: bukhari:4252
+        excerpt: وقاضاهم على أن يعتمر العام المقبل
+      - hadith: bukhari:1778
+        excerpt: وعمرة من العام المقبل في ذي القعدة، حيث صالحهم
+      - tafsir: ibn-kathir
+        ayah: 48:27
+        excerpt: وهذا كان في عمرة القضاء في ذي القعدة سنة سبع
+    review: draft
+    verses:
+      - 48:27
+  - id: mutah
+    title: "Mu'tah: Zayd, Ja'far and Ibn Rawahah"
+    when: 629 CE
+    note: 8 AH
+    period: madinah
+    place: mutah
+    route: [ madinah, mutah ]
+    sources:
+      - hadith: bukhari:4261
+        excerpt: أمر رسول الله صلى الله عليه وسلم في غزوة موتة زيد بن حارثة
+      - hadith: bukhari:4262
+        excerpt: نعى زيدا وجعفرا وابن رواحة للناس، قبل أن يأتيهم خبرهم
+    review: draft
+  - id: conquest
+    title: The conquest of Makkah
+    when: 630 CE
+    note: 8 AH
+    period: madinah
+    place: makkah
+    major: true
+    route: [ madinah, makkah ]
+    verses: [ "17:81" ]
+    sources:
+      - { hadith: "bukhari:4287", excerpt: "دخل النبي صلى الله عليه وسلم مكة يوم الفتح" }
+    review: draft
+  - id: hunayn
+    title: Hunayn
+    when: 630 CE
+    note: 8 AH
+    period: madinah
+    place: hunayn
+    verses: [ "9:25" ]
+    sources:
+      - { quran: "9:25" }
+    review: draft
+  - id: taif-ansar
+    title: Ta'if, and the Ansar after Hunayn
+    when: 630 CE
+    note: 8 AH · after Hunayn
+    period: madinah
+    place: taif
+    sources:
+      - hadith: bukhari:4325
+        excerpt: لما حاصر رسول الله صلى الله عليه وسلم الطائف
+      - hadith: bukhari:4330
+        excerpt: لما أفاء الله على رسوله صلى الله عليه وسلم يوم حنين قسم في الناس في المؤلفة قلوبهم، ولم يعط الأنصار شيئا
+    review: draft
+  - id: delegations
+    title: The tribes come to Islam
+    when: c. 630–631 CE
+    note: After the conquest
+    period: madinah
+    place: madinah
+    verses:
+      - 110:1-3
+    sources:
+      - hadith: bukhari:4302
+        excerpt: فلما كانت وقعة أهل الفتح بادر كل قوم بإسلامهم
+      - hadith: bukhari:4294
+        excerpt: "{إذا جاء نصر الله والفتح} فتح مكة"
+    review: draft
+  - id: tabuk
+    title: Tabuk
+    when: 630 CE
+    note: 9 AH
+    period: madinah
+    place: tabuk
+    sources:
+      - { hadith: "bukhari:2838", excerpt: "رجعنا من غزوة تبوك مع النبي صلى الله عليه وسلم" }
+      - tafsir: ibn-kathir
+        ayah: 9:117
+        excerpt: "قال مجاهد وغير واحد : نزلت هذه الآية في غزوة تبوك"
+    review: draft
+    verses:
+      - 9:117-118
+  - id: abu-bakr-hajj
+    title: Abu Bakr leads the Hajj; Bara'ah is proclaimed
+    when: 631 CE
+    note: 9 AH
+    period: madinah
+    place: makkah
+    verses:
+      - 9:1-3
+    sources:
+      - hadith: bukhari:1622
+        excerpt: في الحجة التي أمره عليه رسول الله صلى الله عليه وسلم قبل حجة الوداع
+      - hadith: bukhari:4655
+        excerpt: ثم أردف رسول الله صلى الله عليه وسلم بعلي بن أبي طالب، وأمره أن يؤذن ببراءة
+    review: draft
+  - id: ibrahim
+    title: The death of his son Ibrahim, and the eclipse
+    when: c. 631–632 CE
+    note: 10 AH
+    period: madinah
+    place: madinah
+    sources:
+      - hadith: bukhari:1303
+        excerpt: وإنا بفراقك يا إبراهيم لمحزونون
+      - hadith: bukhari:1043
+        excerpt: كسفت الشمس على عهد رسول الله صلى الله عليه وسلم يوم مات إبراهيم
+    review: draft
+  - id: farewell-hajj
+    title: The Farewell Hajj
+    when: 632 CE
+    note: 10 AH · Day of Arafah
+    period: madinah
+    place: makkah
+    major: true
+    route: [ madinah, makkah ]
+    verses: [ "5:3" ]
+    sources:
+      - { hadith: "bukhari:4606", excerpt: "حين أنزلت يوم عرفة" }
+    review: draft
+  - id: passing
+    title: His passing ﷺ
+    when: 632 CE
+    note: 11 AH
+    period: madinah
+    place: madinah
+    major: true
+    verses: [ "3:144" ]
+    sources:
+      - { hadith: "bukhari:3667", excerpt: "فإن محمدا قد مات، ومن كان يعبد الله فإن الله حى لا يموت" }
+    review: draft

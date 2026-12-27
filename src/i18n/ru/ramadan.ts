@@ -1,0 +1,187 @@
+import type en from '../en/ramadan';
+
+export default {
+  'ramadan.title': 'Рамадан',
+  'ramadan.year': 'Рамадан {year}',
+  'ramadan.yearPreview': 'Рамадан: предпросмотр',
+  'ramadan.withPlace': '{ramadan} · {place}',
+  'ramadan.cancel': 'Отмена',
+
+  // The page's subtitle
+  'ramadan.subtitle.during': '{year} г. х. · день {day} из {total}',
+  'ramadan.subtitle.before.one': '{year} г. х. · начнётся через {n} день, ин ша Аллах',
+  'ramadan.subtitle.before.other': '{year} г. х. · дней до начала: {n}, ин ша Аллах',
+  'ramadan.subtitle.eid': 'Ид мубарак · {dua}',
+  'ramadan.subtitle.after': '{year} г. х.',
+  'ramadan.subtitle.preview': 'Предпросмотр · {subtitle}',
+
+  // Group labels
+  'ramadan.group.today': 'Сегодня',
+  'ramadan.group.month': 'Месяц · постов: {fasted} из {total}',
+  'ramadan.group.quran': 'Коран',
+  'ramadan.group.tonight': 'Этой ночью',
+  'ramadan.group.dayHadith': 'День {day} · {title}',
+  'ramadan.group.more': 'Ещё',
+  'ramadan.group.reminders': 'Напоминания',
+  'ramadan.group.prepare': 'Подготовка',
+  'ramadan.group.shawwal': 'Шесть дней Шавваля · {n} из 6',
+
+  // During the month
+  'ramadan.location.title': 'Укажите местоположение',
+  'ramadan.location.subtitle': 'Чтобы знать время сухура и ифтара там, где вы находитесь',
+  'ramadan.taraweeh.title': 'Таравих этой ночью',
+  'ramadan.taraweeh.night': 'Ночь {n}',
+  'ramadan.taraweeh.nightOdd': 'Ночь {n} · нечётная ночь последней десятки',
+  'ramadan.month.toMakeUp': 'Возместить: {n}',
+  'ramadan.month.hint': 'Нажмите на день, чтобы отметить: постились, пропустили или по уважительной причине. Точкой отмечены нечётные ночи последней десятки.',
+  'ramadan.juz.title': 'Джуз {juz} на сегодня',
+  'ramadan.juz.subtitle': 'По джузу в день — и Коран прочитан за Рамадан · страница {page}',
+  'ramadan.seerah.night': 'Сира за 30 ночей · ночь {n}',
+  'ramadan.seerah.sunnahTitle': 'Его путь ﷺ',
+  'ramadan.seerah.sunnahSubtitle': 'Сира за 30 ночей · последняя ночь: жить так, как жил он',
+  'ramadan.lastTen.title': 'Последние десять ночей',
+  'ramadan.lastTen.tonightOdd': 'Сегодня ночь {n}, нечётная: ищите Ляйлят аль-Кадр',
+  'ramadan.lastTen.seek': 'Ищите Ляйлят аль-Кадр в нечётные ночи',
+
+  // Links to the other pages
+  'ramadan.link.timetable': 'Расписание сухура и ифтара',
+  'ramadan.link.timetableMonth': 'Каждый день месяца там, где вы находитесь',
+  'ramadan.link.timetableComing': 'Предстоящий месяц там, где вы находитесь',
+  'ramadan.link.guide': 'Дуа и Сунна поста',
+  'ramadan.link.guideSubtitle': 'Разговение, аяты о посте, хадис на каждый день',
+  'ramadan.link.eid': 'Закят аль-фитр и Ид',
+  'ramadan.link.eidDuring': 'Кто платит, сколько и когда; Сунна праздника Ид',
+  'ramadan.link.eidBefore': 'Кто платит, сколько и когда',
+  'ramadan.link.eidAfter': 'Сунна дня Ида',
+  'ramadan.link.fasts': 'Посты к возмещению',
+  'ramadan.link.owed': 'Долг: {n}',
+  'ramadan.link.noneRecorded': 'Нет записей',
+  'ramadan.link.owedBefore': 'Ещё не возмещено с прошлых лет: {n}',
+  'ramadan.link.makeUpBefore': 'Возместите пропущенные посты до Рамадана, как делала Аиша в Шаабане',
+
+  // The Ramadan khatmah
+  'ramadan.khatmah.confirmTitle': 'Начать хатм в Рамадан?',
+  'ramadan.khatmah.confirmBody': 'Он заменит ваш текущий план чтения.',
+  'ramadan.khatmah.start': 'Начать',
+  'ramadan.khatmah.pages': 'Хатм: страницы {from}–{to}',
+  'ramadan.khatmah.progress': 'Прочитано частей: {done} из {days} · завершение 29-го',
+  'ramadan.khatmah.finishTitle': 'Прочитайте весь Коран в этот Рамадан',
+  'ramadan.khatmah.finishSubtitle': 'План с 1-го по 29-е: около 21 страницы в день, с напоминанием, если хотите',
+
+  // Reminders
+  'ramadan.reminders.suhoor': 'До конца сухура',
+  'ramadan.reminders.suhoorOn': 'За {n} мин до Фаджра · нажмите на время, чтобы изменить',
+  'ramadan.reminders.suhoorOff': 'Напоминание перед Фаджром весь Рамадан',
+  'ramadan.reminders.minutes': '{n} мин',
+  'ramadan.reminders.iftar': 'Во время ифтара',
+  'ramadan.reminders.iftarSubtitle': 'На закате солнца весь Рамадан',
+
+  // Before the month
+  'ramadan.before.toGo.one': 'день до начала',
+  'ramadan.before.toGo.other': 'дн. до начала',
+  'ramadan.before.firstFast': 'Первый пост ожидается {date}.',
+  'ramadan.before.firstFastEve': 'Первый пост ожидается {date}, а первый таравих — накануне вечером ({weekday}).',
+
+  // Eid and after
+  'ramadan.after.eid': 'Ид мубарак',
+  'ramadan.after.title': 'После Рамадана',
+  'ramadan.after.recorded.one': 'В этот Рамадан вы отметили {n} пост. Да примет их Аллах.',
+  'ramadan.after.recorded.other': 'Постов, отмеченных в этот Рамадан: {n}. Да примет их Аллах.',
+  'ramadan.after.accept': 'Да примет Аллах ваш пост и ваши молитвы.',
+  'ramadan.after.fastedToday': 'Сегодня постился',
+  'ramadan.after.fastingToday': 'Я сегодня пощусь',
+
+  // The fast as it runs
+  'ramadan.hero.day': 'Рамадан, день {day} из {total}',
+  'ramadan.hero.iftarIn': 'До ифтара',
+  'ramadan.hero.suhoorIn': 'До конца сухура',
+  'ramadan.hero.iftarA11y': 'До ифтара {countdown}, ифтар в {time}',
+  'ramadan.hero.suhoorA11y': 'До конца сухура {countdown}, сухур заканчивается в {time}',
+  'ramadan.hero.at': 'в {time}',
+
+  // Marking fasts
+  'ramadan.status.fasted': 'Постился',
+  'ramadan.status.missed': 'Пропущен',
+  'ramadan.status.excused': 'По причине',
+  'ramadan.grid.day': 'День {day}',
+  'ramadan.grid.dayStatus': 'День {day}, {status}',
+  'ramadan.grid.dayOdd': 'День {day}, нечётная ночь последней десятки',
+  'ramadan.grid.dayStatusOdd': 'День {day}, {status}, нечётная ночь последней десятки',
+  'ramadan.grid.hint': 'Меняет отметку этого дня',
+  'ramadan.today.a11y': 'Рамадан {year}, день {day}',
+
+  // Du'a cards, moon sighting, notes
+  'ramadan.dua.readFullA11y': 'Читать {reference} полностью',
+  'ramadan.dua.readFull': 'Читать полностью ›',
+  'ramadan.moon.ummAlQura': 'Умм аль-Кура',
+  'ramadan.moon.later': 'На день позже',
+  'ramadan.moon.earlier': 'На день раньше',
+  'ramadan.moon.title': 'Начало месяцев там, где вы живёте',
+  'ramadan.moon.body': 'Следуйте наблюдению луны вашей местной мечети. Это сдвигает все даты по хиджре в приложении.',
+  'ramadan.ask.label': 'Спросите учёного',
+
+  // The timetable
+  'ramadan.timetable.title': 'Расписание',
+  'ramadan.timetable.day': 'День',
+  'ramadan.timetable.date': 'Дата',
+  'ramadan.timetable.suhoor': 'Конец сухура',
+  'ramadan.timetable.iftar': 'Ифтар',
+  'ramadan.timetable.row': 'День {day}, {date}: конец сухура {suhoor}, ифтар {iftar}',
+  'ramadan.timetable.rowToday': 'День {day}, {date}: конец сухура {suhoor}, ифтар {iftar}, сегодня',
+  'ramadan.timetable.note': 'Сухур заканчивается с наступлением Фаджра, а ифтар — в Магриб, по вашим настройкам намаза ({method}). Даты зависят от настройки наблюдения луны на странице Рамадана.',
+
+  // The last ten nights
+  'ramadan.nights.byNight': 'Ночь за ночью',
+  'ramadan.nights.a11y': 'Ночь {n}, выполнено {done} из {total}',
+  'ramadan.nights.a11yOdd': 'Ночь {n}, нечётная ночь, выполнено {done} из {total}',
+  'ramadan.nights.a11yTonight': 'Ночь {n}, сегодня, выполнено {done} из {total}',
+  'ramadan.nights.a11yOddTonight': 'Ночь {n}, нечётная ночь, сегодня, выполнено {done} из {total}',
+  'ramadan.nights.night': 'Ночь {n}',
+  'ramadan.nights.oddNight': 'Нечётная ночь {n}',
+  'ramadan.nights.nightTonight': 'Ночь {n} · сегодня',
+  'ramadan.nights.oddNightTonight': 'Нечётная ночь {n} · сегодня',
+  'ramadan.nights.evening': '{date}, после Магриба',
+  'ramadan.nights.progress': '{done} из {total}',
+  'ramadan.nights.dua': 'Дуа этой ночи',
+  'ramadan.nights.itikaf': 'Итикаф',
+  'ramadan.nights.itikafAsk': 'Условия итикафа (где, как долго и что его нарушает) различаются в мазхабах. Прежде чем начать, спросите местного учёного.',
+  'ramadan.deed.qiyam': 'Молился ночью',
+  'ramadan.deed.quran': 'Читал Коран',
+  'ramadan.deed.dua': 'Сделал дуа этой ночи',
+  'ramadan.deed.sadaqah': 'Дал садака',
+
+  // The Sunnah of fasting
+  'ramadan.guide.title': 'Сунна поста',
+  'ramadan.guide.subtitle': 'Дуа, аяты и хадис на каждый день',
+  'ramadan.guide.breaking': 'Разговение',
+  'ramadan.guide.verses': 'Аяты о посте',
+  'ramadan.guide.eachDay': 'Хадис на каждый день',
+  'ramadan.guide.day': 'День {n}',
+  'ramadan.guide.ask': 'Кому можно не поститься (путнику, больному, беременной или кормящей), что нарушает пост, как его возместить или выплатить фидью — в деталях это различается в мазхабах. О своём положении спросите учёного.',
+
+  // Zakat al-Fitr and Eid
+  'ramadan.eid.subtitle': 'До праздничного намаза',
+  'ramadan.eid.household': 'Закят аль-фитр за вашу семью',
+  'ramadan.eid.fewer': 'На одного человека меньше',
+  'ramadan.eid.more': 'На одного человека больше',
+  'ramadan.eid.people.one': 'человек',
+  'ramadan.eid.people.other': 'чел.',
+  'ramadan.eid.amount': '{n} × один са’ основного продукта питания',
+  'ramadan.eid.measure': 'Са’ — мера объёма (четыре пригоршни двумя руками), примерно 2,5 кг риса или пшеницы: по одному са’ за каждого члена семьи, взрослого и ребёнка, до праздничного намаза.',
+  'ramadan.eid.ask': 'Точный вес в местном основном продукте, можно ли давать деньгами и в каком размере — это различается в мазхабах. Местная мечеть каждый год объявляет сумму.',
+  'ramadan.eid.day': 'День Ида',
+  'ramadan.eid.dates': 'Перед выходом съешьте несколько фиников, нечётное число.',
+  'ramadan.eid.prayer': 'Совершите праздничный намаз вместе с мусульманами и произносите «Аллаху акбар»: аят о посте завершается возвеличиванием Аллаха за Его руководство (2:185).',
+  'ramadan.eid.greet': 'Поздравляйте друг друга, навещайте родных и помните о нуждающихся.',
+  'ramadan.eid.after': 'После Ида',
+
+  // Fasts to make up
+  'ramadan.fasts.stillOwed': 'Ещё не возмещено: {n}',
+  'ramadan.fasts.nothingOwed': 'Долгов нет',
+  'ramadan.fasts.counts': 'Пропущено или по причине: {missed} · возмещено: {madeUp}',
+  'ramadan.fasts.fewer': 'На один возмещённый пост за {year} меньше',
+  'ramadan.fasts.madeOne': 'Я возместил пост за {year}',
+  'ramadan.fasts.owed': 'долг',
+  'ramadan.fasts.empty': 'Дни, отмеченные в Рамадан как пропущенные или по уважительной причине, считаются здесь, чтобы вы могли возместить их до следующего Рамадана.',
+  'ramadan.fasts.ask': 'Нужно ли возмещать день или вместо этого выплатить фидью (при долгой болезни или в старости), и как быть, если наступил следующий Рамадан, а посты не возмещены, — об этом спросите учёного.',
+} satisfies Record<keyof typeof en, string>;

@@ -1,0 +1,11 @@
+# Copy to .dev.vars for `npm run dev` (never committed, never deployed).
+BETTER_AUTH_URL=http://localhost:3200
+BETTER_AUTH_SECRET=change-me-to-32-or-more-random-characters
+# Optional: each sign-in button appears only when its pair is set.
+# GOOGLE_CLIENT_ID=
+# GOOGLE_CLIENT_SECRET=
+# GITHUB_CLIENT_ID=
+# GITHUB_CLIENT_SECRET=
+# Optional: Turnstile test keys (always pass): 1x00000000000000000000AA / 1x0000000000000000000000000000000AA
+# TURNSTILE_SITE_KEY=
+# TURNSTILE_SECRET_KEY=

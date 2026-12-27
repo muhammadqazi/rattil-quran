@@ -1,0 +1,233 @@
+{
+  "expo": {
+    "name": "Rattil Quran",
+    "slug": "rattil-quran",
+    "version": "1.4.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "rattil",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "app.rattil.quran",
+      "supportsTablet": true,
+      "infoPlist": {
+        "UIViewControllerBasedStatusBarAppearance": true,
+        "ITSAppUsesNonExemptEncryption": false,
+        "CFBundleAllowMixedLocalizations": true
+      },
+      "buildNumber": "11",
+      "appleTeamId": "ZM7NBNG2A7",
+      "entitlements": {
+        "com.apple.developer.usernotifications.time-sensitive": true
+      },
+      "requireFullScreen": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#141414",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "app.rattil.quran",
+      "versionCode": 12,
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM"
+      ]
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76,
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ],
+      "./plugins/with-scene-lifecycle",
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "enableBackgroundPlayback": true,
+          "microphonePermission": false,
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-sharing",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Rattil Quran uses your location to calculate prayer times and the Qibla direction."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/notification-icon.png",
+          "color": "#000000",
+          "sounds": [
+            "./assets/sounds/adhan_makkah.wav",
+            "./assets/sounds/adhan_aleppo.wav",
+            "./assets/sounds/adhan_aaqib.wav",
+            "./assets/sounds/takbir.wav",
+            "./assets/sounds/rattil_chime.wav"
+          ]
+        }
+      ],
+      "./plugins/with-android-release-signing",
+      [
+        "expo-widgets",
+        {
+          "groupIdentifier": "group.app.rattil.quran",
+          "widgets": [
+            {
+              "name": "NextPrayer",
+              "displayName": "Next prayer",
+              "description": "The next prayer with a live countdown.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium",
+                  "accessoryRectangular",
+                  "accessoryInline"
+                ]
+              }
+            },
+            {
+              "name": "VerseOfDay",
+              "displayName": "Verse of the day",
+              "description": "A verse of the Quran and its meaning, every day.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemMedium",
+                  "systemLarge"
+                ]
+              }
+            },
+            {
+              "name": "Listen",
+              "displayName": "Listen",
+              "description": "Play the last surah you listened to, or carry on where you stopped.",
+              "ios": {
+                "supportedFamilies": [
+                  "systemSmall",
+                  "systemMedium"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "./plugins/with-app-intents",
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "NextPrayer",
+              "label": "Next prayer",
+              "description": "The next prayer and today's times.",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "maxResizeWidth": "420dp",
+              "maxResizeHeight": "220dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "VerseOfDay",
+              "label": "Verse of the day",
+              "description": "A verse of the Quran and its meaning, every day.",
+              "minWidth": "250dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "maxResizeWidth": "520dp",
+              "maxResizeHeight": "420dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "Listen",
+              "label": "Listen",
+              "description": "Play the last surah you listened to, or carry on where you stopped.",
+              "minWidth": "110dp",
+              "minHeight": "110dp",
+              "targetCellWidth": 2,
+              "targetCellHeight": 2,
+              "maxResizeWidth": "420dp",
+              "maxResizeHeight": "220dp",
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 0
+            }
+          ]
+        }
+      ],
+      [
+        "expo-localization",
+        {
+          "supportsRTL": false,
+          "supportedLocales": {
+            "ios": [
+              "en",
+              "ar",
+              "ur",
+              "fr",
+              "es",
+              "de",
+              "ru",
+              "id",
+              "tr",
+              "bn",
+              "ms"
+            ],
+            "android": [
+              "en",
+              "ar",
+              "ur",
+              "fr",
+              "es",
+              "de",
+              "ru",
+              "id",
+              "tr",
+              "bn",
+              "ms"
+            ]
+          }
+        }
+      ],
+      "@maplibre/maplibre-react-native"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "description": "Read the Madinah mushaf with translation, tafsir and verse-synced recitation; prayer times, Qibla, athkar and more.",
+    "locales": {
+      "en": "./locales/en.json",
+      "ar": "./locales/ar.json",
+      "ur": "./locales/ur.json",
+      "fr": "./locales/fr.json",
+      "es": "./locales/es.json",
+      "de": "./locales/de.json",
+      "ru": "./locales/ru.json",
+      "id": "./locales/id.json",
+      "tr": "./locales/tr.json",
+      "bn": "./locales/bn.json",
+      "ms": "./locales/ms.json"
+    }
+  }
+}

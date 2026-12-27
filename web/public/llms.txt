@@ -1,0 +1,38 @@
+# Rattil Quran
+
+> Read the Quran with its meaning, the major hadith collections, and prayer times. A free, ad-free website (ratilquran.com) and app for iPhone, iPad, Android and Mac, with a Chrome extension. The site is in English, Arabic, Urdu, French, Spanish, German, Russian, Indonesian, Turkish, Bengali and Malay: English pages have no prefix (/quran), other languages use their code (/ar/quran, /ur/quran).
+
+## Quran
+
+- [The Quran](https://ratilquran.com/quran): all 114 surahs, the Arabic text with a translation verse by verse
+- [Surah pages](https://ratilquran.com/quran/al-kahf): one page per surah, at /quran/<surah-name>
+- [Verse pages](https://ratilquran.com/quran/al-baqarah/255): one page per verse, at /quran/<surah-name>/<verse>
+- [The 30 juz](https://ratilquran.com/juz): the Quran by juz, at /juz/<n>
+- [Arabic tafsir](https://ratilquran.com/ar/quran/al-baqarah/255): the Arabic site shows al-Tafsir al-Muyassar under each verse
+
+## Hadith
+
+- [Hadith collections](https://ratilquran.com/hadith): Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami' at-Tirmidhi, Sunan an-Nasa'i, Sunan Ibn Majah, Muwatta Malik, and three Forty-hadith collections
+- Books of a collection: /hadith/<collection>/book/<n>; a single hadith: /hadith/<collection>/<number> (Sahih Muslim uses the standard reference number, e.g. /hadith/muslim/810)
+
+## Prayer and tools
+
+- [Prayer times](https://ratilquran.com/prayer-times): by city
+- [Nearby mosques](https://ratilquran.com/nearby-mosques)
+- [Tools](https://ratilquran.com/tools): Qibla, tasbih, Hijri calendar, zakat, khatmah planner
+
+## Sources
+
+- [Sources and credits](https://ratilquran.com/sources)
+- Quran text: Tanzil Quran Text (Uthmani 1.1), Tanzil Project, CC BY 3.0, reproduced verbatim
+- English translation: Marmaduke Pickthall (1930), public domain
+- Other translations and al-Tafsir al-Muyassar (King Fahd Complex): from Tanzil (tanzil.net/trans), under Tanzil's terms (non-commercial use, with credit)
+- Hadith: the open Hadith API (github.com/fawazahmed0/hadith-api). The Arabic texts are released under the Unlicense; the translations are the work of their translators, as published there
+- Recitations: mp3quran.net
+- Prayer times and Qibla: calculated with Adhan (Batoul Apps, MIT licence)
+
+## Optional
+
+- [Privacy](https://ratilquran.com/privacy)
+- [Terms](https://ratilquran.com/terms)
+- [Contact](https://ratilquran.com/contact)

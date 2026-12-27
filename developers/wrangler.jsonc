@@ -1,0 +1,44 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // developers.ratilquran.com on Cloudflare Workers, built by OpenNext (scripts/deploy.sh).
+  "name": "rattil-developers",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // Our own console.error lines only: request logs would keep every address that called us.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
+  // Only the custom domain: no *.workers.dev address.
+  "workers_dev": false,
+  "routes": [{ "pattern": "developers.ratilquran.com", "custom_domain": true }],
+  "vars": { "BETTER_AUTH_URL": "https://developers.ratilquran.com" },
+  // Accounts, sessions and API keys (migrations/). The API Worker reads api_key from here.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "rattil-developers",
+      "database_id": "4a64feb4-efe3-4a72-9768-d93c18b7b610",
+      "migrations_dir": "migrations"
+    },
+    // The mosques, the website's forms (mosque requests, reports, messages): read and changed by the
+    // staff in /admin only. The same database as the website (web/) and the API (api/).
+    { "binding": "MOSQUES_DB", "database_name": "rattil-mosques", "database_id": "daefc17e-9c2a-4fad-91a1-55b35bbaf0b3" }
+  ],
+  "r2_buckets": [
+    // Photos sent with mosque requests (private), shown to staff through /api/admin/upload/<id>.
+    { "binding": "UPLOADS", "bucket_name": "rattil-mosque-uploads" },
+    // Published mosque photos, served at photos.ratilquran.com. An accepted request's photo goes here.
+    { "binding": "PHOTOS", "bucket_name": "rattil-mosque-photos" }
+  ],
+  // Staff invitations are emailed (Cloudflare Email Sending, from noreply@ratilquran.com, as the
+  // website and the API do). "remote" only matters in local development.
+  "send_email": [{ "name": "EMAIL", "remote": true }],
+  "services": [
+    // OpenNext calls the Worker itself for some internal requests.
+    { "binding": "WORKER_SELF_REFERENCE", "service": "rattil-developers" },
+    // Daily request counts per key for the Usage page (api/: class Internal). Not reachable from the internet.
+    { "binding": "API", "service": "rattil-api", "entrypoint": "Internal" }
+  ]
+  // Secrets (wrangler secret put): BETTER_AUTH_SECRET, GOOGLE_CLIENT_ID, GOOGLE_CLIENT_SECRET,
+  // GITHUB_CLIENT_ID, GITHUB_CLIENT_SECRET, TURNSTILE_SITE_KEY, TURNSTILE_SECRET_KEY.
+}

@@ -1,0 +1,10 @@
+SELECT ?item ?name ?coord ?image ?cc (GROUP_CONCAT(DISTINCT ?rel; separator=",") AS ?religions) (GROUP_CONCAT(DISTINCT ?use; separator=",") AS ?uses) (SAMPLE(?gone) AS ?ended) WHERE {
+  ?item wdt:P31/wdt:P279* wd:Q32815 ; wdt:P18 ?image ; wdt:P625 ?coord .
+  OPTIONAL { ?item wdt:P17/wdt:P297 ?cc }
+  OPTIONAL { ?item wdt:P140 ?rel }
+  OPTIONAL { ?item wdt:P5817 ?use }
+  OPTIONAL { ?item wdt:P576 ?gone }
+  OPTIONAL { ?item rdfs:label ?en FILTER(LANG(?en) = "en") }
+  OPTIONAL { ?item rdfs:label ?any }
+  BIND(COALESCE(?en, ?any) AS ?name)
+} GROUP BY ?item ?name ?coord ?image ?cc

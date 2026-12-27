@@ -1,0 +1,187 @@
+import type en from '../en/ramadan';
+
+export default {
+  'ramadan.title': 'Ramazan',
+  'ramadan.year': 'Ramazan {year}',
+  'ramadan.yearPreview': 'Ramazan önizlemesi',
+  'ramadan.withPlace': '{ramadan} · {place}',
+  'ramadan.cancel': 'Vazgeç',
+
+  // The page's subtitle
+  'ramadan.subtitle.during': '{year} H. · {day}. gün / {total}',
+  'ramadan.subtitle.before.one': '{year} H. · inşallah {n} gün sonra başlıyor',
+  'ramadan.subtitle.before.other': '{year} H. · inşallah {n} gün sonra başlıyor',
+  'ramadan.subtitle.eid': 'Bayramınız mübarek olsun · {dua}',
+  'ramadan.subtitle.after': '{year} H.',
+  'ramadan.subtitle.preview': 'Önizleme · {subtitle}',
+
+  // Group labels
+  'ramadan.group.today': 'Bugün',
+  'ramadan.group.month': 'Bu ay · {total} günün {fasted} günü oruçlu',
+  'ramadan.group.quran': 'Kur’an',
+  'ramadan.group.tonight': 'Bu gece',
+  'ramadan.group.dayHadith': '{day}. gün · {title}',
+  'ramadan.group.more': 'Daha fazla',
+  'ramadan.group.reminders': 'Hatırlatmalar',
+  'ramadan.group.prepare': 'Hazırlık',
+  'ramadan.group.shawwal': 'Şevval’in altı günü · {n}/6',
+
+  // During the month
+  'ramadan.location.title': 'Konumunuzu belirleyin',
+  'ramadan.location.subtitle': 'Bulunduğunuz yerin sahur ve iftar vakitleri için',
+  'ramadan.taraweeh.title': 'Bu gece teravih',
+  'ramadan.taraweeh.night': '{n}. gece',
+  'ramadan.taraweeh.nightOdd': '{n}. gece · son on gecenin tek gecelerinden',
+  'ramadan.month.toMakeUp': '{n} kaza orucu',
+  'ramadan.month.hint': 'Bir günü oruçlu, tutulmadı ya da mazeretli olarak işaretlemek için dokunun. Nokta, son on gecenin tek gecelerini gösterir.',
+  'ramadan.juz.title': 'Bugünün cüzü: {juz}. Cüz',
+  'ramadan.juz.subtitle': 'Günde bir cüz, Ramazan’da Kur’an’ı hatmettirir · sayfa {page}',
+  'ramadan.seerah.night': '30 gecede siyer · {n}. gece',
+  'ramadan.seerah.sunnahTitle': 'Peygamberimizin ﷺ yolu',
+  'ramadan.seerah.sunnahSubtitle': '30 gecede siyer · son gece: onun gibi yaşamak',
+  'ramadan.lastTen.title': 'Son on gece',
+  'ramadan.lastTen.tonightOdd': 'Bu gece {n}. gece, tek bir gece: Kadir Gecesi’ni arayın',
+  'ramadan.lastTen.seek': 'Kadir Gecesi’ni tek gecelerde arayın',
+
+  // Links to the other pages
+  'ramadan.link.timetable': 'Sahur ve iftar vakitleri',
+  'ramadan.link.timetableMonth': 'Bulunduğunuz yerde ayın her günü',
+  'ramadan.link.timetableComing': 'Bulunduğunuz yerde gelecek ay',
+  'ramadan.link.guide': 'Oruç duaları ve sünnetleri',
+  'ramadan.link.guideSubtitle': 'İftar, oruç ayetleri, her gün için bir hadis',
+  'ramadan.link.eid': 'Fitre ve bayram',
+  'ramadan.link.eidDuring': 'Kim verir, ne kadar ve ne zaman; bayramın sünnetleri',
+  'ramadan.link.eidBefore': 'Kim verir, ne kadar ve ne zaman',
+  'ramadan.link.eidAfter': 'Bayram gününün sünnetleri',
+  'ramadan.link.fasts': 'Kaza oruçları',
+  'ramadan.link.owed': '{n} borç',
+  'ramadan.link.noneRecorded': 'Kayıt yok',
+  'ramadan.link.owedBefore': 'Öncesinden {n} borç kaldı',
+  'ramadan.link.makeUpBefore': 'Hz. Âişe’nin Şaban’da yaptığı gibi, borcunuz varsa Ramazan’dan önce kaza edin',
+
+  // The Ramadan khatmah
+  'ramadan.khatmah.confirmTitle': 'Ramazan hatmi başlatılsın mı?',
+  'ramadan.khatmah.confirmBody': 'Bu, mevcut okuma planınızın yerini alır.',
+  'ramadan.khatmah.start': 'Başlat',
+  'ramadan.khatmah.pages': 'Hatim: {from}–{to}. sayfalar',
+  'ramadan.khatmah.progress': '{days} bölümün {done} tanesi okundu · 29’unda tamamlanıyor',
+  'ramadan.khatmah.finishTitle': 'Bu Ramazan Kur’an’ı hatmedin',
+  'ramadan.khatmah.finishSubtitle': '1’inden 29’una kadar bir plan: günde yaklaşık 21 sayfa, dilerseniz hatırlatmayla',
+
+  // Reminders
+  'ramadan.reminders.suhoor': 'İmsaktan önce',
+  'ramadan.reminders.suhoorOn': 'İmsaktan {n} dakika önce · değiştirmek için süreye dokunun',
+  'ramadan.reminders.suhoorOff': 'Ramazan boyunca imsaktan önce hatırlatma',
+  'ramadan.reminders.minutes': '{n} dk',
+  'ramadan.reminders.iftar': 'İftar vaktinde',
+  'ramadan.reminders.iftarSubtitle': 'Ramazan boyunca, güneş battığında',
+
+  // Before the month
+  'ramadan.before.toGo.one': 'gün kaldı',
+  'ramadan.before.toGo.other': 'gün kaldı',
+  'ramadan.before.firstFast': 'İlk orucun {date} tarihinde olması bekleniyor.',
+  'ramadan.before.firstFastEve': 'İlk orucun {date} tarihinde, ilk teravihin ise bir önceki gece ({weekday}) olması bekleniyor.',
+
+  // Eid and after
+  'ramadan.after.eid': 'Bayramınız mübarek olsun',
+  'ramadan.after.title': 'Ramazan’dan sonra',
+  'ramadan.after.recorded.one': 'Bu Ramazan {n} oruç kaydettiniz. Allah kabul etsin.',
+  'ramadan.after.recorded.other': 'Bu Ramazan {n} oruç kaydettiniz. Allah kabul etsin.',
+  'ramadan.after.accept': 'Allah oruçlarınızı ve namazlarınızı kabul etsin.',
+  'ramadan.after.fastedToday': 'Bugün oruç tuttum',
+  'ramadan.after.fastingToday': 'Bugün oruçluyum',
+
+  // The fast as it runs
+  'ramadan.hero.day': 'Ramazan, {day}. gün / {total}',
+  'ramadan.hero.iftarIn': 'İftara kalan',
+  'ramadan.hero.suhoorIn': 'İmsaka kalan',
+  'ramadan.hero.iftarA11y': 'İftara {countdown} kaldı, saat {time}',
+  'ramadan.hero.suhoorA11y': 'İmsaka {countdown} kaldı, saat {time}',
+  'ramadan.hero.at': 'saat {time}',
+
+  // Marking fasts
+  'ramadan.status.fasted': 'Oruçlu',
+  'ramadan.status.missed': 'Tutulmadı',
+  'ramadan.status.excused': 'Mazeretli',
+  'ramadan.grid.day': '{day}. gün',
+  'ramadan.grid.dayStatus': '{day}. gün, {status}',
+  'ramadan.grid.dayOdd': '{day}. gün, son on gecenin tek gecelerinden',
+  'ramadan.grid.dayStatusOdd': '{day}. gün, {status}, son on gecenin tek gecelerinden',
+  'ramadan.grid.hint': 'Bu günün işaretini değiştirir',
+  'ramadan.today.a11y': 'Ramazan {year}, {day}. gün',
+
+  // Du'a cards, moon sighting, notes
+  'ramadan.dua.readFullA11y': 'Tamamını oku: {reference}',
+  'ramadan.dua.readFull': 'Tamamını oku ›',
+  'ramadan.moon.ummAlQura': 'Ümmü’l-Kurâ',
+  'ramadan.moon.later': 'Bir gün sonra',
+  'ramadan.moon.earlier': 'Bir gün önce',
+  'ramadan.moon.title': 'Yaşadığınız yerde aylar şöyle başlar',
+  'ramadan.moon.body': 'Bölgenizdeki caminin hilal gözlemini takip edin. Bu ayar, uygulamadaki bütün hicri tarihleri kaydırır.',
+  'ramadan.ask.label': 'Bir âlime danışın',
+
+  // The timetable
+  'ramadan.timetable.title': 'İmsakiye',
+  'ramadan.timetable.day': 'Gün',
+  'ramadan.timetable.date': 'Tarih',
+  'ramadan.timetable.suhoor': 'İmsak',
+  'ramadan.timetable.iftar': 'İftar',
+  'ramadan.timetable.row': '{day}. gün, {date}: imsak {suhoor}, iftar {iftar}',
+  'ramadan.timetable.rowToday': '{day}. gün, {date}: imsak {suhoor}, iftar {iftar}, bugün',
+  'ramadan.timetable.note': 'Sahur, sabah namazı vaktinin girmesiyle (imsak) biter; iftar akşam vaktindedir. Vakitler namaz ayarlarınıza ({method}) göre hesaplanır. Tarihler, Ramazan sayfasındaki hilal gözlemi ayarınıza uyar.',
+
+  // The last ten nights
+  'ramadan.nights.byNight': 'Gece gece',
+  'ramadan.nights.a11y': '{n}. gece, {total} amelden {done} tanesi yapıldı',
+  'ramadan.nights.a11yOdd': '{n}. gece, tek bir gece, {total} amelden {done} tanesi yapıldı',
+  'ramadan.nights.a11yTonight': '{n}. gece, bu gece, {total} amelden {done} tanesi yapıldı',
+  'ramadan.nights.a11yOddTonight': '{n}. gece, tek bir gece, bu gece, {total} amelden {done} tanesi yapıldı',
+  'ramadan.nights.night': '{n}. gece',
+  'ramadan.nights.oddNight': 'Tek gece: {n}. gece',
+  'ramadan.nights.nightTonight': '{n}. gece · bu gece',
+  'ramadan.nights.oddNightTonight': 'Tek gece: {n}. gece · bu gece',
+  'ramadan.nights.evening': '{date}, akşam namazından sonra',
+  'ramadan.nights.progress': '{done}/{total}',
+  'ramadan.nights.dua': 'Gecenin duası',
+  'ramadan.nights.itikaf': 'İtikâf',
+  'ramadan.nights.itikafAsk': 'İtikâfın şartları (nerede, ne kadar süre ve onu neyin bozduğu) mezhepler arasında farklılık gösterir. Başlamadan önce bölgenizdeki bir âlime danışın.',
+  'ramadan.deed.qiyam': 'Gece namazı kıldım',
+  'ramadan.deed.quran': 'Kur’an okudum',
+  'ramadan.deed.dua': 'Gecenin duasını yaptım',
+  'ramadan.deed.sadaqah': 'Sadaka verdim',
+
+  // The Sunnah of fasting
+  'ramadan.guide.title': 'Orucun sünnetleri',
+  'ramadan.guide.subtitle': 'Dualar, ayetler ve her gün için bir hadis',
+  'ramadan.guide.breaking': 'İftar',
+  'ramadan.guide.verses': 'Oruç ayetleri',
+  'ramadan.guide.eachDay': 'Her gün için bir hadis',
+  'ramadan.guide.day': '{n}. gün',
+  'ramadan.guide.ask': 'Kimlerin oruç tutmayabileceği (yolcu, hasta, hamile ya da emziren), orucu neyin bozduğu ve nasıl kaza edileceği ya da fidye verileceği, ayrıntıda mezhepler arasında farklılık gösterir. Kendi durumunuzu bir âlime danışın.',
+
+  // Zakat al-Fitr and Eid
+  'ramadan.eid.subtitle': 'Bayram namazından önce',
+  'ramadan.eid.household': 'Ev halkınızın fitresi',
+  'ramadan.eid.fewer': 'Bir kişi eksilt',
+  'ramadan.eid.more': 'Bir kişi ekle',
+  'ramadan.eid.people.one': 'kişi',
+  'ramadan.eid.people.other': 'kişi',
+  'ramadan.eid.amount': '{n} × bir sâ’ temel gıda',
+  'ramadan.eid.measure': 'Sâ’, bir hacim ölçüsüdür (dört avuç dolusu); yaklaşık 2,5 kg pirinç ya da buğday eder. Ev halkından küçük büyük herkes için birer sâ’, bayram namazından önce verilir.',
+  'ramadan.eid.ask': 'Bölgenizdeki temel gıdaya göre tam ağırlığı, yerine para verilip verilemeyeceği ve miktarı mezhepler arasında farklılık gösterir. Bölgenizdeki cami her yıl miktarı duyurur.',
+  'ramadan.eid.day': 'Bayram günü',
+  'ramadan.eid.dates': 'Evden çıkmadan önce tek sayıda birkaç hurma yiyin.',
+  'ramadan.eid.prayer': 'Bayram namazını Müslümanlarla birlikte kılın ve tekbir getirin: Oruç ayeti, Allah’ın hidayeti için O’nu tekbir ederek yüceltmekle sona erer (2:185).',
+  'ramadan.eid.greet': 'Bayramlaşın, akrabaları ziyaret edin ve ihtiyaç sahiplerini unutmayın.',
+  'ramadan.eid.after': 'Bayramdan sonra',
+
+  // Fasts to make up
+  'ramadan.fasts.stillOwed': '{n} borç kaldı',
+  'ramadan.fasts.nothingOwed': 'Borç yok',
+  'ramadan.fasts.counts': '{missed} tutulmadı ya da mazeretli · {madeUp} kaza edildi',
+  'ramadan.fasts.fewer': '{year} yılından bir kaza eksilt',
+  'ramadan.fasts.madeOne': '{year} yılından bir orucu kaza ettim',
+  'ramadan.fasts.owed': 'borç',
+  'ramadan.fasts.empty': 'Ramazan’da tutulmadı ya da mazeretli olarak işaretlediğiniz günler burada sayılır; böylece bir sonraki Ramazan’dan önce kaza edebilirsiniz.',
+  'ramadan.fasts.ask': 'Bir günün kaza mı edileceği yoksa yerine fidye mi verileceği (uzun süren hastalık ya da yaşlılıkta) ve oruçlar kaza edilmeden yeni bir Ramazan gelirse ne yapılacağı, bir âlime sorulması gereken konulardır.',
+} satisfies Record<keyof typeof en, string>;

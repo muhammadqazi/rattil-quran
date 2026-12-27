@@ -1,0 +1,21 @@
+# Pages of al-Bidaya wa'l-Nihaya (Ibn Kathir) quoted by the Madinan episodes (Badr, Uhud, the Trench,
+# the conquest of Makkah, the Prophet's Mosque). Same shape as books.yaml; the build checks every
+# report excerpt against the page's text on Arabic Wikisource.
+madinah-bidaya-3-badr:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/غزوة بدر العظمى يوم الفرقان يوم التقى الجمعان"
+madinah-bidaya-3-arrival:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/فصل في دخوله عليه السلام المدينة وأين استقر منزله بها"
+madinah-bidaya-4-uhud-dead:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 4"
+  wikisource: "البداية والنهاية/الجزء الرابع/الصلاة على حمزة وقتلى أحد"
+madinah-bidaya-4-trench:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 4"
+  wikisource: "البداية والنهاية/الجزء الرابع/غزوة الخندق أو الأحزاب"
+madinah-bidaya-4-marr:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 4"
+  wikisource: "البداية والنهاية/الجزء الرابع/فصل نزول النبي عليه السلام إلى مر الظهران"
+madinah-bidaya-4-makkah-entry:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 4"
+  wikisource: "البداية والنهاية/الجزء الرابع/صفة دخوله صلى الله عليه وسلم مكة"

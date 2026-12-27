@@ -1,0 +1,50 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The website on Cloudflare Workers, built by OpenNext (scripts/deploy-cloudflare.sh).
+  "name": "ratilquran",
+  // cf-worker.js wraps OpenNext's .open-next/worker.js to keep same-for-everyone pages in the edge cache.
+  "main": "cf-worker.js",
+  // The deploy's version id names the edge copies (cf-worker.js), so each deploy starts fresh.
+  "version_metadata": { "binding": "CF_VERSION_METADATA" },
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "services": [
+    { "binding": "WORKER_SELF_REFERENCE", "service": "ratilquran" },
+    // Nearby mosques (app/nearby-actions.ts) from our own API Worker, through its Internal entrypoint:
+    // a Worker-to-Worker call that never crosses the internet, made with the website's API key (the
+    // secret RATTIL_API_KEY, set on this Worker; never in code or in the browser). Deploy rattil-api
+    // first: a binding to an entrypoint it doesn't export fails.
+    { "binding": "MOSQUE_API", "service": "rattil-api", "entrypoint": "Internal" }
+  ],
+  "observability": { "enabled": true },
+  // Mosques near the reader, kept from Google Places for a day at a time (app/api/mosques).
+  "d1_databases": [{ "binding": "MOSQUES_DB", "database_name": "rattil-mosques", "database_id": "daefc17e-9c2a-4fad-91a1-55b35bbaf0b3" }],
+  // Photos sent with "Add a mosque" (app/form-actions.ts), kept private until reviewed: the bucket
+  // is not served on any domain. Approved photos are copied to the public photo bucket.
+  "r2_buckets": [{ "binding": "UPLOADS", "bucket_name": "rattil-mosque-uploads" }],
+  // The three forms (Add a mosque, Report a problem, Contact): 5 sends a minute per network address.
+  // The address is only the counter's key; it is never stored or logged. namespace_id must be
+  // unique among the account's rate limiters (the API Worker uses 1101).
+  "ratelimits": [
+    { "name": "FORM_LIMIT", "namespace_id": "1201", "simple": { "limit": 5, "period": 60 } },
+    // Nearby mosques searches: 30 a minute per network address (the address is the key only, never
+    // stored or logged). The API also limits each visitor to 60 a minute.
+    { "name": "NEARBY_LIMIT", "namespace_id": "1301", "simple": { "limit": 30, "period": 60 } },
+    // Place search (app/nearby-actions.ts searchPlace), which asks OpenStreetMap's Nominatim: 10 a
+    // minute per visitor, and 50 a minute for the whole site under the one key "nominatim" (its usage
+    // policy allows at most 1 request a second). These limiters count per Cloudflare location, so the
+    // site-wide one is a ceiling per location; the 7-day cache keeps the real rate far lower.
+    { "name": "PLACE_LIMIT", "namespace_id": "1401", "simple": { "limit": 10, "period": 60 } },
+    { "name": "NOMINATIM_LIMIT", "namespace_id": "1402", "simple": { "limit": 50, "period": 60 } }
+  ],
+  // Contact messages are also emailed (Cloudflare Email Sending, from noreply@ratilquran.com) to
+  // CONTACT_TO, a secret set on the Worker (wrangler secret put CONTACT_TO). No CONTACT_TO, no email.
+  // "remote" only matters in local development, which keeps it off (next.config.ts).
+  "send_email": [{ "name": "EMAIL", "remote": true }],
+  // The Worker answers on the domain itself; Cloudflare creates the DNS records for these.
+  "routes": [
+    { "pattern": "ratilquran.com", "custom_domain": true },
+    { "pattern": "www.ratilquran.com", "custom_domain": true }
+  ]
+}

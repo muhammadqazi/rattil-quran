@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Local development only: `npm run dev:local` (wrangler dev -c wrangler.local.jsonc). Never deployed.
+  // The same Worker as wrangler.jsonc, under the same name so the website's `next dev` reaches it
+  // through its MOSQUE_API service binding, but reading the LIVE databases (remote: true): the real
+  // mosques and the real API keys. A search counts against the key's account like any other, and the
+  // first one of a day writes that key's last_used_on. No cron and no email binding here, so the
+  // abuse guard never runs from a laptop and nothing is emailed. The counters (Durable Objects) and
+  // the per-address limit are local.
+  "name": "rattil-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "d1_databases": [
+    { "binding": "MOSQUES_DB", "database_name": "rattil-mosques", "database_id": "daefc17e-9c2a-4fad-91a1-55b35bbaf0b3", "remote": true },
+    { "binding": "DEV_DB", "database_name": "rattil-developers", "database_id": "4a64feb4-efe3-4a72-9768-d93c18b7b610", "remote": true }
+  ],
+  "durable_objects": { "bindings": [{ "name": "ACCOUNT_COUNTER", "class_name": "AccountCounter" }] },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["KeyCounter"] },
+    { "tag": "v2", "new_sqlite_classes": ["AccountCounter"], "deleted_classes": ["KeyCounter"] }
+  ],
+  "ratelimits": [{ "name": "IP_LIMIT", "namespace_id": "1101", "simple": { "limit": 60, "period": 60 } }]
+}

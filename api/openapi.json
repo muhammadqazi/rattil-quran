@@ -1,0 +1,655 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Rattil Quran API",
+    "version": "1.0.0",
+    "summary": "Free API for Sunni mosques near a point.",
+    "description": "Free to use with an API key from https://developers.ratilquran.com. Each account may make 5,000 requests a day (UTC), shared by all its keys, and each network address 60 requests a minute, whatever key it uses. Answers of 400 (bad parameters) and 404 (no such mosque) are not counted. An account that abuses the service (for example by creating and deleting keys repeatedly) may be suspended automatically for a time; its keys answer 401 until the suspension ends. Show the attribution for the sources in every answer, and each photo with its credit.",
+    "termsOfService": "https://developers.ratilquran.com/terms",
+    "contact": {
+      "url": "https://ratilquran.com/contact"
+    }
+  },
+  "externalDocs": {
+    "url": "https://developers.ratilquran.com"
+  },
+  "servers": [
+    {
+      "url": "https://api.ratilquran.com"
+    }
+  ],
+  "security": [
+    {
+      "bearer": []
+    },
+    {
+      "apiKey": []
+    }
+  ],
+  "paths": {
+    "/v1/mosques/nearby": {
+      "get": {
+        "operationId": "nearbyMosques",
+        "summary": "Mosques near a point",
+        "description": "Mosques within `radius` metres of the point, closest first. Distances are exact (haversine, from the point you send).",
+        "parameters": [
+          {
+            "name": "lat",
+            "in": "query",
+            "required": true,
+            "description": "Latitude in degrees.",
+            "schema": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "example": 51.5072
+          },
+          {
+            "name": "lng",
+            "in": "query",
+            "required": true,
+            "description": "Longitude in degrees.",
+            "schema": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "example": -0.1276
+          },
+          {
+            "name": "radius",
+            "in": "query",
+            "description": "Metres from the point.",
+            "schema": {
+              "type": "number",
+              "exclusiveMinimum": 0,
+              "maximum": 15000,
+              "default": 3000
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Most mosques to return.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50,
+              "default": 20
+            }
+          },
+          {
+            "name": "kind",
+            "in": "query",
+            "description": "Only mosques, or only prayer rooms (in malls, airports, campuses). Both when left out.",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "mosque",
+                "prayer_room"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The mosques found (possibly none).",
+            "headers": {
+              "X-RateLimit-Limit": {
+                "$ref": "#/components/headers/X-RateLimit-Limit"
+              },
+              "X-RateLimit-Remaining": {
+                "$ref": "#/components/headers/X-RateLimit-Remaining"
+              },
+              "X-RateLimit-Reset": {
+                "$ref": "#/components/headers/X-RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "query",
+                    "mosques",
+                    "attribution",
+                    "photos"
+                  ],
+                  "properties": {
+                    "query": {
+                      "type": "object",
+                      "description": "The search as understood, defaults filled in.",
+                      "required": [
+                        "lat",
+                        "lng",
+                        "radius",
+                        "limit",
+                        "kind"
+                      ],
+                      "properties": {
+                        "lat": {
+                          "type": "number"
+                        },
+                        "lng": {
+                          "type": "number"
+                        },
+                        "radius": {
+                          "type": "number"
+                        },
+                        "limit": {
+                          "type": "integer"
+                        },
+                        "kind": {
+                          "type": [
+                            "string",
+                            "null"
+                          ],
+                          "enum": [
+                            "mosque",
+                            "prayer_room",
+                            null
+                          ]
+                        }
+                      }
+                    },
+                    "mosques": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/components/schemas/NearbyMosque"
+                      }
+                    },
+                    "attribution": {
+                      "$ref": "#/components/schemas/Attribution"
+                    },
+                    "photos": {
+                      "$ref": "#/components/schemas/PhotosNote"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "400": {
+            "$ref": "#/components/responses/BadRequest"
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/ServerError"
+          }
+        }
+      }
+    },
+    "/v1/mosques/{id}": {
+      "get": {
+        "operationId": "getMosque",
+        "summary": "One mosque",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "The mosque's id, for example `osm:way/150558747`, `overture:<uuid>`, `wikidata:Q123` or `qa-awqaf:968`. It may be sent as is or URL-encoded (`osm%3Away%2F150558747`).",
+            "schema": {
+              "type": "string"
+            },
+            "example": "osm:way/150558747"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The mosque.",
+            "headers": {
+              "X-RateLimit-Limit": {
+                "$ref": "#/components/headers/X-RateLimit-Limit"
+              },
+              "X-RateLimit-Remaining": {
+                "$ref": "#/components/headers/X-RateLimit-Remaining"
+              },
+              "X-RateLimit-Reset": {
+                "$ref": "#/components/headers/X-RateLimit-Reset"
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": [
+                    "mosque",
+                    "attribution",
+                    "photos"
+                  ],
+                  "properties": {
+                    "mosque": {
+                      "$ref": "#/components/schemas/Mosque"
+                    },
+                    "attribution": {
+                      "$ref": "#/components/schemas/Attribution"
+                    },
+                    "photos": {
+                      "$ref": "#/components/schemas/PhotosNote"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "401": {
+            "$ref": "#/components/responses/Unauthorized"
+          },
+          "404": {
+            "$ref": "#/components/responses/NotFound"
+          },
+          "429": {
+            "$ref": "#/components/responses/TooManyRequests"
+          },
+          "500": {
+            "$ref": "#/components/responses/ServerError"
+          }
+        }
+      }
+    },
+    "/v1/health": {
+      "get": {
+        "operationId": "health",
+        "summary": "Is the API up",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "It is.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "status": {
+                      "const": "ok"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "operationId": "openapi",
+        "summary": "This document",
+        "security": [],
+        "responses": {
+          "200": {
+            "description": "OpenAPI 3.1",
+            "content": {
+              "application/json": {}
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearer": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "`Authorization: Bearer rtl_live_…`"
+      },
+      "apiKey": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "X-API-Key",
+        "description": "The same key, in a header of its own."
+      }
+    },
+    "headers": {
+      "X-RateLimit-Limit": {
+        "description": "Requests your account may make each UTC day, shared by all its keys.",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "X-RateLimit-Remaining": {
+        "description": "Requests your account has left today, across all its keys.",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "X-RateLimit-Reset": {
+        "description": "When the day's count starts again: the next midnight UTC, in seconds since 1970.",
+        "schema": {
+          "type": "integer"
+        }
+      },
+      "Retry-After": {
+        "description": "Seconds to wait before trying again.",
+        "schema": {
+          "type": "integer"
+        }
+      }
+    },
+    "schemas": {
+      "Mosque": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "kind",
+          "location",
+          "address",
+          "country",
+          "photo",
+          "source"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "example": "osm:way/150558747"
+          },
+          "name": {
+            "type": "string",
+            "example": "East London Mosque"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "mosque",
+              "prayer_room"
+            ]
+          },
+          "location": {
+            "type": "object",
+            "required": [
+              "lat",
+              "lng"
+            ],
+            "properties": {
+              "lat": {
+                "type": "number"
+              },
+              "lng": {
+                "type": "number"
+              }
+            }
+          },
+          "address": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "country": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "ISO 3166-1 alpha-2 code.",
+            "example": "GB"
+          },
+          "photo": {
+            "oneOf": [
+              {
+                "$ref": "#/components/schemas/Photo"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "type": "string",
+            "enum": [
+              "osm",
+              "overture",
+              "wikidata",
+              "qa-awqaf"
+            ],
+            "description": "Where the mosque's details come from; see attribution."
+          }
+        }
+      },
+      "NearbyMosque": {
+        "allOf": [
+          {
+            "$ref": "#/components/schemas/Mosque"
+          },
+          {
+            "type": "object",
+            "required": [
+              "distance_m"
+            ],
+            "properties": {
+              "distance_m": {
+                "type": "integer",
+                "description": "Metres from the point searched, rounded."
+              }
+            }
+          }
+        ]
+      },
+      "Photo": {
+        "type": "object",
+        "description": "Show it with its credit: the author, the licence (linked to licence_url) and a link to source_page.",
+        "required": [
+          "url",
+          "width",
+          "height",
+          "author",
+          "licence",
+          "licence_url",
+          "source_page"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "width": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "height": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "author": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "licence": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "example": "CC BY-SA 4.0"
+          },
+          "licence_url": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri"
+          },
+          "source_page": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "uri",
+            "description": "The photo's page, e.g. on Wikimedia Commons."
+          }
+        }
+      },
+      "Attribution": {
+        "type": "array",
+        "description": "The credit for each source among the mosques in this answer. Apps must show it.",
+        "items": {
+          "type": "object",
+          "required": [
+            "source",
+            "text",
+            "licence",
+            "licence_url"
+          ],
+          "properties": {
+            "source": {
+              "type": "string",
+              "enum": [
+                "osm",
+                "overture",
+                "wikidata",
+                "qa-awqaf"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "example": "© OpenStreetMap contributors"
+            },
+            "licence": {
+              "type": "string",
+              "example": "ODbL 1.0"
+            },
+            "licence_url": {
+              "type": "string",
+              "format": "uri"
+            }
+          }
+        }
+      },
+      "PhotosNote": {
+        "type": "string",
+        "description": "How photos must be credited."
+      },
+      "Problem": {
+        "type": "object",
+        "description": "RFC 9457 problem details.",
+        "required": [
+          "type",
+          "title",
+          "status",
+          "detail"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "format": "uri",
+            "example": "https://developers.ratilquran.com/docs/errors#bad-request"
+          },
+          "title": {
+            "type": "string"
+          },
+          "status": {
+            "type": "integer"
+          },
+          "detail": {
+            "type": "string"
+          },
+          "param": {
+            "type": "string",
+            "description": "The query parameter at fault (400 only)."
+          }
+        }
+      }
+    },
+    "responses": {
+      "BadRequest": {
+        "description": "A parameter is missing or wrong; `param` names it. Not counted against the day limit; the X-RateLimit headers say where the account stands.",
+        "headers": {
+          "X-RateLimit-Limit": {
+            "$ref": "#/components/headers/X-RateLimit-Limit"
+          },
+          "X-RateLimit-Remaining": {
+            "$ref": "#/components/headers/X-RateLimit-Remaining"
+          },
+          "X-RateLimit-Reset": {
+            "$ref": "#/components/headers/X-RateLimit-Reset"
+          }
+        },
+        "content": {
+          "application/problem+json": {
+            "schema": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          }
+        }
+      },
+      "Unauthorized": {
+        "description": "No API key, or one that is wrong or revoked, or whose account is banned or suspended.",
+        "content": {
+          "application/problem+json": {
+            "schema": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          }
+        }
+      },
+      "NotFound": {
+        "description": "No such mosque. Not counted against the day limit; the X-RateLimit headers say where the account stands.",
+        "headers": {
+          "X-RateLimit-Limit": {
+            "$ref": "#/components/headers/X-RateLimit-Limit"
+          },
+          "X-RateLimit-Remaining": {
+            "$ref": "#/components/headers/X-RateLimit-Remaining"
+          },
+          "X-RateLimit-Reset": {
+            "$ref": "#/components/headers/X-RateLimit-Reset"
+          }
+        },
+        "content": {
+          "application/problem+json": {
+            "schema": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          }
+        }
+      },
+      "TooManyRequests": {
+        "description": "Over the account's day limit (shared by all its keys; Retry-After is the seconds to midnight UTC), or more than 60 requests a minute from one network address (Retry-After: 60, without the X-RateLimit headers).",
+        "headers": {
+          "Retry-After": {
+            "$ref": "#/components/headers/Retry-After"
+          },
+          "X-RateLimit-Limit": {
+            "$ref": "#/components/headers/X-RateLimit-Limit"
+          },
+          "X-RateLimit-Remaining": {
+            "$ref": "#/components/headers/X-RateLimit-Remaining"
+          },
+          "X-RateLimit-Reset": {
+            "$ref": "#/components/headers/X-RateLimit-Reset"
+          }
+        },
+        "content": {
+          "application/problem+json": {
+            "schema": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          }
+        }
+      },
+      "ServerError": {
+        "description": "Our fault; try again later.",
+        "content": {
+          "application/problem+json": {
+            "schema": {
+              "$ref": "#/components/schemas/Problem"
+            }
+          }
+        }
+      }
+    }
+  }
+}

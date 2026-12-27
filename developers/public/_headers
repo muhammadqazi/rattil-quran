@@ -1,0 +1,13 @@
+# Static files are served by Cloudflare without running the Worker, so they get the security headers
+# here. Keep this block the same as SECURITY_HEADERS in lib/security-headers.ts (npm test checks it).
+# The pages' Content-Security-Policy is sent by next.config.ts.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), serial=(), bluetooth=(), hid=(), midi=(), display-capture=(), accelerometer=(), gyroscope=(), magnetometer=(), browsing-topics=()
+  Cross-Origin-Opener-Policy: same-origin
+
+/.well-known/security.txt
+  Content-Type: text/plain; charset=utf-8

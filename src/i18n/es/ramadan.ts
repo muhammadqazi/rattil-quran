@@ -1,0 +1,187 @@
+import type en from '../en/ramadan';
+
+export default {
+  'ramadan.title': 'Ramadán',
+  'ramadan.year': 'Ramadán {year}',
+  'ramadan.yearPreview': 'Vista previa de Ramadán',
+  'ramadan.withPlace': '{ramadan} · {place}',
+  'ramadan.cancel': 'Cancelar',
+
+  // The page's subtitle
+  'ramadan.subtitle.during': '{year} H · día {day} de {total}',
+  'ramadan.subtitle.before.one': '{year} H · empieza en {n} día, in sha Allah',
+  'ramadan.subtitle.before.other': '{year} H · empieza en {n} días, in sha Allah',
+  'ramadan.subtitle.eid': 'Eid Mubarak · {dua}',
+  'ramadan.subtitle.after': '{year} H',
+  'ramadan.subtitle.preview': 'Vista previa · {subtitle}',
+
+  // Group labels
+  'ramadan.group.today': 'Hoy',
+  'ramadan.group.month': 'El mes · {fasted} de {total} ayunados',
+  'ramadan.group.quran': 'El Corán',
+  'ramadan.group.tonight': 'Esta noche',
+  'ramadan.group.dayHadith': 'Día {day} · {title}',
+  'ramadan.group.more': 'Más',
+  'ramadan.group.reminders': 'Recordatorios',
+  'ramadan.group.prepare': 'Prepárate',
+  'ramadan.group.shawwal': 'Seis días de Shawwal · {n} de 6',
+
+  // During the month
+  'ramadan.location.title': 'Indica tu ubicación',
+  'ramadan.location.subtitle': 'Para los horarios de Suhur e Iftar donde estás',
+  'ramadan.taraweeh.title': 'Tarawih esta noche',
+  'ramadan.taraweeh.night': 'Noche {n}',
+  'ramadan.taraweeh.nightOdd': 'Noche {n} · una noche impar de las diez últimas',
+  'ramadan.month.toMakeUp': '{n} por recuperar',
+  'ramadan.month.hint': 'Toca un día para marcarlo como ayunado, perdido o dispensado. Un punto señala las noches impares de las diez últimas.',
+  'ramadan.juz.title': 'Juz {juz} para hoy',
+  'ramadan.juz.subtitle': 'Un juz al día completa el Corán en Ramadán · página {page}',
+  'ramadan.seerah.night': 'La Sira en 30 noches · noche {n}',
+  'ramadan.seerah.sunnahTitle': 'Su camino ﷺ',
+  'ramadan.seerah.sunnahSubtitle': 'La Sira en 30 noches · la última noche: vivir como él vivió',
+  'ramadan.lastTen.title': 'Las diez últimas noches',
+  'ramadan.lastTen.tonightOdd': 'Esta noche es la noche {n}, una noche impar: busca Laylat al-Qadr',
+  'ramadan.lastTen.seek': 'Busca Laylat al-Qadr en las noches impares',
+
+  // Links to the other pages
+  'ramadan.link.timetable': 'Horario de Suhur e Iftar',
+  'ramadan.link.timetableMonth': 'Cada día del mes donde estás',
+  'ramadan.link.timetableComing': 'El próximo mes, donde estás',
+  'ramadan.link.guide': 'Súplicas y la Sunna del ayuno',
+  'ramadan.link.guideSubtitle': 'Romper el ayuno, las aleyas del ayuno, un hadiz para cada día',
+  'ramadan.link.eid': 'Zakat al-Fitr y Eid',
+  'ramadan.link.eidDuring': 'Quién paga, cuánto y cuándo; la Sunna del Eid',
+  'ramadan.link.eidBefore': 'Quién paga, cuánto y cuándo',
+  'ramadan.link.eidAfter': 'La Sunna del día del Eid',
+  'ramadan.link.fasts': 'Ayunos por recuperar',
+  'ramadan.link.owed': '{n} pendientes',
+  'ramadan.link.noneRecorded': 'Ninguno registrado',
+  'ramadan.link.owedBefore': '{n} pendientes de antes',
+  'ramadan.link.makeUpBefore': 'Recupera los que debas antes de Ramadán, como hacía Aisha en Sha‘ban',
+
+  // The Ramadan khatmah
+  'ramadan.khatmah.confirmTitle': '¿Empezar una jatma de Ramadán?',
+  'ramadan.khatmah.confirmBody': 'Sustituirá tu plan de lectura actual.',
+  'ramadan.khatmah.start': 'Empezar',
+  'ramadan.khatmah.pages': 'Jatma: páginas {from}–{to}',
+  'ramadan.khatmah.progress': '{done} de {days} porciones leídas · terminas el día 29',
+  'ramadan.khatmah.finishTitle': 'Completa el Corán este Ramadán',
+  'ramadan.khatmah.finishSubtitle': 'Un plan del día 1 al 29: unas 21 páginas al día, con un recordatorio si quieres',
+
+  // Reminders
+  'ramadan.reminders.suhoor': 'Antes de que termine el Suhur',
+  'ramadan.reminders.suhoorOn': '{n} minutos antes del Fajr · toca la hora para cambiarla',
+  'ramadan.reminders.suhoorOff': 'Un recordatorio antes del Fajr, durante Ramadán',
+  'ramadan.reminders.minutes': '{n} min',
+  'ramadan.reminders.iftar': 'A la hora del Iftar',
+  'ramadan.reminders.iftarSubtitle': 'Al ponerse el sol, durante Ramadán',
+
+  // Before the month
+  'ramadan.before.toGo.one': 'día para empezar',
+  'ramadan.before.toGo.other': 'días para empezar',
+  'ramadan.before.firstFast': 'Se espera el primer ayuno el {date}.',
+  'ramadan.before.firstFastEve': 'Se espera el primer ayuno el {date}, y el primer Tarawih la noche anterior ({weekday}).',
+
+  // Eid and after
+  'ramadan.after.eid': 'Eid Mubarak',
+  'ramadan.after.title': 'Después de Ramadán',
+  'ramadan.after.recorded.one': 'Registraste {n} ayuno este Ramadán. Que Allah lo acepte.',
+  'ramadan.after.recorded.other': 'Registraste {n} ayunos este Ramadán. Que Allah los acepte.',
+  'ramadan.after.accept': 'Que Allah acepte tu ayuno y tus oraciones.',
+  'ramadan.after.fastedToday': 'Ayuné hoy',
+  'ramadan.after.fastingToday': 'Hoy estoy ayunando',
+
+  // The fast as it runs
+  'ramadan.hero.day': 'Ramadán {day} de {total}',
+  'ramadan.hero.iftarIn': 'Iftar en',
+  'ramadan.hero.suhoorIn': 'El Suhur termina en',
+  'ramadan.hero.iftarA11y': 'Iftar en {countdown}, a las {time}',
+  'ramadan.hero.suhoorA11y': 'El Suhur termina en {countdown}, a las {time}',
+  'ramadan.hero.at': 'a las {time}',
+
+  // Marking fasts
+  'ramadan.status.fasted': 'Ayunado',
+  'ramadan.status.missed': 'Perdido',
+  'ramadan.status.excused': 'Dispensado',
+  'ramadan.grid.day': 'Día {day}',
+  'ramadan.grid.dayStatus': 'Día {day}, {status}',
+  'ramadan.grid.dayOdd': 'Día {day}, una noche impar de las diez últimas',
+  'ramadan.grid.dayStatusOdd': 'Día {day}, {status}, una noche impar de las diez últimas',
+  'ramadan.grid.hint': 'Cambia cómo está marcado este día',
+  'ramadan.today.a11y': 'Ramadán {year}, día {day}',
+
+  // Du'a cards, moon sighting, notes
+  'ramadan.dua.readFullA11y': 'Leer {reference} completo',
+  'ramadan.dua.readFull': 'Leer completo ›',
+  'ramadan.moon.ummAlQura': 'Umm al-Qura',
+  'ramadan.moon.later': 'Un día después',
+  'ramadan.moon.earlier': 'Un día antes',
+  'ramadan.moon.title': 'Donde vives, los meses empiezan',
+  'ramadan.moon.body': 'Sigue el avistamiento de la luna de tu mezquita. Esto mueve todas las fechas de la Hégira en la app.',
+  'ramadan.ask.label': 'Consulta a un sabio',
+
+  // The timetable
+  'ramadan.timetable.title': 'Horario',
+  'ramadan.timetable.day': 'Día',
+  'ramadan.timetable.date': 'Fecha',
+  'ramadan.timetable.suhoor': 'Fin del Suhur',
+  'ramadan.timetable.iftar': 'Iftar',
+  'ramadan.timetable.row': 'Día {day}, {date}: el Suhur termina a las {suhoor}, Iftar a las {iftar}',
+  'ramadan.timetable.rowToday': 'Día {day}, {date}: el Suhur termina a las {suhoor}, Iftar a las {iftar}, hoy',
+  'ramadan.timetable.note': 'El Suhur termina con el Fajr y el Iftar es en el Maghrib, según tus ajustes de oración ({method}). Las fechas siguen tu ajuste de avistamiento de la luna en la página de Ramadán.',
+
+  // The last ten nights
+  'ramadan.nights.byNight': 'Noche a noche',
+  'ramadan.nights.a11y': 'Noche {n}, {done} de {total} hechos',
+  'ramadan.nights.a11yOdd': 'Noche {n}, una noche impar, {done} de {total} hechos',
+  'ramadan.nights.a11yTonight': 'Noche {n}, esta noche, {done} de {total} hechos',
+  'ramadan.nights.a11yOddTonight': 'Noche {n}, una noche impar, esta noche, {done} de {total} hechos',
+  'ramadan.nights.night': 'Noche {n}',
+  'ramadan.nights.oddNight': 'Noche impar {n}',
+  'ramadan.nights.nightTonight': 'Noche {n} · esta noche',
+  'ramadan.nights.oddNightTonight': 'Noche impar {n} · esta noche',
+  'ramadan.nights.evening': '{date}, después del Maghrib',
+  'ramadan.nights.progress': '{done} de {total}',
+  'ramadan.nights.dua': 'La súplica de la noche',
+  'ramadan.nights.itikaf': 'I‘tikaf',
+  'ramadan.nights.itikafAsk': 'Las condiciones del i‘tikaf (dónde, cuánto tiempo y qué lo anula) difieren entre las escuelas. Consulta a un sabio de tu zona antes de empezar.',
+  'ramadan.deed.qiyam': 'Recé de noche',
+  'ramadan.deed.quran': 'Leí el Corán',
+  'ramadan.deed.dua': 'Hice la súplica de la noche',
+  'ramadan.deed.sadaqah': 'Di sadaqa',
+
+  // The Sunnah of fasting
+  'ramadan.guide.title': 'La Sunna del ayuno',
+  'ramadan.guide.subtitle': 'Súplicas, aleyas y un hadiz para cada día',
+  'ramadan.guide.breaking': 'Romper el ayuno',
+  'ramadan.guide.verses': 'Las aleyas del ayuno',
+  'ramadan.guide.eachDay': 'Un hadiz para cada día',
+  'ramadan.guide.day': 'Día {n}',
+  'ramadan.guide.ask': 'Quién puede dejar el ayuno (el viajero, el enfermo, la embarazada o la que amamanta), qué lo rompe y cómo recuperarlo o pagar la fidya difieren en los detalles entre las escuelas. Consulta a un sabio sobre tu situación.',
+
+  // Zakat al-Fitr and Eid
+  'ramadan.eid.subtitle': 'Antes de la oración del Eid',
+  'ramadan.eid.household': 'Zakat al-Fitr de tu familia',
+  'ramadan.eid.fewer': 'Una persona menos',
+  'ramadan.eid.more': 'Una persona más',
+  'ramadan.eid.people.one': 'persona',
+  'ramadan.eid.people.other': 'personas',
+  'ramadan.eid.amount': '{n} × un sa‘ de un alimento básico',
+  'ramadan.eid.measure': 'Un sa‘ es una medida de volumen (cuatro puñados con ambas manos), unos 2,5 kg de arroz o trigo: uno por cada persona de la familia, pequeños y mayores, entregado antes de la oración del Eid.',
+  'ramadan.eid.ask': 'El peso exacto en el alimento básico de tu zona, si se puede dar dinero en su lugar y su cantidad difieren entre las escuelas. Tu mezquita anuncia la cifra cada año.',
+  'ramadan.eid.day': 'El día del Eid',
+  'ramadan.eid.dates': 'Come unos dátiles antes de salir, en número impar.',
+  'ramadan.eid.prayer': 'Reza la oración del Eid con los musulmanes y di Allahu akbar: la aleya del ayuno termina con proclamar la grandeza de Allah por Su guía (2:185).',
+  'ramadan.eid.greet': 'Felicita a los demás, visita a tu familia y acuérdate de los necesitados.',
+  'ramadan.eid.after': 'Después del Eid',
+
+  // Fasts to make up
+  'ramadan.fasts.stillOwed': '{n} pendientes',
+  'ramadan.fasts.nothingOwed': 'Nada pendiente',
+  'ramadan.fasts.counts': '{missed} perdidos o dispensados · {madeUp} recuperados',
+  'ramadan.fasts.fewer': 'Uno menos recuperado de {year}',
+  'ramadan.fasts.madeOne': 'Recuperé un ayuno de {year}',
+  'ramadan.fasts.owed': 'pendientes',
+  'ramadan.fasts.empty': 'Los días que marques como perdidos o dispensados en Ramadán se cuentan aquí, para que puedas recuperarlos antes del siguiente.',
+  'ramadan.fasts.ask': 'Si un día se debe recuperar o pagar una fidya en su lugar (por enfermedad prolongada o vejez), y qué hacer si pasa un Ramadán antes de recuperar los ayunos, son preguntas para un sabio.',
+} satisfies Record<keyof typeof en, string>;

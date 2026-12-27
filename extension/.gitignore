@@ -1,0 +1,7 @@
+node_modules
+dist
+*.zip
+.preview
+src/data/pages
+src/data/headers
+src/data/daily

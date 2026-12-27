@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Rattil Quran",
+    "NSLocationWhenInUseUsageDescription": "Rattil Quran, namaz vakitlerini ve kıble yönünü hesaplamak için konumunuzu kullanır."
+  },
+  "android": {
+    "app_name": "Rattil Quran"
+  }
+}

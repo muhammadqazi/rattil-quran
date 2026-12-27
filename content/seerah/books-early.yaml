@@ -1,0 +1,21 @@
+# Books for the reports in the early-life episodes (birth, aminah, shepherd, khadijah, kabah).
+# Same shape as books.yaml: each report's Arabic excerpt is checked by the build against the page's
+# text on Arabic Wikisource. These are reports with weak or missing chains, shown in a labelled box.
+early-bidaya-2-abraha:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 2"
+  wikisource: "البداية والنهاية/الجزء الثاني/سبب قصد أبرهة بالفيل مكة ليخرب الكعبة"
+early-bidaya-2-halimah:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 2"
+  wikisource: "البداية والنهاية/الجزء الثاني/رضاعه عليه الصلاة والسلام من حليمة"
+early-bidaya-2-aminah:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 2"
+  wikisource: "البداية والنهاية/الجزء الثاني/فصل ذكر رجوعه عليه الصلاة والسلام إلى أمه آمنة بعد رضاعة حليمة"
+early-bidaya-2-bahira:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 2"
+  wikisource: "البداية والنهاية/الجزء الثاني/فصل في خروجه عليه الصلاة والسلام مع عمه أبي طالب إلى الشام"
+early-bidaya-2-khadijah:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 2"
+  wikisource: "البداية والنهاية/الجزء الثاني/تزويجه عليه الصلاة والسلام خديجة بنت خويلد"
+early-bidaya-2-kabah:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 2"
+  wikisource: "البداية والنهاية/الجزء الثاني/فصل في تجديد قريش بناء الكعبة قبل المبعث بخمس سنين"

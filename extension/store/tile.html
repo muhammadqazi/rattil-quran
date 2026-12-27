@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- The Web Store's promo tiles: ?kind=small (440×280) or ?kind=marquee (1400×560, with the real popup and
+     reader beside the name; ?popup=<query for popup.html>). The mark is the extension's own logo (logo.json). -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="theme.css" />
+    <style>
+      html, body { margin: 0; overflow: hidden; }
+      body { background: #000; color: #fff; font-family: 'Manrope', system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+      .mark svg { display: block; }
+      h1 { margin: 0; font-weight: 600; letter-spacing: -0.02em; }
+      p { margin: 0; color: #9a9a9a; font-weight: 500; }
+
+      body.small { width: 440px; height: 280px; display: grid; place-content: center; }
+      body.small .words { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
+      body.small h1 { font-size: 34px; }
+      body.small p { font-size: 15px; }
+
+      body.marquee { width: 1400px; height: 560px; position: relative; }
+      body.marquee .words { position: absolute; left: 90px; top: 0; bottom: 0; display: flex; flex-direction: column; justify-content: center; gap: 22px; }
+      body.marquee h1 { font-size: 56px; }
+      body.marquee p { font-size: 20px; line-height: 1.45; max-width: 17em; }
+      .frame { position: absolute; border-radius: 16px; overflow: hidden; background: #000; box-shadow: 0 0 0 1px #2a2a2a, 0 30px 80px rgba(0, 0, 0, 0.6); }
+      iframe { border: 0; display: block; }
+    </style>
+  </head>
+  <body>
+    <div class="words">
+      <div class="mark" id="mark"></div>
+      <h1>Rattil Quran</h1>
+      <p id="line"></p>
+    </div>
+    <script>
+      const q = new URLSearchParams(location.search);
+      const kind = q.get('kind') || 'small';
+      document.body.className = kind;
+      document.getElementById('line').textContent =
+        kind === 'small' ? 'Quran, recitation and prayer times' : 'The Quran to read and listen to, prayer times, and a verse and a hadith each day.';
+      // The logo as icons.ts draws it, in the text colour.
+      fetch('logo.json').then((r) => r.json()).then((logo) => {
+        const height = kind === 'small' ? 64 : 84;
+        const width = Math.round((height * logo.width) / logo.height);
+        document.getElementById('mark').innerHTML = `<svg width="${width}" height="${height}" viewBox="0 0 ${logo.width} ${logo.height}" fill="currentColor" stroke="currentColor" stroke-width="9" stroke-linejoin="round" aria-hidden="true">${logo.paths.map((d) => `<path d="${d}"/>`).join('')}</svg>`;
+      });
+
+      if (kind === 'marquee') {
+        const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+        // [scene, left, top, zoom, taps]: the home screen, and the reader with tafsir beside it.
+        const frames = [
+          ['home', 514, 76, 0.68, []],
+          ['tafsir', 800, 76, 0.68, ['.pill-cta', '.rv-actions .icon-btn:nth-child(2)']],
+        ];
+        for (const [scene, left, top, zoom, taps] of frames) {
+          const wrap = document.createElement('div');
+          wrap.className = 'frame';
+          Object.assign(wrap.style, { left: `${left}px`, top: `${top}px` });
+          const f = document.createElement('iframe');
+          f.width = Math.round((scene === 'tafsir' ? 800 : 380) * zoom);
+          f.height = Math.round(600 * zoom);
+          f.src = 'popup.html?' + (q.get('popup') || '');
+          f.addEventListener('load', async () => {
+            f.contentDocument.documentElement.style.zoom = String(zoom);
+            await sleep(700);
+            for (const sel of taps) {
+              f.contentDocument.querySelector(sel)?.click();
+              await sleep(600);
+            }
+          });
+          wrap.append(f);
+          document.body.append(wrap);
+        }
+      }
+    </script>
+  </body>
+</html>

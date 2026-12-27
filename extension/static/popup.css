@@ -1,0 +1,871 @@
+/* The popup, as the app's black-and-white design: Manrope, hairlines, one filled pill or circle per screen,
+   outlined chips and circles for the rest. 380 by 600, the size of the boards it was drawn on. */
+html,
+body {
+  margin: 0;
+  width: 380px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 14px/1.4 var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
+html[lang='ar'] body,
+html[lang='ur'] body {
+  font-family: 'Cairo', var(--sans);
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+p {
+  margin: 0;
+}
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* Full size from the first frame: Chrome sizes the popup to its content, so an empty #app opened it
+   small and it grew once the settings were read. */
+#app {
+  min-height: 600px;
+}
+.screen {
+  box-sizing: border-box;
+  height: 600px;
+  padding: 10px 20px 16px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ---- Icons and our own controls ---------------------------------------------------------------- */
+.icon {
+  display: inline-flex;
+  flex: none;
+}
+.icon svg {
+  display: block;
+}
+html[dir='rtl'] .icon.dir svg {
+  transform: scaleX(-1);
+}
+.logo {
+  display: flex;
+  color: var(--ink);
+}
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 20px;
+  background: none;
+  color: var(--ink);
+  transition: background-color 0.15s ease-out;
+}
+.icon-btn:hover {
+  background: var(--hover);
+}
+.circle {
+  width: var(--size, 40px);
+  height: var(--size, 40px);
+  flex: none;
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: none;
+  color: var(--ink);
+  transition: border-color 0.15s ease-out, transform 0.1s ease-out;
+}
+.circle:hover {
+  border-color: var(--ink-2);
+}
+.circle:active,
+.pill-cta:active,
+.chip:active {
+  transform: scale(0.96);
+}
+.circle.primary {
+  background: var(--fill);
+  border-color: var(--fill);
+  color: var(--on-fill);
+}
+.chip {
+  height: 36px;
+  padding: 0 14px;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: none;
+  color: var(--ink);
+  font-size: 13px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: border-color 0.15s ease-out;
+}
+.chip:hover {
+  border-color: var(--ink-2);
+}
+.chip.is-on {
+  background: var(--fill);
+  border-color: var(--fill);
+  color: var(--on-fill);
+}
+.chips {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  margin-inline-end: -20px;
+  padding-inline-end: 20px;
+  flex: none;
+}
+.chips.wrap {
+  flex-wrap: wrap;
+  margin-inline-end: 0;
+  padding-inline-end: 0;
+  gap: 8px;
+}
+.pill-cta {
+  align-self: center;
+  height: 40px;
+  padding-block: 0;
+  padding-inline: 14px 18px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+  border: 0;
+  border-radius: 20px;
+  background: var(--fill);
+  color: var(--on-fill);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: -0.15px;
+}
+.pill-cta:disabled {
+  opacity: 0.6;
+}
+.segmented {
+  margin-top: 10px;
+  display: flex;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  flex: none;
+}
+.segmented button {
+  flex: 1;
+  height: 28px;
+  border: 0;
+  border-radius: 14px;
+  background: none;
+  color: var(--ink-2);
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.segmented button[aria-selected='true'] {
+  background: var(--fill);
+  color: var(--on-fill);
+}
+.switch {
+  width: 44px;
+  height: 26px;
+  flex: none;
+  box-sizing: border-box;
+  padding: 3px;
+  display: flex;
+  justify-content: flex-start;
+  border: 0;
+  border-radius: 13px;
+  background: var(--strong);
+  transition: background-color 0.15s ease-out;
+}
+.switch .knob {
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  background: var(--bg);
+}
+.switch[aria-checked='true'] {
+  justify-content: flex-end;
+  background: var(--fill);
+}
+.switch[aria-checked='true'] .knob {
+  background: var(--on-fill);
+}
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+}
+.toggle-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.toggle-title {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.toggle-sub {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-2);
+}
+.choices {
+  display: flex;
+  flex-direction: column;
+}
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: none;
+  color: var(--ink);
+  text-align: start;
+}
+.choice-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.choice-label {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+}
+.choice-sub {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-2);
+}
+.choice.is-on .choice-label {
+  font-weight: 600;
+}
+.choice .icon {
+  width: 18px;
+}
+
+.search {
+  margin-top: 8px;
+  height: 40px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  color: var(--ink-2);
+  flex: none;
+  transition: border-color 0.15s ease-out;
+}
+.search:focus-within {
+  border-color: var(--ink-2);
+}
+.search-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: none;
+  color: var(--ink);
+  font-size: 14px;
+}
+.search-input::placeholder {
+  color: var(--ink-2);
+}
+.search-input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+/* ---- Header ------------------------------------------------------------------------------------- */
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+  margin: 0 -10px;
+  flex: none;
+}
+.bar-title {
+  margin: 0;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: -0.15px;
+}
+.spacer {
+  width: 40px;
+  height: 40px;
+}
+.bar-logo {
+  display: flex;
+  padding-inline-start: 10px;
+}
+.bar-logo.end {
+  padding-inline: 0 10px;
+}
+.bar-actions {
+  display: flex;
+}
+
+.caption {
+  margin: 10px 0 8px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-2);
+}
+.muted {
+  color: var(--ink-2);
+}
+.note {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 17px;
+  color: var(--ink-2);
+}
+.hint {
+  padding: 16px 0;
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--ink-2);
+}
+.grow {
+  flex: 1;
+}
+.scroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+.clamp2,
+.clamp4 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.clamp2 {
+  -webkit-line-clamp: 2;
+}
+.clamp4 {
+  -webkit-line-clamp: 4;
+}
+
+/* ---- Home --------------------------------------------------------------------------------------- */
+.pill {
+  margin-top: 6px;
+  align-self: flex-start;
+  height: 32px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 0 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: none;
+  color: var(--ink);
+  font-size: 12px;
+  white-space: nowrap;
+}
+.pill:hover {
+  border-color: var(--ink-2);
+}
+.ayah {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.ayah-text {
+  flex: 1;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.ayah-ar {
+  font: 22px/46px 'Amiri Quran', serif;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  overflow: hidden;
+}
+.ayah-meaning {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 500;
+  letter-spacing: -0.15px;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  overflow: hidden;
+}
+.ayah-ref {
+  margin-top: 10px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-2);
+}
+.rail {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: none;
+}
+.browse {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  flex: none;
+}
+.links {
+  display: flex;
+  gap: 22px;
+}
+.links button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+.links button:hover {
+  color: var(--ink-2);
+}
+
+/* ---- Menu --------------------------------------------------------------------------------------- */
+.menu {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+}
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 9px 0;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: none;
+  color: var(--ink-2);
+  text-align: start;
+  text-decoration: none;
+}
+.menu-item:hover,
+.menu-item.is-on {
+  color: var(--ink);
+}
+.menu-label {
+  font-size: 22px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: -0.4px;
+}
+.menu-meta {
+  min-width: 0;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.toggles {
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---- Lists: surahs, juz, saved ayahs ------------------------------------------------------------ */
+.list {
+  margin-top: 4px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--rule);
+}
+.row-main {
+  flex: 1;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 36px 1fr auto;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  text-align: start;
+}
+.row-main:hover .name {
+  color: var(--ink-2);
+}
+.row .n {
+  width: 36px;
+  height: 36px;
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.row.is-current .n {
+  background: var(--fill);
+  border-color: var(--fill);
+  color: var(--on-fill);
+}
+.names {
+  display: grid;
+  min-width: 0;
+}
+.name {
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 500;
+  transition: color 0.15s ease-out;
+}
+.sub {
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.arn {
+  font-family: 'Amiri Quran', serif;
+  font-size: 22px;
+  line-height: 1.4;
+}
+.pg {
+  font-size: 12px;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---- Prayer times ------------------------------------------------------------------------------- */
+.caption.top {
+  margin: 8px 0 0;
+}
+.caption + .lead {
+  margin-top: 4px;
+}
+.lead {
+  margin: 4px 0 0;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: -0.8px;
+}
+.lead + .caption {
+  margin: 2px 0 0;
+  font-size: 13px;
+  line-height: 18px;
+}
+.times {
+  list-style: none;
+  margin: 10px 0 0;
+  padding: 0;
+  flex: none;
+}
+.times li {
+  display: flex;
+  align-items: center;
+  height: 38px;
+  border-bottom: 1px solid var(--rule);
+}
+.times .pname {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 600;
+  letter-spacing: -0.3px;
+}
+.times .par {
+  font-family: 'Amiri Quran', serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--ink-2);
+}
+.times time {
+  font-size: 14px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.times .icon {
+  width: 36px;
+  justify-content: flex-end;
+}
+.times .is-past {
+  color: var(--ink-2);
+}
+.times .is-next time {
+  font-weight: 600;
+}
+.badge {
+  height: 20px;
+  padding: 0 8px;
+  border-radius: 10px;
+  background: var(--fill);
+  color: var(--on-fill);
+  font-size: 10px;
+  line-height: 20px;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.times + .segmented {
+  margin-top: 14px;
+}
+.daily-slot {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.panel {
+  margin-top: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--ink);
+  text-align: center;
+  text-decoration: none;
+}
+.panel:hover {
+  border-color: var(--strong);
+}
+.panel-ar {
+  font: 18px/34px 'Amiri Quran', serif;
+}
+.panel-meaning {
+  font-size: 13px;
+  line-height: 19px;
+  color: var(--ink-soft);
+}
+.panel-ref {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  line-height: 14px;
+  color: var(--ink-2);
+}
+.picker {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 6px;
+}
+.picker .pill-cta {
+  align-self: flex-start;
+}
+.picker .caption {
+  margin: 10px 0 0;
+}
+.error:empty {
+  display: none;
+}
+.error {
+  font-size: 12px;
+  color: var(--ink);
+}
+
+/* ---- Hadith of the day ---- */
+.hadith {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.hadith .caption {
+  margin: 18px 0 0;
+}
+.hadith-ar {
+  margin-top: 10px;
+  font: 19px/38px 'Amiri Quran', serif;
+}
+.hadith-meaning {
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 21px;
+  color: var(--ink-soft);
+}
+.chip.big {
+  align-self: flex-start;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* ---- Listen ------------------------------------------------------------------------------------- */
+.reciter-row {
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--rule);
+  flex: none;
+}
+.reciter-row .caption {
+  margin: 0;
+}
+.reciter-row .toggle-title {
+  font-size: 15px;
+}
+.reciter-row .chip {
+  height: 32px;
+  padding: 0 12px;
+}
+.reciter-row + .choices {
+  margin-top: 4px;
+}
+.player {
+  margin-top: 10px;
+  height: 56px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding-block: 0;
+  padding-inline: 18px 8px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  flex: none;
+}
+.player-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  text-align: start;
+}
+.player-title {
+  font-size: 14px;
+  line-height: 18px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.player-line {
+  font-size: 12px;
+  line-height: 14px;
+  color: var(--ink-2);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.progress {
+  height: 2px;
+  border-radius: 1px;
+  background: var(--line);
+  display: flex;
+  overflow: hidden;
+}
+.progress span {
+  background: var(--ink);
+  transition: width 0.3s ease-out;
+}
+.player-count {
+  font-size: 12px;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+}
+.player .icon-btn {
+  width: 34px;
+  height: 34px;
+  color: var(--ink-2);
+}
+
+/* ---- Settings ----------------------------------------------------------------------------------- */
+.settings {
+  margin-top: 4px;
+}
+.settings .caption.section {
+  margin-top: 20px;
+}
+.settings .caption:first-child {
+  margin-top: 8px;
+}
+.current-place {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.settings .toggles {
+  margin-top: 14px;
+}
+.settings .note:last-child {
+  margin-bottom: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}

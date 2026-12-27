@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Rattil Quran",
+    "NSLocationWhenInUseUsageDescription": "Rattil Quran نماز کے اوقات اور قبلے کی سمت معلوم کرنے کے لیے آپ کا مقام استعمال کرتا ہے۔"
+  },
+  "android": {
+    "app_name": "Rattil Quran"
+  }
+}

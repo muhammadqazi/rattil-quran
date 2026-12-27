@@ -1,0 +1,36 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // The public API at api.ratilquran.com (nearby mosques, one mosque). See README.md.
+  "name": "rattil-api",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "api.ratilquran.com", "custom_domain": true }],
+  // Request logs would hold every URL, and so every point people search for; we promise not to keep
+  // those, so only our own console.error lines (never a URL or address) are kept.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
+  "d1_databases": [
+    // The mosques, read only (the loaders and the photo job write to it).
+    { "binding": "MOSQUES_DB", "database_name": "rattil-mosques", "database_id": "daefc17e-9c2a-4fad-91a1-55b35bbaf0b3" },
+    // Developer accounts and API keys (made by the developers site); we read keys and write last_used_on.
+    { "binding": "DEV_DB", "database_name": "rattil-developers", "database_id": "4a64feb4-efe3-4a72-9768-d93c18b7b610" }
+  ],
+  // One counter per developer account: requests each UTC day, per key, against the account's day
+  // limit shared by all its keys (src/counter.ts).
+  "durable_objects": { "bindings": [{ "name": "ACCOUNT_COUNTER", "class_name": "AccountCounter" }] },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["KeyCounter"] },
+    // KeyCounter (one per key, with a minute limit) is replaced; its instances only held test counts.
+    { "tag": "v2", "new_sqlite_classes": ["AccountCounter"], "deleted_classes": ["KeyCounter"] }
+  ],
+  // 60 requests a minute from one network address, whatever key is used, checked before anything
+  // else. The address is the key of the count only; it is never stored or logged.
+  "ratelimits": [{ "name": "IP_LIMIT", "namespace_id": "1101", "simple": { "limit": 60, "period": 60 } }],
+  // The abuse guard (src/guard.ts), every hour at :17 (UTC).
+  "triggers": { "crons": ["17 * * * *"] },
+  // The guard's alerts, from noreply@ratilquran.com to the secret ALERT_TO (wrangler secret put
+  // ALERT_TO). No ALERT_TO, no email; the guard still acts and records. "remote" only matters in local
+  // development; the tests turn remote bindings off (vitest.config.ts).
+  "send_email": [{ "name": "EMAIL", "remote": true }]
+}

@@ -1,0 +1,30 @@
+# Pages of al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3, on Arabic Wikisource, used by the late-Makkah
+# episodes (boycott, Ta'if, Night Journey, Aqabah, Hijrah). Same shape as books.yaml; every report
+# excerpt is checked against the page's raw text by the build.
+makkah-boycott:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/فصل ذكر مخالفة قبائل قريش بني هاشم وعبد المطلب في نصر رسول الله"
+makkah-naqd:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/فصل تعليق على القصص"
+makkah-taif:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/فصل في ذهابه صلى الله عليه وسلم إلى أهل الطائف يدعوهم إلى دين الله"
+makkah-isra:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/فصل الإسراء برسول الله صلى الله عليه وسلم من مكة إلى بيت المقدس"
+makkah-hijrah-sabab:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/فصل في سبب هجرة رسول الله صلى الله عليه وسلم بنفسه الكريمة"
+makkah-hijrah:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/باب هجرة رسول الله صلى الله عليه وسلم بنفسه الكريمة من مكة إلى المدينة ومعه أبو بكر الصديق رضي الله عنه"
+makkah-umm-mabad:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/قصة أم معبد الخزاعية"
+makkah-ansar:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/باب بدء إسلام الأنصار رضي الله عنهم"
+makkah-aqabah-2:
+  name: "al-Bidaya wa'l-Nihaya (Ibn Kathir), vol. 3"
+  wikisource: "البداية والنهاية/الجزء الثالث/قصة بيعة العقبة الثانية"

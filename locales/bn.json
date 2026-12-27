@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Rattil Quran",
+    "NSLocationWhenInUseUsageDescription": "নামাজের সময় ও কিবলার দিক নির্ণয় করতে Rattil Quran আপনার অবস্থান ব্যবহার করে।"
+  },
+  "android": {
+    "app_name": "Rattil Quran"
+  }
+}

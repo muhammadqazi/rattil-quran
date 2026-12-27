@@ -1,0 +1,187 @@
+import type en from '../en/ramadan';
+
+export default {
+  'ramadan.title': 'Ramadan',
+  'ramadan.year': 'Ramadan {year}',
+  'ramadan.yearPreview': 'Pratinjau Ramadan',
+  'ramadan.withPlace': '{ramadan} · {place}',
+  'ramadan.cancel': 'Batal',
+
+  // The page's subtitle
+  'ramadan.subtitle.during': '{year} H · hari ke-{day} dari {total}',
+  'ramadan.subtitle.before.one': '{year} H · dimulai {n} hari lagi, insyaallah',
+  'ramadan.subtitle.before.other': '{year} H · dimulai {n} hari lagi, insyaallah',
+  'ramadan.subtitle.eid': 'Selamat Idulfitri · {dua}',
+  'ramadan.subtitle.after': '{year} H',
+  'ramadan.subtitle.preview': 'Pratinjau · {subtitle}',
+
+  // Group labels
+  'ramadan.group.today': 'Hari ini',
+  'ramadan.group.month': 'Sebulan · {fasted} dari {total} hari berpuasa',
+  'ramadan.group.quran': 'Al-Qur’an',
+  'ramadan.group.tonight': 'Malam ini',
+  'ramadan.group.dayHadith': 'Hari ke-{day} · {title}',
+  'ramadan.group.more': 'Lainnya',
+  'ramadan.group.reminders': 'Pengingat',
+  'ramadan.group.prepare': 'Persiapan',
+  'ramadan.group.shawwal': 'Enam hari Syawal · {n} dari 6',
+
+  // During the month
+  'ramadan.location.title': 'Atur lokasi Anda',
+  'ramadan.location.subtitle': 'Untuk waktu sahur dan berbuka di tempat Anda',
+  'ramadan.taraweeh.title': 'Tarawih malam ini',
+  'ramadan.taraweeh.night': 'Malam ke-{n}',
+  'ramadan.taraweeh.nightOdd': 'Malam ke-{n} · malam ganjil sepuluh hari terakhir',
+  'ramadan.month.toMakeUp': '{n} perlu diganti',
+  'ramadan.month.hint': 'Ketuk sebuah hari untuk menandainya berpuasa, terlewat, atau berhalangan. Titik menandai malam-malam ganjil sepuluh hari terakhir.',
+  'ramadan.juz.title': 'Juz {juz} untuk hari ini',
+  'ramadan.juz.subtitle': 'Satu juz sehari, khatam Al-Qur’an di bulan Ramadan · halaman {page}',
+  'ramadan.seerah.night': 'Sirah dalam 30 malam · malam ke-{n}',
+  'ramadan.seerah.sunnahTitle': 'Sunnah Nabi ﷺ',
+  'ramadan.seerah.sunnahSubtitle': 'Sirah dalam 30 malam · malam terakhir: hidup seperti beliau',
+  'ramadan.lastTen.title': 'Sepuluh malam terakhir',
+  'ramadan.lastTen.tonightOdd': 'Malam ini malam ke-{n}, malam ganjil: carilah Lailatul Qadar',
+  'ramadan.lastTen.seek': 'Carilah Lailatul Qadar di malam-malam ganjil',
+
+  // Links to the other pages
+  'ramadan.link.timetable': 'Jadwal sahur dan berbuka',
+  'ramadan.link.timetableMonth': 'Setiap hari sebulan penuh di tempat Anda',
+  'ramadan.link.timetableComing': 'Bulan mendatang, di tempat Anda',
+  'ramadan.link.guide': 'Doa dan sunnah puasa',
+  'ramadan.link.guideSubtitle': 'Berbuka puasa, ayat-ayat tentang puasa, satu hadis setiap hari',
+  'ramadan.link.eid': 'Zakat fitrah dan Idulfitri',
+  'ramadan.link.eidDuring': 'Siapa yang membayar, berapa, dan kapan; sunnah hari raya',
+  'ramadan.link.eidBefore': 'Siapa yang membayar, berapa, dan kapan',
+  'ramadan.link.eidAfter': 'Sunnah di hari raya',
+  'ramadan.link.fasts': 'Utang puasa',
+  'ramadan.link.owed': '{n} belum diganti',
+  'ramadan.link.noneRecorded': 'Belum ada catatan',
+  'ramadan.link.owedBefore': '{n} utang puasa dari tahun sebelumnya',
+  'ramadan.link.makeUpBefore': 'Gantilah utang puasa sebelum Ramadan, sebagaimana Aisyah melakukannya di bulan Syakban',
+
+  // The Ramadan khatmah
+  'ramadan.khatmah.confirmTitle': 'Mulai khatam Ramadan?',
+  'ramadan.khatmah.confirmBody': 'Ini akan menggantikan rencana bacaan Anda saat ini.',
+  'ramadan.khatmah.start': 'Mulai',
+  'ramadan.khatmah.pages': 'Khatam: halaman {from}–{to}',
+  'ramadan.khatmah.progress': '{done} dari {days} bagian terbaca · selesai pada tanggal 29',
+  'ramadan.khatmah.finishTitle': 'Khatamkan Al-Qur’an Ramadan ini',
+  'ramadan.khatmah.finishSubtitle': 'Rencana dari tanggal 1 hingga 29: sekitar 21 halaman sehari, dengan pengingat jika Anda mau',
+
+  // Reminders
+  'ramadan.reminders.suhoor': 'Sebelum sahur berakhir',
+  'ramadan.reminders.suhoorOn': '{n} menit sebelum Subuh · ketuk waktunya untuk mengubah',
+  'ramadan.reminders.suhoorOff': 'Pengingat sebelum Subuh, selama Ramadan',
+  'ramadan.reminders.minutes': '{n} mnt',
+  'ramadan.reminders.iftar': 'Saat berbuka',
+  'ramadan.reminders.iftarSubtitle': 'Saat matahari terbenam, selama Ramadan',
+
+  // Before the month
+  'ramadan.before.toGo.one': 'hari lagi',
+  'ramadan.before.toGo.other': 'hari lagi',
+  'ramadan.before.firstFast': 'Puasa pertama diperkirakan jatuh pada {date}.',
+  'ramadan.before.firstFastEve': 'Puasa pertama diperkirakan jatuh pada {date}, dan tarawih pertama pada malam sebelumnya ({weekday}).',
+
+  // Eid and after
+  'ramadan.after.eid': 'Selamat Idulfitri',
+  'ramadan.after.title': 'Setelah Ramadan',
+  'ramadan.after.recorded.one': 'Anda mencatat {n} hari puasa Ramadan ini. Semoga Allah menerimanya.',
+  'ramadan.after.recorded.other': 'Anda mencatat {n} hari puasa Ramadan ini. Semoga Allah menerimanya.',
+  'ramadan.after.accept': 'Semoga Allah menerima puasa dan salat Anda.',
+  'ramadan.after.fastedToday': 'Berpuasa hari ini',
+  'ramadan.after.fastingToday': 'Saya berpuasa hari ini',
+
+  // The fast as it runs
+  'ramadan.hero.day': 'Ramadan hari ke-{day} dari {total}',
+  'ramadan.hero.iftarIn': 'Berbuka dalam',
+  'ramadan.hero.suhoorIn': 'Sahur berakhir dalam',
+  'ramadan.hero.iftarA11y': 'Berbuka dalam {countdown}, pukul {time}',
+  'ramadan.hero.suhoorA11y': 'Sahur berakhir dalam {countdown}, pukul {time}',
+  'ramadan.hero.at': 'pukul {time}',
+
+  // Marking fasts
+  'ramadan.status.fasted': 'Berpuasa',
+  'ramadan.status.missed': 'Terlewat',
+  'ramadan.status.excused': 'Berhalangan',
+  'ramadan.grid.day': 'Hari ke-{day}',
+  'ramadan.grid.dayStatus': 'Hari ke-{day}, {status}',
+  'ramadan.grid.dayOdd': 'Hari ke-{day}, malam ganjil sepuluh hari terakhir',
+  'ramadan.grid.dayStatusOdd': 'Hari ke-{day}, {status}, malam ganjil sepuluh hari terakhir',
+  'ramadan.grid.hint': 'Mengubah tanda hari ini',
+  'ramadan.today.a11y': 'Ramadan {year}, hari ke-{day}',
+
+  // Du'a cards, moon sighting, notes
+  'ramadan.dua.readFullA11y': 'Baca {reference} selengkapnya',
+  'ramadan.dua.readFull': 'Baca selengkapnya ›',
+  'ramadan.moon.ummAlQura': 'Umm al-Qura',
+  'ramadan.moon.later': 'Mundur sehari',
+  'ramadan.moon.earlier': 'Maju sehari',
+  'ramadan.moon.title': 'Awal bulan di tempat Anda',
+  'ramadan.moon.body': 'Ikuti rukyatul hilal masjid setempat. Ini menggeser semua tanggal Hijriah di aplikasi.',
+  'ramadan.ask.label': 'Tanyakan kepada ulama',
+
+  // The timetable
+  'ramadan.timetable.title': 'Jadwal',
+  'ramadan.timetable.day': 'Hari',
+  'ramadan.timetable.date': 'Tanggal',
+  'ramadan.timetable.suhoor': 'Imsak',
+  'ramadan.timetable.iftar': 'Berbuka',
+  'ramadan.timetable.row': 'Hari ke-{day}, {date}: sahur berakhir {suhoor}, berbuka {iftar}',
+  'ramadan.timetable.rowToday': 'Hari ke-{day}, {date}: sahur berakhir {suhoor}, berbuka {iftar}, hari ini',
+  'ramadan.timetable.note': 'Sahur berakhir saat Subuh dan berbuka saat Magrib, sesuai pengaturan salat Anda ({method}). Tanggal mengikuti pengaturan rukyatul hilal di halaman Ramadan.',
+
+  // The last ten nights
+  'ramadan.nights.byNight': 'Malam demi malam',
+  'ramadan.nights.a11y': 'Malam ke-{n}, {done} dari {total} selesai',
+  'ramadan.nights.a11yOdd': 'Malam ke-{n}, malam ganjil, {done} dari {total} selesai',
+  'ramadan.nights.a11yTonight': 'Malam ke-{n}, malam ini, {done} dari {total} selesai',
+  'ramadan.nights.a11yOddTonight': 'Malam ke-{n}, malam ganjil, malam ini, {done} dari {total} selesai',
+  'ramadan.nights.night': 'Malam ke-{n}',
+  'ramadan.nights.oddNight': 'Malam ganjil ke-{n}',
+  'ramadan.nights.nightTonight': 'Malam ke-{n} · malam ini',
+  'ramadan.nights.oddNightTonight': 'Malam ganjil ke-{n} · malam ini',
+  'ramadan.nights.evening': '{date}, setelah Magrib',
+  'ramadan.nights.progress': '{done} dari {total}',
+  'ramadan.nights.dua': 'Doa malam ini',
+  'ramadan.nights.itikaf': 'Iktikaf',
+  'ramadan.nights.itikafAsk': 'Syarat iktikaf (di mana, berapa lama, dan apa yang membatalkannya) berbeda antarmazhab. Tanyakan kepada ulama setempat sebelum Anda memulainya.',
+  'ramadan.deed.qiyam': 'Salat malam',
+  'ramadan.deed.quran': 'Membaca Al-Qur’an',
+  'ramadan.deed.dua': 'Membaca doa malam ini',
+  'ramadan.deed.sadaqah': 'Bersedekah',
+
+  // The Sunnah of fasting
+  'ramadan.guide.title': 'Sunnah puasa',
+  'ramadan.guide.subtitle': 'Doa, ayat, dan satu hadis setiap hari',
+  'ramadan.guide.breaking': 'Berbuka puasa',
+  'ramadan.guide.verses': 'Ayat-ayat tentang puasa',
+  'ramadan.guide.eachDay': 'Satu hadis setiap hari',
+  'ramadan.guide.day': 'Hari ke-{n}',
+  'ramadan.guide.ask': 'Siapa yang boleh tidak berpuasa (musafir, orang sakit, ibu hamil atau menyusui), apa yang membatalkan puasa, serta cara menggantinya atau membayar fidyah berbeda rinciannya antarmazhab. Tanyakan kepada ulama tentang keadaan Anda.',
+
+  // Zakat al-Fitr and Eid
+  'ramadan.eid.subtitle': 'Sebelum salat Id',
+  'ramadan.eid.household': 'Zakat fitrah untuk keluarga Anda',
+  'ramadan.eid.fewer': 'Kurangi satu orang',
+  'ramadan.eid.more': 'Tambah satu orang',
+  'ramadan.eid.people.one': 'orang',
+  'ramadan.eid.people.other': 'orang',
+  'ramadan.eid.amount': '{n} × satu sha’ makanan pokok',
+  'ramadan.eid.measure': 'Sha’ adalah ukuran takaran (empat cakupan dua telapak tangan), kira-kira 2,5 kg beras atau gandum: satu untuk setiap anggota keluarga, tua maupun muda, diberikan sebelum salat Id.',
+  'ramadan.eid.ask': 'Berat pastinya dalam makanan pokok setempat, boleh tidaknya dibayar dengan uang, serta jumlahnya berbeda antarmazhab. Masjid setempat mengumumkan besarannya setiap tahun.',
+  'ramadan.eid.day': 'Hari raya Idulfitri',
+  'ramadan.eid.dates': 'Makanlah beberapa butir kurma, dalam jumlah ganjil, sebelum berangkat.',
+  'ramadan.eid.prayer': 'Salat Id bersama kaum muslimin, dan bertakbirlah: ayat tentang puasa ditutup dengan perintah mengagungkan Allah atas petunjuk-Nya (2:185).',
+  'ramadan.eid.greet': 'Saling mengucapkan selamat, kunjungi keluarga, dan ingatlah mereka yang membutuhkan.',
+  'ramadan.eid.after': 'Setelah Idulfitri',
+
+  // Fasts to make up
+  'ramadan.fasts.stillOwed': '{n} belum diganti',
+  'ramadan.fasts.nothingOwed': 'Tidak ada utang puasa',
+  'ramadan.fasts.counts': '{missed} terlewat atau berhalangan · {madeUp} sudah diganti',
+  'ramadan.fasts.fewer': 'Kurangi satu puasa ganti dari {year}',
+  'ramadan.fasts.madeOne': 'Saya sudah mengganti satu puasa dari {year}',
+  'ramadan.fasts.owed': 'utang',
+  'ramadan.fasts.empty': 'Hari yang Anda tandai terlewat atau berhalangan saat Ramadan dihitung di sini, agar bisa Anda ganti sebelum Ramadan berikutnya.',
+  'ramadan.fasts.ask': 'Apakah suatu hari harus diganti dengan puasa atau cukup membayar fidyah (karena sakit berkepanjangan atau usia lanjut), dan apa yang harus dilakukan jika Ramadan berikutnya tiba sebelum puasa diganti, adalah pertanyaan untuk ulama.',
+} satisfies Record<keyof typeof en, string>;

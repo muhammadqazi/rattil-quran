@@ -1,0 +1,187 @@
+import type en from '../en/ramadan';
+
+export default {
+  'ramadan.title': 'রমজান',
+  'ramadan.year': 'রমজান {year}',
+  'ramadan.yearPreview': 'রমজানের প্রিভিউ',
+  'ramadan.withPlace': '{ramadan} · {place}',
+  'ramadan.cancel': 'বাতিল',
+
+  // The page's subtitle
+  'ramadan.subtitle.during': '{year} হি. · {total} দিনের মধ্যে {day} নম্বর দিন',
+  'ramadan.subtitle.before.one': '{year} হি. · ইনশাআল্লাহ {n} দিন পরে শুরু',
+  'ramadan.subtitle.before.other': '{year} হি. · ইনশাআল্লাহ {n} দিন পরে শুরু',
+  'ramadan.subtitle.eid': 'ঈদ মোবারক · {dua}',
+  'ramadan.subtitle.after': '{year} হি.',
+  'ramadan.subtitle.preview': 'প্রিভিউ · {subtitle}',
+
+  // Group labels
+  'ramadan.group.today': 'আজ',
+  'ramadan.group.month': 'পুরো মাস · {total}টির মধ্যে {fasted}টি রোজা রাখা হয়েছে',
+  'ramadan.group.quran': 'কুরআন',
+  'ramadan.group.tonight': 'আজ রাত',
+  'ramadan.group.dayHadith': 'দিন {day} · {title}',
+  'ramadan.group.more': 'আরও',
+  'ramadan.group.reminders': 'রিমাইন্ডার',
+  'ramadan.group.prepare': 'প্রস্তুতি',
+  'ramadan.group.shawwal': 'শাওয়ালের ছয় রোজা · ৬টির মধ্যে {n}টি',
+
+  // During the month
+  'ramadan.location.title': 'আপনার অবস্থান নির্ধারণ করুন',
+  'ramadan.location.subtitle': 'আপনার এলাকার সাহরি ও ইফতারের সময়ের জন্য',
+  'ramadan.taraweeh.title': 'আজ রাতের তারাবি',
+  'ramadan.taraweeh.night': 'রাত {n}',
+  'ramadan.taraweeh.nightOdd': 'রাত {n} · শেষ দশকের একটি বেজোড় রাত',
+  'ramadan.month.toMakeUp': '{n}টি কাজা বাকি',
+  'ramadan.month.hint': 'কোনো দিনে ট্যাপ করে রোজা রাখা, ছুটে যাওয়া বা শরয়ি ওজর হিসেবে চিহ্নিত করুন। বিন্দু দিয়ে শেষ দশকের বেজোড় রাতগুলো চিহ্নিত।',
+  'ramadan.juz.title': 'আজকের জন্য পারা {juz}',
+  'ramadan.juz.subtitle': 'দিনে এক পারা পড়লে রমজানে কুরআন খতম হয় · পৃষ্ঠা {page}',
+  'ramadan.seerah.night': '৩০ রাতে সীরাত · রাত {n}',
+  'ramadan.seerah.sunnahTitle': 'তাঁর ﷺ পথ',
+  'ramadan.seerah.sunnahSubtitle': '৩০ রাতে সীরাত · শেষ রাত: তাঁর মতো করে জীবনযাপন',
+  'ramadan.lastTen.title': 'শেষ দশ রাত',
+  'ramadan.lastTen.tonightOdd': 'আজ রাত {n} নম্বর রাত, একটি বেজোড় রাত: লাইলাতুল কদর তালাশ করুন',
+  'ramadan.lastTen.seek': 'বেজোড় রাতগুলোতে লাইলাতুল কদর তালাশ করুন',
+
+  // Links to the other pages
+  'ramadan.link.timetable': 'সাহরি ও ইফতারের সময়সূচি',
+  'ramadan.link.timetableMonth': 'আপনার এলাকায় মাসের প্রতিটি দিন',
+  'ramadan.link.timetableComing': 'আগামী মাস, আপনার এলাকায়',
+  'ramadan.link.guide': 'রোজার দোয়া ও সুন্নাহ',
+  'ramadan.link.guideSubtitle': 'ইফতার, রোজার আয়াত, প্রতিদিনের জন্য একটি হাদিস',
+  'ramadan.link.eid': 'সদকাতুল ফিতর ও ঈদ',
+  'ramadan.link.eidDuring': 'কে দেবেন, কত দেবেন, কখন দেবেন; ঈদের সুন্নাহ',
+  'ramadan.link.eidBefore': 'কে দেবেন, কত দেবেন, কখন দেবেন',
+  'ramadan.link.eidAfter': 'ঈদের দিনের সুন্নাহ',
+  'ramadan.link.fasts': 'কাজা রোজা',
+  'ramadan.link.owed': '{n}টি বাকি',
+  'ramadan.link.noneRecorded': 'কিছু লেখা নেই',
+  'ramadan.link.owedBefore': 'আগের {n}টি এখনো বাকি',
+  'ramadan.link.makeUpBefore': 'রমজানের আগেই বাকি রোজাগুলো কাজা করে নিন, যেমন আয়েশা (রা.) শাবান মাসে করতেন',
+
+  // The Ramadan khatmah
+  'ramadan.khatmah.confirmTitle': 'রমজানের খতম শুরু করবেন?',
+  'ramadan.khatmah.confirmBody': 'এটি আপনার বর্তমান পড়ার পরিকল্পনার জায়গা নেবে।',
+  'ramadan.khatmah.start': 'শুরু করুন',
+  'ramadan.khatmah.pages': 'খতম: পৃষ্ঠা {from}–{to}',
+  'ramadan.khatmah.progress': '{days}টি অংশের মধ্যে {done}টি পড়া হয়েছে · শেষ হবে ২৯ তারিখে',
+  'ramadan.khatmah.finishTitle': 'এই রমজানে কুরআন খতম করুন',
+  'ramadan.khatmah.finishSubtitle': '১ থেকে ২৯ তারিখ পর্যন্ত একটি পরিকল্পনা: দিনে প্রায় ২১ পৃষ্ঠা, চাইলে রিমাইন্ডারসহ',
+
+  // Reminders
+  'ramadan.reminders.suhoor': 'সাহরির সময় শেষ হওয়ার আগে',
+  'ramadan.reminders.suhoorOn': 'ফজরের {n} মিনিট আগে · বদলাতে সময়ে ট্যাপ করুন',
+  'ramadan.reminders.suhoorOff': 'পুরো রমজান জুড়ে ফজরের আগে একটি রিমাইন্ডার',
+  'ramadan.reminders.minutes': '{n} মিনিট',
+  'ramadan.reminders.iftar': 'ইফতারের সময়',
+  'ramadan.reminders.iftarSubtitle': 'সূর্যাস্তের সময়, পুরো রমজান জুড়ে',
+
+  // Before the month
+  'ramadan.before.toGo.one': 'দিন বাকি',
+  'ramadan.before.toGo.other': 'দিন বাকি',
+  'ramadan.before.firstFast': 'প্রথম রোজা হতে পারে {date} তারিখে।',
+  'ramadan.before.firstFastEve': 'প্রথম রোজা হতে পারে {date} তারিখে, আর প্রথম তারাবি তার আগের রাতে ({weekday})।',
+
+  // Eid and after
+  'ramadan.after.eid': 'ঈদ মোবারক',
+  'ramadan.after.title': 'রমজানের পরে',
+  'ramadan.after.recorded.one': 'এই রমজানে আপনি {n}টি রোজা লিখে রেখেছেন। আল্লাহ কবুল করুন।',
+  'ramadan.after.recorded.other': 'এই রমজানে আপনি {n}টি রোজা লিখে রেখেছেন। আল্লাহ কবুল করুন।',
+  'ramadan.after.accept': 'আল্লাহ আপনার রোজা ও নামাজ কবুল করুন।',
+  'ramadan.after.fastedToday': 'আজ রোজা রেখেছি',
+  'ramadan.after.fastingToday': 'আজ আমি রোজা রাখছি',
+
+  // The fast as it runs
+  'ramadan.hero.day': 'রমজান {day}/{total}',
+  'ramadan.hero.iftarIn': 'ইফতার বাকি',
+  'ramadan.hero.suhoorIn': 'সাহরি শেষ হতে বাকি',
+  'ramadan.hero.iftarA11y': 'ইফতার {countdown} পরে, {time}-এ',
+  'ramadan.hero.suhoorA11y': 'সাহরি শেষ হবে {countdown} পরে, {time}-এ',
+  'ramadan.hero.at': '{time}-এ',
+
+  // Marking fasts
+  'ramadan.status.fasted': 'রোজা রাখা হয়েছে',
+  'ramadan.status.missed': 'ছুটে গেছে',
+  'ramadan.status.excused': 'শরয়ি ওজর',
+  'ramadan.grid.day': 'দিন {day}',
+  'ramadan.grid.dayStatus': 'দিন {day}, {status}',
+  'ramadan.grid.dayOdd': 'দিন {day}, শেষ দশকের একটি বেজোড় রাত',
+  'ramadan.grid.dayStatusOdd': 'দিন {day}, {status}, শেষ দশকের একটি বেজোড় রাত',
+  'ramadan.grid.hint': 'এই দিনটি কীভাবে চিহ্নিত তা বদলায়',
+  'ramadan.today.a11y': 'রমজান {year}, দিন {day}',
+
+  // Du'a cards, moon sighting, notes
+  'ramadan.dua.readFullA11y': '{reference} সম্পূর্ণ পড়ুন',
+  'ramadan.dua.readFull': 'সম্পূর্ণ পড়ুন ›',
+  'ramadan.moon.ummAlQura': 'উম্মুল কুরা',
+  'ramadan.moon.later': 'এক দিন পরে',
+  'ramadan.moon.earlier': 'এক দিন আগে',
+  'ramadan.moon.title': 'আপনার এলাকায় মাস শুরু হয়',
+  'ramadan.moon.body': 'আপনার স্থানীয় মসজিদের চাঁদ দেখা অনুসরণ করুন। এতে অ্যাপের সব হিজরি তারিখ সরে যাবে।',
+  'ramadan.ask.label': 'একজন আলেমকে জিজ্ঞেস করুন',
+
+  // The timetable
+  'ramadan.timetable.title': 'সময়সূচি',
+  'ramadan.timetable.day': 'দিন',
+  'ramadan.timetable.date': 'তারিখ',
+  'ramadan.timetable.suhoor': 'সাহরির শেষ',
+  'ramadan.timetable.iftar': 'ইফতার',
+  'ramadan.timetable.row': 'দিন {day}, {date}: সাহরির শেষ {suhoor}, ইফতার {iftar}',
+  'ramadan.timetable.rowToday': 'দিন {day}, {date}: সাহরির শেষ {suhoor}, ইফতার {iftar}, আজ',
+  'ramadan.timetable.note': 'আপনার নামাজের সেটিংস ({method}) অনুযায়ী সাহরি শেষ হয় ফজরে আর ইফতার মাগরিবে। তারিখগুলো রমজান পৃষ্ঠায় আপনার চাঁদ দেখার সেটিং অনুসরণ করে।',
+
+  // The last ten nights
+  'ramadan.nights.byNight': 'রাত ধরে ধরে',
+  'ramadan.nights.a11y': 'রাত {n}, {total}টির মধ্যে {done}টি সম্পন্ন',
+  'ramadan.nights.a11yOdd': 'রাত {n}, একটি বেজোড় রাত, {total}টির মধ্যে {done}টি সম্পন্ন',
+  'ramadan.nights.a11yTonight': 'রাত {n}, আজ রাত, {total}টির মধ্যে {done}টি সম্পন্ন',
+  'ramadan.nights.a11yOddTonight': 'রাত {n}, একটি বেজোড় রাত, আজ রাত, {total}টির মধ্যে {done}টি সম্পন্ন',
+  'ramadan.nights.night': 'রাত {n}',
+  'ramadan.nights.oddNight': 'বেজোড় রাত {n}',
+  'ramadan.nights.nightTonight': 'রাত {n} · আজ রাত',
+  'ramadan.nights.oddNightTonight': 'বেজোড় রাত {n} · আজ রাত',
+  'ramadan.nights.evening': '{date}, মাগরিবের পরে',
+  'ramadan.nights.progress': '{total}টির মধ্যে {done}টি',
+  'ramadan.nights.dua': 'রাতের দোয়া',
+  'ramadan.nights.itikaf': 'ইতিকাফ',
+  'ramadan.nights.itikafAsk': 'ইতিকাফের শর্তাবলি (কোথায়, কত দিন, আর কিসে ভেঙে যায়) মাযহাবভেদে ভিন্ন। শুরু করার আগে আপনার স্থানীয় আলেমকে জিজ্ঞেস করুন।',
+  'ramadan.deed.qiyam': 'রাতে নামাজ পড়েছি',
+  'ramadan.deed.quran': 'কুরআন পড়েছি',
+  'ramadan.deed.dua': 'রাতের দোয়া পড়েছি',
+  'ramadan.deed.sadaqah': 'দান-সদকা করেছি',
+
+  // The Sunnah of fasting
+  'ramadan.guide.title': 'রোজার সুন্নাহ',
+  'ramadan.guide.subtitle': 'দোয়া, আয়াত ও প্রতিদিনের জন্য একটি হাদিস',
+  'ramadan.guide.breaking': 'ইফতার',
+  'ramadan.guide.verses': 'রোজার আয়াত',
+  'ramadan.guide.eachDay': 'প্রতিদিনের জন্য একটি হাদিস',
+  'ramadan.guide.day': 'দিন {n}',
+  'ramadan.guide.ask': 'কে রোজা ছাড়তে পারেন (মুসাফির, অসুস্থ, গর্ভবতী বা স্তন্যদায়ী), কিসে রোজা ভাঙে, আর কীভাবে কাজা করতে বা ফিদইয়া দিতে হয়, এসবের খুঁটিনাটি মাযহাবভেদে ভিন্ন। আপনার নিজের অবস্থা সম্পর্কে একজন আলেমকে জিজ্ঞেস করুন।',
+
+  // Zakat al-Fitr and Eid
+  'ramadan.eid.subtitle': 'ঈদের নামাজের আগে',
+  'ramadan.eid.household': 'আপনার পরিবারের সদকাতুল ফিতর',
+  'ramadan.eid.fewer': 'একজন কম',
+  'ramadan.eid.more': 'একজন বেশি',
+  'ramadan.eid.people.one': 'জন',
+  'ramadan.eid.people.other': 'জন',
+  'ramadan.eid.amount': '{n} × এক সা’ প্রধান খাদ্য',
+  'ramadan.eid.measure': 'সা’ হলো আয়তনের একটি পরিমাপ (দুই হাতের চার আঁজলা), মোটামুটি ২.৫ কেজি চাল বা গম: পরিবারের ছোট-বড় প্রত্যেকের জন্য একটি, ঈদের নামাজের আগে আদায় করতে হয়।',
+  'ramadan.eid.ask': 'আপনার স্থানীয় প্রধান খাদ্যে সঠিক ওজন কত, এর বদলে টাকা দেওয়া যাবে কি না, আর তার পরিমাণ কত, এসব মাযহাবভেদে ভিন্ন। আপনার স্থানীয় মসজিদ প্রতি বছর পরিমাণ ঘোষণা করে।',
+  'ramadan.eid.day': 'ঈদের দিন',
+  'ramadan.eid.dates': 'বের হওয়ার আগে বেজোড় সংখ্যায় কয়েকটি খেজুর খান।',
+  'ramadan.eid.prayer': 'মুসলমানদের সাথে ঈদের নামাজ পড়ুন, আর আল্লাহু আকবার বলুন: রোজার আয়াতটি শেষ হয়েছে আল্লাহর হেদায়াতের জন্য তাঁর মহিমা ঘোষণার কথা বলে (২:১৮৫)।',
+  'ramadan.eid.greet': 'একে অপরকে শুভেচ্ছা জানান, আত্মীয়দের সাথে দেখা করুন, আর অভাবীদের কথা মনে রাখুন।',
+  'ramadan.eid.after': 'ঈদের পরে',
+
+  // Fasts to make up
+  'ramadan.fasts.stillOwed': '{n}টি এখনো বাকি',
+  'ramadan.fasts.nothingOwed': 'কিছু বাকি নেই',
+  'ramadan.fasts.counts': '{missed}টি ছুটে গেছে বা ওজর · {madeUp}টি কাজা করা হয়েছে',
+  'ramadan.fasts.fewer': '{year}-এর একটি কাজা কম',
+  'ramadan.fasts.madeOne': 'আমি {year}-এর একটি রোজা কাজা করেছি',
+  'ramadan.fasts.owed': 'বাকি',
+  'ramadan.fasts.empty': 'রমজানে যেসব দিন ছুটে গেছে বা ওজর হিসেবে চিহ্নিত করবেন, সেগুলো এখানে গোনা হবে, যাতে পরের রমজানের আগে কাজা করে নিতে পারেন।',
+  'ramadan.fasts.ask': 'কোনো দিনের রোজা কাজা করতে হবে নাকি এর বদলে ফিদইয়া দিতে হবে (দীর্ঘ অসুস্থতা বা বার্ধক্যের কারণে), আর কাজা করার আগেই পরের রমজান এসে গেলে কী করতে হবে, এসব প্রশ্ন একজন আলেমকে জিজ্ঞেস করুন।',
+} satisfies Record<keyof typeof en, string>;

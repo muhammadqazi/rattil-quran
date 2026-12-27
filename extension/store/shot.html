@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- A Chrome Web Store screenshot (1280×800): a caption above the real popup, shown large and centred.
+     ?scene=home|prayer|hadith|listen|tafsir&caption=…&zoom=1.2&badge=1&popup=<query for popup.html>
+     Light or dark follows prefers-color-scheme (make-images.mjs sets it), as the popup does. -->
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="theme.css" />
+    <style>
+      html, body { margin: 0; width: 1280px; height: 800px; overflow: hidden; }
+      body {
+        --backdrop: #0c0c0c;
+        background: var(--backdrop); color: var(--ink); font-family: 'Manrope', system-ui, sans-serif; -webkit-font-smoothing: antialiased;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 30px;
+      }
+      @media (prefers-color-scheme: light) { body { --backdrop: #ececec; } }
+      h1 { margin: 0; font-weight: 600; font-size: 40px; line-height: 1.15; letter-spacing: -0.025em; text-align: center; }
+      /* Tall popups: the caption large on the left, the popup filling the height on the right. */
+      body.side { flex-direction: row; justify-content: space-between; padding: 0 96px 0 104px; box-sizing: border-box; }
+      body.side h1 { font-size: 58px; line-height: 1.08; letter-spacing: -0.035em; text-align: start; max-width: 470px; }
+      body.side .button { left: auto; right: calc(100% + 32px); top: 8px; }
+      .stage { position: relative; }
+      .frame { border-radius: 18px; overflow: hidden; background: var(--bg); box-shadow: 0 0 0 1px var(--line), 0 30px 80px rgba(0, 0, 0, 0.35); }
+      iframe { border: 0; display: block; }
+      /* The toolbar button with the next prayer's countdown, drawn as background.ts sets it: the icon with
+         a black badge and white figures. Shown large beside the popup's top corner. */
+      .button { position: absolute; left: calc(100% + 36px); top: 0; display: grid; justify-items: center; gap: 12px; }
+      .button .slot { position: relative; width: 112px; height: 112px; border-radius: 28px; background: #2b2b2b; display: grid; place-items: center; box-shadow: 0 0 0 1px #3a3a3a; }
+      @media (prefers-color-scheme: light) { .button .slot { background: #ffffff; box-shadow: 0 0 0 1px #d6d6d6; } }
+      .button img { width: 64px; height: 64px; border-radius: 15px; }
+      .button .badge {
+        position: absolute; right: 8px; bottom: 10px; min-width: 30px; padding: 0 8px; height: 30px; border-radius: 9px;
+        background: #000; color: #fff; font: 600 19px/30px 'Manrope', sans-serif; text-align: center; box-shadow: 0 0 0 3px #2b2b2b;
+      }
+      @media (prefers-color-scheme: light) { .button .badge { box-shadow: 0 0 0 3px #ffffff; } }
+      .button[hidden] { display: none; }
+    </style>
+  </head>
+  <body>
+    <h1 id="caption"></h1>
+    <div class="stage">
+      <div class="frame"><iframe id="popup"></iframe></div>
+      <div class="button" id="button" hidden>
+        <div class="slot"><img src="icons/128.png" alt="" /><span class="badge" id="badge"></span></div>
+      </div>
+    </div>
+    <script>
+      const q = new URLSearchParams(location.search);
+      const scene = q.get('scene') || 'home';
+      const wide = scene === 'reader' || scene === 'tafsir';
+      const zoom = Number(q.get('zoom') || 1);
+      if (!wide) document.body.classList.add('side');
+      document.getElementById('caption').textContent = q.get('caption') || '';
+      const frame = document.getElementById('popup');
+      frame.width = Math.round((wide ? 800 : 380) * zoom);
+      frame.height = Math.round(600 * zoom);
+      frame.src = 'popup.html?' + (q.get('popup') || '');
+
+      // Each scene's taps inside the popup (the same as in the redesign's checks).
+      const STEPS = {
+        home: [],
+        prayer: ['.links button:nth-child(3)'],
+        hadith: ['.links button:nth-child(3)', '.segmented button:nth-child(2)'],
+        listen: ['.links button:nth-child(2)'],
+        reader: ['.pill-cta'],
+        tafsir: ['.pill-cta', '.rv-actions .icon-btn:nth-child(2)'],
+      };
+      const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+      async function find(sel) {
+        for (let i = 0; i < 100; i++) {
+          const el = frame.contentDocument?.querySelector(sel);
+          if (el) return el;
+          await sleep(100);
+        }
+        throw new Error(`no ${sel}`);
+      }
+      frame.addEventListener('load', async () => {
+        frame.contentDocument.documentElement.style.zoom = String(zoom);
+        await sleep(700);
+        for (const sel of STEPS[scene] || []) {
+          (await find(sel)).click();
+          await sleep(600);
+        }
+        if (q.get('badge')) {
+          // The badge's text from the popup's own countdown, worked out the same way ("25m", "3h").
+          const lead = (await find('.lead')).textContent;
+          const h = lead.match(/(\d+)\s*h/);
+          const m = lead.match(/(\d+)\s*min/);
+          document.getElementById('badge').textContent = h ? `${h[1]}h` : `${m ? m[1] : 0}m`;
+          document.getElementById('button').hidden = false;
+        }
+      });
+    </script>
+  </body>
+</html>

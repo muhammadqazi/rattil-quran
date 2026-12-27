@@ -1,0 +1,9 @@
+{
+  "ios": {
+    "CFBundleDisplayName": "Rattil Quran",
+    "NSLocationWhenInUseUsageDescription": "Rattil Quran usa tu ubicación para calcular los horarios de oración y la dirección de la Qibla."
+  },
+  "android": {
+    "app_name": "Rattil Quran"
+  }
+}
